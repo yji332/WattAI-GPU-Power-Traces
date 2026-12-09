@@ -1,0 +1,61 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-04-2026 10:35:19
+Job ID:    16588255
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G122_exp354_H200
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 45 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-354", "gpu": {"name": "NVIDIA H200", "memory_mib": 143200.5, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-354", "source_experiment_id": "EXP-144", "source_group": "G039", "group": "G122", "tag": "exp354", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 8, "precision": "bf16", "dataset": "IMDB", "model_name": "BERT_Large", "lr": 2e-05, "epochs": 3, "steps": null, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": "bert-large-uncased", "stage_model_weights": true, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nnodes=1", "--nproc_per_node=1", "{vendor}/finetune_bert_imdb_family.py", "--experiment-id", "EXP-354", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "8", "--sequence-length", "512", "--learning-rate", "2e-5", "--precision", "BF16", "--epochs", "3"], "changes": ["2026-12-03 launcher fix: single-process torchrun provides RANK/LOCAL_RANK/WORLD_SIZE for the preserved NCCL/DDP workload; all experiment parameters retained."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Fine_tuning_Offline_BERT_Large_1GPU_H200_Single_BF16_BS8_DSIMDB_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Fine_tuning", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Large", "Num_Parameters_M": 340, "Num_Layers": 24, "Dataset": "IMDB", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 8, "Learning_Rate": 2e-05, "Optimizer": "AdamW", "Epochs": 3, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G122", "Comparison_Label": "BERT_Large_Fine_tuning_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "8", "Experiment_ID": "EXP-354", "Notes": "H100 EXP-318\nEXP-144 -> H200\n3 epochs", "Done?": "No"}, "h100_experiment_id": "EXP-318", "h100_group": "G094"}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-354", "source_experiment_id": "EXP-144", "source_group": "G039", "group": "G122", "tag": "exp354", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 8, "precision": "bf16", "dataset": "IMDB", "model_name": "BERT_Large", "lr": 2e-05, "epochs": 3, "steps": null, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": "bert-large-uncased", "stage_model_weights": true, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nnodes=1", "--nproc_per_node=1", "{vendor}/finetune_bert_imdb_family.py", "--experiment-id", "EXP-354", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "8", "--sequence-length", "512", "--learning-rate", "2e-5", "--precision", "BF16", "--epochs", "3"], "changes": ["2026-12-03 launcher fix: single-process torchrun provides RANK/LOCAL_RANK/WORLD_SIZE for the preserved NCCL/DDP workload; all experiment parameters retained."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Fine_tuning_Offline_BERT_Large_1GPU_H200_Single_BF16_BS8_DSIMDB_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Fine_tuning", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Large", "Num_Parameters_M": 340, "Num_Layers": 24, "Dataset": "IMDB", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 8, "Learning_Rate": 2e-05, "Optimizer": "AdamW", "Epochs": 3, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G122", "Comparison_Label": "BERT_Large_Fine_tuning_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "8", "Experiment_ID": "EXP-354", "Notes": "H100 EXP-318\nEXP-144 -> H200\n3 epochs", "Done?": "No"}, "h100_experiment_id": "EXP-318", "h100_group": "G094"}, "command": ["/usr/bin/python3.9", "-m", "torch.distributed.run", "--standalone", "--nnodes=1", "--nproc_per_node=1", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_localdata_rerun_20261203 2/h200/workloads/h200_sources_20261123/finetune_bert_imdb_family.py", "--experiment-id", "EXP-354", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB/aclImdb", "--model-dir", "/tmp/yji332/h200_16588255_exp354_n0u_dvqd/model", "--batch-size", "8", "--sequence-length", "512", "--learning-rate", "2e-5", "--precision", "BF16", "--epochs", "3"]}
+FORMAL_START 1796398537.9188333
+========================================
+Experiment ID: EXP-354
+Model directory: /tmp/yji332/h200_16588255_exp354_n0u_dvqd/model
+Dataset: IMDB
+Batch Size: 8
+Sequence Length: 512
+Learning Rate: 2e-05
+Optimizer: AdamW
+Epochs: 3
+Scheduler: CosineAnnealingLR
+Precision: BF16
+Seed: 42
+Model max_position_embeddings: 512
+========================================
+Train samples: 20000
+Validation samples: 5000
+Test samples: 25000
+Train batches/epoch: 2500
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /tmp/yji332/h200_16588255_exp354_n0u_dvqd/model and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+EPOCH 01/3 | Training Loss: 0.2611 | Training Acc: 89.52% | Validation Loss: 0.1773 | Validation Acc: 93.04% | Epoch Time: 139.25 s
+EPOCH 02/3 | Training Loss: 0.1373 | Training Acc: 95.16% | Validation Loss: 0.1772 | Validation Acc: 93.64% | Epoch Time: 139.22 s
+EPOCH 03/3 | Training Loss: 0.0513 | Training Acc: 98.48% | Validation Loss: 0.1864 | Validation Acc: 94.00% | Epoch Time: 139.84 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-354
+Test Loss: 0.1894
+Test Accuracy: 93.85%
+Training Duration: 418.31 s
+Total Script Duration: 3506.29 s
+STATUS: SUCCESS
+FORMAL_END 1796402057.0527985
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp354_power
+---------------------------------------
+Begin Slurm Epilog: Dec-04-2026 11:34:28
+Job ID:        16588255
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G122_exp354_H200
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=07:54:00,vmem=0,walltime=00:59:15,mem=11456K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-02-014-16-0
+---------------------------------------

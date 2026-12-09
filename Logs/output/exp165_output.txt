@@ -1,0 +1,61 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-04-2026 10:29:21
+Job ID:    16588249
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G120_exp352_H200
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 45 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-352", "gpu": {"name": "NVIDIA H200", "memory_mib": 143200.5, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-352", "source_experiment_id": "EXP-136", "source_group": "G036", "group": "G120", "tag": "exp352", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "GPT2_Medium", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "gpt2-medium", "stage_model_weights": false, "command": ["{python}", "{vendor}/gpt2_medium_pretrain.py", "--experiment-id", "EXP-352", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--num-workers", "2"], "changes": ["500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_GPT2_Medium_1GPU_H200_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "GPT2", "Model": "GPT2_Medium", "Num_Parameters_M": 355, "Num_Layers": 24, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G120", "Comparison_Label": "GPT2_Medium_Pretraining_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "16", "Experiment_ID": "EXP-352", "Notes": "H100 EXP-316\nEXP-136 -> H200\n500 updates", "Done?": "No"}, "h100_experiment_id": "EXP-316", "h100_group": "G092"}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-352", "source_experiment_id": "EXP-136", "source_group": "G036", "group": "G120", "tag": "exp352", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "GPT2_Medium", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "gpt2-medium", "stage_model_weights": false, "command": ["{python}", "{vendor}/gpt2_medium_pretrain.py", "--experiment-id", "EXP-352", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--num-workers", "2"], "changes": ["500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_GPT2_Medium_1GPU_H200_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "GPT2", "Model": "GPT2_Medium", "Num_Parameters_M": 355, "Num_Layers": 24, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G120", "Comparison_Label": "GPT2_Medium_Pretraining_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "16", "Experiment_ID": "EXP-352", "Notes": "H100 EXP-316\nEXP-136 -> H200\n500 updates", "Done?": "No"}, "h100_experiment_id": "EXP-316", "h100_group": "G092"}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_localdata_rerun_20261203 2/h200/workloads/h200_sources_20261123/gpt2_medium_pretrain.py", "--experiment-id", "EXP-352", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/WikiText103", "--model-dir", "/tmp/yji332/h200_16588249_exp352_rcvoae2h/model", "--batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--num-workers", "2"]}
+FORMAL_START 1796398176.31371
+Experiment ID: EXP-352
+GPU: NVIDIA H200
+Batch Size: 16
+Sequence Length: 512
+Precision: BF16
+Weights: FROM SCRATCH (config only)
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+STEP 001/500 | Loss 10.9873 | 0.54s
+STEP 025/500 | Loss 7.7623 | 0.20s
+STEP 050/500 | Loss 7.7511 | 0.20s
+STEP 075/500 | Loss 7.7556 | 0.20s
+STEP 100/500 | Loss 7.4996 | 0.20s
+STEP 125/500 | Loss 7.5286 | 0.20s
+STEP 150/500 | Loss 7.6132 | 0.20s
+STEP 175/500 | Loss 7.4803 | 0.20s
+STEP 200/500 | Loss 7.6137 | 0.20s
+STEP 225/500 | Loss 7.3743 | 0.20s
+STEP 250/500 | Loss 7.4858 | 0.20s
+STEP 275/500 | Loss 7.3592 | 0.20s
+STEP 300/500 | Loss 7.3054 | 0.20s
+STEP 325/500 | Loss 7.5458 | 0.20s
+STEP 350/500 | Loss 7.3291 | 0.20s
+STEP 375/500 | Loss 7.1989 | 0.20s
+STEP 400/500 | Loss 7.3441 | 0.20s
+STEP 425/500 | Loss 7.2089 | 0.20s
+STEP 450/500 | Loss 7.3409 | 0.20s
+STEP 475/500 | Loss 7.2995 | 0.20s
+STEP 500/500 | Loss 7.3680 | 0.20s
+Training Duration: 73.59 s
+Peak GPU Memory Allocated: 25.69 GiB
+STATUS: SUCCESS
+FORMAL_END 1796398274.0231164
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp352_power
+---------------------------------------
+Begin Slurm Epilog: Dec-04-2026 10:31:28
+Job ID:        16588249
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G120_exp352_H200
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=00:17:44,vmem=0,walltime=00:02:13,mem=10872K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-02-014-9-0
+---------------------------------------

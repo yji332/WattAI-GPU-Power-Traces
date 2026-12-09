@@ -1,0 +1,43 @@
+{"rank": 0, "local_rank": 0, "visible": "0,1", "logical_device": 0, "bus_id": "0000:25:00.0", "hostname": "atl1-1-02-018-31-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+{"rank": 1, "local_rank": 1, "visible": "0,1", "logical_device": 1, "bus_id": "0000:C1:00.0", "hostname": "atl1-1-02-018-31-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+Unique physical GPUs verified: 2
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+[rank 0] HOST=atl1-1-02-018-31-0.pace.gatech.edu SLURM_LOCALID=0 CUDA_VISIBLE_DEVICES=0,1 visible_cuda_devices=2 using=cuda:0 GPU=NVIDIA A100-PCIE-40GB
+[rank 1] HOST=atl1-1-02-018-31-0.pace.gatech.edu SLURM_LOCALID=1 CUDA_VISIBLE_DEVICES=0,1 visible_cuda_devices=2 using=cuda:1 GPU=NVIDIA A100-PCIE-40GB
+NCCL version 2.27.3+cuda12.9
+Experiment ID: EXP-218
+Model kind: bert_large
+GPU: NVIDIA A100-PCIE-40GB
+World size: 2
+Local batch: 16
+Global batch: 32
+Seq: 512 | BF16 | steps=500
+Weights: FROM SCRATCH
+STEP 001/500 | Loss 10.5815 | 0.705s
+STEP 025/500 | Loss 7.3264 | 0.247s
+STEP 050/500 | Loss 7.1506 | 0.248s
+STEP 075/500 | Loss 7.4513 | 0.247s
+STEP 100/500 | Loss 7.3836 | 0.249s
+STEP 125/500 | Loss 7.2929 | 0.250s
+STEP 150/500 | Loss 7.2251 | 0.250s
+STEP 175/500 | Loss 7.2532 | 0.251s
+STEP 200/500 | Loss 7.1532 | 0.250s
+STEP 225/500 | Loss 7.0022 | 0.252s
+STEP 250/500 | Loss 7.1230 | 0.251s
+STEP 275/500 | Loss 7.2193 | 0.253s
+STEP 300/500 | Loss 7.2146 | 0.252s
+STEP 325/500 | Loss 7.4353 | 0.253s
+STEP 350/500 | Loss 7.2071 | 0.253s
+STEP 375/500 | Loss 7.0624 | 0.254s
+STEP 400/500 | Loss 7.0994 | 0.252s
+STEP 425/500 | Loss 7.1721 | 0.253s
+STEP 450/500 | Loss 7.4161 | 0.254s
+STEP 475/500 | Loss 7.2010 | 0.255s
+STEP 500/500 | Loss 7.1485 | 0.254s
+Training Duration: 101.31 s
+Peak GPU Memory Allocated: 17.22 GiB
+STATUS: SUCCESS
+Power validated: {"ranks": 2, "samples": 32, "rank_last_seconds": [155.01177787780762, 155.01166605949402]}
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-218/job_15165414/exp218_power
+RESULT_DIRECTORY=/storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-218/job_15165414

@@ -1,0 +1,63 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-22-2026 21:19:52
+Job ID:    15913575
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G091_exp315_H100
+Partition: gpu-h100
+QOS:       inferno
+---------------------------------------
+Verified 65 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-315", "gpu": {"name": "NVIDIA H100 80GB HBM3", "memory_mib": 81123.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-315", "source_experiment_id": "EXP-132", "source_group": "G035", "group": "G091", "tag": "exp315", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "bf16", "dataset": "WikiText103", "model_name": "GPT2_Small", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "gpt2-medium", "stage_model_weights": false, "command": ["{python}", "{vendor}/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-315", "--kind", "gpt2_small", "--data-dir", "{data}", "--model-dir", "{model}", "--local-batch-size", "32", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"], "changes": ["GPT2_Small config uses runtime default use_cache=True; gpt2-medium directory supplies tokenizer only; model is random 12x768 GPT2_Small.", "500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_GPT2_Small_1GPU_H100_Single_BF16_BS32_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "GPT2", "Model": "GPT2_Small", "Num_Parameters_M": 124, "Num_Layers": 12, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "On", "Comparison_Group": "G091", "Comparison_Label": "GPT2_Small_Pretraining_Offline_batch_H100", "Variable_Changed": "Batch_Size", "Level_Value": "32", "Experiment_ID": "EXP-315", "Notes": "EXP-132 -> H100\n500 updates\nKV cache On", "Done?": "No"}}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-315", "source_experiment_id": "EXP-132", "source_group": "G035", "group": "G091", "tag": "exp315", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "bf16", "dataset": "WikiText103", "model_name": "GPT2_Small", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "gpt2-medium", "stage_model_weights": false, "command": ["{python}", "{vendor}/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-315", "--kind", "gpt2_small", "--data-dir", "{data}", "--model-dir", "{model}", "--local-batch-size", "32", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"], "changes": ["GPT2_Small config uses runtime default use_cache=True; gpt2-medium directory supplies tokenizer only; model is random 12x768 GPT2_Small.", "500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_GPT2_Small_1GPU_H100_Single_BF16_BS32_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "GPT2", "Model": "GPT2_Small", "Num_Parameters_M": 124, "Num_Layers": 12, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "On", "Comparison_Group": "G091", "Comparison_Label": "GPT2_Small_Pretraining_Offline_batch_H100", "Variable_Changed": "Batch_Size", "Level_Value": "32", "Experiment_ID": "EXP-315", "Notes": "EXP-132 -> H100\n500 updates\nKV cache On", "Done?": "No"}}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-315", "--kind", "gpt2_small", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/WikiText103", "--model-dir", "/tmp/yji332/h100_15913575_exp315_h3ttq_wh/model", "--local-batch-size", "32", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"]}
+FORMAL_START 1795400409.099569
+Experiment ID: EXP-315
+Model kind: gpt2_small
+GPU: NVIDIA H100 80GB HBM3
+World size: 1
+Local batch: 32
+Global batch: 32
+Seq: 512 | BF16 | steps=500
+Weights: FROM SCRATCH
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+STEP 001/500 | Loss 11.0075 | 0.484s
+STEP 025/500 | Loss 7.5927 | 0.234s
+STEP 050/500 | Loss 7.2645 | 0.234s
+STEP 075/500 | Loss 7.0581 | 0.234s
+STEP 100/500 | Loss 6.8857 | 0.238s
+STEP 125/500 | Loss 6.6874 | 0.234s
+STEP 150/500 | Loss 6.6319 | 0.235s
+STEP 175/500 | Loss 6.5633 | 0.236s
+STEP 200/500 | Loss 6.5479 | 0.236s
+STEP 225/500 | Loss 6.4870 | 0.234s
+STEP 250/500 | Loss 6.4878 | 0.239s
+STEP 275/500 | Loss 6.4319 | 0.237s
+STEP 300/500 | Loss 6.2601 | 0.236s
+STEP 325/500 | Loss 6.3119 | 0.237s
+STEP 350/500 | Loss 6.3802 | 0.240s
+STEP 375/500 | Loss 6.2342 | 0.239s
+STEP 400/500 | Loss 6.2629 | 0.236s
+STEP 425/500 | Loss 6.0594 | 0.235s
+STEP 450/500 | Loss 6.0945 | 0.240s
+STEP 475/500 | Loss 6.3889 | 0.236s
+STEP 500/500 | Loss 6.2622 | 0.236s
+Training Duration: 64.49 s
+Peak GPU Memory Allocated: 23.66 GiB
+STATUS: SUCCESS
+FORMAL_END 1795400486.1988785
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp315_power
+---------------------------------------
+Begin Slurm Epilog: Nov-22-2026 21:21:39
+Job ID:        15913575
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G091_exp315_H100
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=00:15:36,vmem=0,walltime=00:01:57,mem=10932K,energy_used=0
+Partition:     gpu-h100
+QOS:           inferno
+Nodes:         atl1-1-03-008-32-0
+---------------------------------------

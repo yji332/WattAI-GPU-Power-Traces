@@ -1,0 +1,56 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-13-2026 11:05:51
+Job ID:    15535064
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G071_exp267_next
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+GPU: NVIDIA A100-PCIE-40GB
+Experiment=EXP-267 group=G071 kind=pretrain precision=bf16 job=15535064
+Staging start: 2026-11-13T11:05:54-05:00
+Staging end: 2026-11-13T11:05:55-05:00
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+{"config": {"experiment_id": "EXP-267", "tag": "exp267", "group": "G071", "gpu": "A100", "precision": "bf16", "batch": 16, "default_submit": true, "kind": "pretrain", "model": "gpt2-medium", "family": "GPT2_Medium", "seq_len": 512, "steps": 500, "lr": 0.0003}, "initialization": "random initialization from local config", "weight_dtype": "float32", "mixed_precision": "bf16", "gradient_accumulation": 1, "gradient_checkpointing": false}
+Formal start: 2026-11-13T11:06:18-05:00
+STEP 0001/500 | loss=10.998601
+STEP 0025/500 | loss=7.752030
+STEP 0050/500 | loss=7.746509
+STEP 0075/500 | loss=7.751565
+STEP 0100/500 | loss=7.472387
+STEP 0125/500 | loss=7.323418
+STEP 0150/500 | loss=7.231323
+STEP 0175/500 | loss=7.018312
+STEP 0200/500 | loss=7.124871
+STEP 0225/500 | loss=6.784728
+STEP 0250/500 | loss=6.890987
+STEP 0275/500 | loss=6.741220
+STEP 0300/500 | loss=6.614155
+STEP 0325/500 | loss=6.837115
+STEP 0350/500 | loss=6.586167
+STEP 0375/500 | loss=6.436625
+STEP 0400/500 | loss=6.600362
+STEP 0425/500 | loss=6.436503
+STEP 0450/500 | loss=6.628589
+STEP 0475/500 | loss=6.459604
+STEP 0500/500 | loss=6.634600
+{"experiment_id": "EXP-267", "completed_optimizer_steps": 500, "attempted_batches": 500, "fp16_skipped_updates": 0, "training_duration_s": 161.741399446968, "last_logged_loss": 6.6346001625061035}
+Formal end: 2026-11-13T11:09:01-05:00
+Stopping POWER after post-baseline; srun termination messages for this logger are expected.
+STATUS: SUCCESS
+Power samples: 37
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp267_power
+---------------------------------------
+Begin Slurm Epilog: Nov-13-2026 11:09:13
+Job ID:        15535064
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G071_exp267_next
+Resources:     cpu=8,gres/gpu:a100=1,mem=32G,node=1
+Rsrc Used:     cput=00:27:28,vmem=0,walltime=00:03:26,mem=562104K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-33-0
+---------------------------------------

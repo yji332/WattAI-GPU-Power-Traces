@@ -1,0 +1,57 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-20-2026 15:00:27
+Job ID:    15827701
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G063_exp236_engines
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 41 release files; hashes and Bash/Python syntax passed.
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+{"config": {"experiment_id": "EXP-236", "tag": "exp236", "group": "G063", "gpus": 4, "gpu": "A100", "precision": "bf16", "batch": 16, "parallelism": "ZeRO3", "engine": "PyTorch", "mode": "train", "model": "llama-3.2-1b", "seq_len": 512, "steps": 500, "lr": 0.0003, "walltime": "08:00:00", "nodes": 2, "gpus_per_node": 2, "global_batch": 16, "default_submit": true, "local_batch": 4, "worker_count": 4, "training_batch_definition": "global 16; DP input16, DDP/FSDP/ZeRO micro4 per GPU", "python_kind": "ds"}, "global_batch": 16, "rank_batch": 4, "gradient_accumulation": 1, "checkpointing": false, "initialization": "random local config"}
+{"phase": "FORMAL_START", "experiment_id": "EXP-236", "unix_s": 1795205378.8688293}
+UPDATE 1/500 loss=12.125065
+UPDATE 25/500 loss=7.778015
+UPDATE 50/500 loss=7.539302
+UPDATE 75/500 loss=7.904836
+UPDATE 100/500 loss=7.573449
+UPDATE 125/500 loss=6.992817
+UPDATE 150/500 loss=6.789398
+UPDATE 175/500 loss=6.344551
+UPDATE 200/500 loss=6.100428
+UPDATE 225/500 loss=6.564928
+UPDATE 250/500 loss=6.269042
+UPDATE 275/500 loss=6.116930
+UPDATE 300/500 loss=5.794984
+UPDATE 325/500 loss=6.120348
+UPDATE 350/500 loss=5.891387
+UPDATE 375/500 loss=6.216994
+UPDATE 400/500 loss=6.058620
+UPDATE 425/500 loss=6.016327
+UPDATE 450/500 loss=5.892373
+UPDATE 475/500 loss=5.848343
+UPDATE 500/500 loss=5.700700
+{"experiment_id": "EXP-236", "completed_updates": 500, "global_batch": 16, "duration_s": 396.73189579695463}
+{"phase": "FORMAL_END", "experiment_id": "EXP-236", "unix_s": 1795205777.1104956}
+STATUS: SUCCESS rank=2
+STATUS: SUCCESS rank=3
+STATUS: SUCCESS rank=0
+STATUS: SUCCESS rank=1
+POWER frames: 84
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp236_power
+---------------------------------------
+Begin Slurm Epilog: Nov-20-2026 15:16:35
+Job ID:        15827701
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G063_exp236_engines
+Resources:     cpu=32,gres/gpu:a100=4,mem=128G,node=2
+Rsrc Used:     cput=08:37:52,vmem=0,walltime=00:16:11,mem=10848K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-27-0,atl1-1-02-018-29-0
+---------------------------------------

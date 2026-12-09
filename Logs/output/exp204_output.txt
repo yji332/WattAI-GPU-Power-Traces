@@ -1,0 +1,50 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-01-2026 10:22:28
+Job ID:    15913588
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G102_exp328_H100
+Partition: gpu-h100
+QOS:       inferno
+---------------------------------------
+Verified 65 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-328", "gpu": {"name": "NVIDIA H100 80GB HBM3", "memory_mib": 81123.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-328", "source_experiment_id": "EXP-197", "source_group": "G054", "group": "G102", "tag": "exp328", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 16, "precision": "bf16", "dataset": "IMDB_tokenized_128", "model_name": "BERT_Base", "lr": 2e-05, "epochs": 3, "steps": null, "seq_len": 128, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": "bert-base-uncased", "stage_model_weights": true, "command": ["{python}", "{vendor}/bert_base_finetune_imdb_cached.py", "--experiment-id", "EXP-328", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--epochs", "3", "--lr", "2e-5", "--precision", "bf16", "--num-workers", "2"], "changes": ["3 complete epochs using existing cached IMDB token tensors, not 500 updates."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Fine_tuning_Offline_BERT_Base_1GPU_H100_Single_BF16_BS16_DSIMDB_SEQ128_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Fine_tuning", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Base", "Num_Parameters_M": 110, "Num_Layers": 12, "Dataset": "IMDB_tokenized_128", "Input_Resolution": null, "Sequence_Length": 128, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 2e-05, "Optimizer": "AdamW", "Epochs": 3, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G102", "Comparison_Label": "BERT_Base_Fine_tuning_sequence_H100", "Variable_Changed": "Sequence_Length", "Level_Value": "128", "Experiment_ID": "EXP-328", "Notes": "EXP-197 -> H100\n3 epochs\nIMDB_tokenized_128", "Done?": "No"}}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-328", "source_experiment_id": "EXP-197", "source_group": "G054", "group": "G102", "tag": "exp328", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 16, "precision": "bf16", "dataset": "IMDB_tokenized_128", "model_name": "BERT_Base", "lr": 2e-05, "epochs": 3, "steps": null, "seq_len": 128, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": "bert-base-uncased", "stage_model_weights": true, "command": ["{python}", "{vendor}/bert_base_finetune_imdb_cached.py", "--experiment-id", "EXP-328", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--epochs", "3", "--lr", "2e-5", "--precision", "bf16", "--num-workers", "2"], "changes": ["3 complete epochs using existing cached IMDB token tensors, not 500 updates."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Fine_tuning_Offline_BERT_Base_1GPU_H100_Single_BF16_BS16_DSIMDB_SEQ128_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Fine_tuning", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Base", "Num_Parameters_M": 110, "Num_Layers": 12, "Dataset": "IMDB_tokenized_128", "Input_Resolution": null, "Sequence_Length": 128, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 2e-05, "Optimizer": "AdamW", "Epochs": 3, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G102", "Comparison_Label": "BERT_Base_Fine_tuning_sequence_H100", "Variable_Changed": "Sequence_Length", "Level_Value": "128", "Experiment_ID": "EXP-328", "Notes": "EXP-197 -> H100\n3 epochs\nIMDB_tokenized_128", "Done?": "No"}}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/bert_base_finetune_imdb_cached.py", "--experiment-id", "EXP-328", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB_tokenized_128", "--model-dir", "/tmp/yji332/h100_15913588_exp328_sqbx6w8j/model", "--batch-size", "16", "--epochs", "3", "--lr", "2e-5", "--precision", "bf16", "--num-workers", "2"]}
+FORMAL_START 1796138567.3152478
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /tmp/yji332/h100_15913588_exp328_sqbx6w8j/model and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+========================================
+Experiment ID: EXP-328
+Model: BERT Base
+Dataset: /storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB_tokenized_128
+Batch Size: 16
+LR: 2e-05
+Epochs: 3
+Precision: BF16
+GPU: NVIDIA H100 80GB HBM3
+========================================
+EPOCH 01/3 | Training Loss: 0.3399 | Training Acc: 84.98% | Validation Loss: 0.2764 | Validation Acc: 88.60% | Epoch Time: 27.99 s
+EPOCH 02/3 | Training Loss: 0.1760 | Training Acc: 93.12% | Validation Loss: 0.2971 | Validation Acc: 88.40% | Epoch Time: 27.65 s
+EPOCH 03/3 | Training Loss: 0.0782 | Training Acc: 97.39% | Validation Loss: 0.3693 | Validation Acc: 88.70% | Epoch Time: 27.61 s
+===== FINAL RESULT =====
+Test Loss: 0.3628
+Test Accuracy: 88.74%
+Training Duration: 92.17 s
+STATUS: SUCCESS
+FORMAL_END 1796138669.6341403
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp328_power
+---------------------------------------
+Begin Slurm Epilog: Dec-01-2026 10:24:42
+Job ID:        15913588
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G102_exp328_H100
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=00:18:16,vmem=0,walltime=00:02:17,mem=10748K,energy_used=0
+Partition:     gpu-h100
+QOS:           inferno
+Nodes:         atl1-1-03-008-27-0
+---------------------------------------

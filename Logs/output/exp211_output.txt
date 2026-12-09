@@ -1,0 +1,77 @@
+========================================
+Experiment: EXP-166
+Model: BERT_Large
+GPU Type: A100
+Batch Size: 16
+Sequence Length: 512
+Learning Rate: 2e-5
+Precision: FP32
+Epochs: 3
+SLURM_JOB_ID: 13497292
+========================================
+===== GPU / PYTHON CHECK =====
+Sun Sep 27 02:58:03 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:25:00.0 Off |                    0 |
+| N/A   36C    P0             46W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+GPU: NVIDIA A100-PCIE-40GB
+Torch: 2.8.0+cu128
+Transformers: 4.57.3
+BF16: True
+make: Nothing to be done for 'all'.
+Power logger running with PID=3894519
+===== START TRAINING =====
+Training command start: 2026-09-27T02:58:31-04:00
+========================================
+Experiment ID: EXP-166
+Model directory: /storage/scratch1/7/yji332/GPU_PROFILE/models/bert-large-uncased
+Dataset: IMDB
+Batch Size: 16
+Sequence Length: 512
+Learning Rate: 2e-05
+Optimizer: AdamW
+Epochs: 3
+Scheduler: CosineAnnealingLR
+Precision: FP32
+Seed: 42
+Model max_position_embeddings: 512
+========================================
+Train samples: 20000
+Validation samples: 5000
+Test samples: 25000
+Train batches/epoch: 1250
+EPOCH 01/3 | Training Loss: 0.2415 | Training Acc: 90.05% | Validation Loss: 0.1690 | Validation Acc: 93.12% | Epoch Time: 1500.16 s
+EPOCH 02/3 | Training Loss: 0.1157 | Training Acc: 96.06% | Validation Loss: 0.2155 | Validation Acc: 92.84% | Epoch Time: 1498.16 s
+EPOCH 03/3 | Training Loss: 0.0414 | Training Acc: 98.84% | Validation Loss: 0.1865 | Validation Acc: 94.54% | Epoch Time: 1498.21 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-166
+Test Loss: 0.1789
+Test Accuracy: 94.62%
+Training Duration: 4496.54 s
+Total Script Duration: 7777.91 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 7797 s
+Training command end: 2026-09-27T05:08:28-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp166_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp166_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp166_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp166_status.txt

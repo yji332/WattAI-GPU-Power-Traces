@@ -1,0 +1,24 @@
+Experiment: EXP-141
+Group: G038
+Expected GPU: A100
+NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+make: Nothing to be done for 'all'.
+========================================
+Experiment ID: EXP-141
+Model: BERT Base
+Dataset: /storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB_tokenized_512
+Batch Size: 32
+LR: 2e-05
+Epochs: 3
+Precision: BF16
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/3 | Training Loss: 0.2481 | Training Acc: 89.95% | Validation Loss: 0.1737 | Validation Acc: 93.50% | Epoch Time: 83.43 s
+EPOCH 02/3 | Training Loss: 0.1165 | Training Acc: 95.89% | Validation Loss: 0.1815 | Validation Acc: 93.18% | Epoch Time: 84.05 s
+EPOCH 03/3 | Training Loss: 0.0558 | Training Acc: 98.50% | Validation Loss: 0.1998 | Validation Acc: 93.76% | Epoch Time: 84.29 s
+===== FINAL RESULT =====
+Test Loss: 0.1993
+Test Accuracy: 93.86%
+Training Duration: 279.14 s
+STATUS: SUCCESS
+===== EXP-141 COMPLETE =====

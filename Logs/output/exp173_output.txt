@@ -1,0 +1,35 @@
+===== STAGING DATASET + MODEL TO /tmp =====
+===== PREPARING PWR ON SHARED SCRATCH =====
+make: Nothing to be done for 'all'.
+===== START PWR AFTER STAGING =====
+Experiment ID: EXP-137
+GPU: NVIDIA A100-PCIE-40GB
+Batch Size: 2
+Sequence Length: 512
+Precision: BF16
+Weights: FROM SCRATCH (config only)
+STEP 001/500 | Loss 12.0884 | Step 0.36s | GPU 9.23 GiB
+STEP 025/500 | Loss 8.0603 | Step 0.16s | GPU 9.23 GiB
+STEP 050/500 | Loss 8.1330 | Step 0.16s | GPU 9.23 GiB
+STEP 075/500 | Loss 7.5512 | Step 0.16s | GPU 9.23 GiB
+STEP 100/500 | Loss 8.1073 | Step 0.16s | GPU 9.23 GiB
+STEP 125/500 | Loss 6.9904 | Step 0.16s | GPU 9.23 GiB
+STEP 150/500 | Loss 7.9956 | Step 0.16s | GPU 9.23 GiB
+STEP 175/500 | Loss 7.0595 | Step 0.16s | GPU 9.23 GiB
+STEP 200/500 | Loss 7.4930 | Step 0.16s | GPU 9.23 GiB
+STEP 225/500 | Loss 7.5847 | Step 0.16s | GPU 9.23 GiB
+STEP 250/500 | Loss 8.1708 | Step 0.16s | GPU 9.23 GiB
+STEP 275/500 | Loss 7.1077 | Step 0.16s | GPU 9.23 GiB
+STEP 300/500 | Loss 7.5406 | Step 0.16s | GPU 9.23 GiB
+STEP 325/500 | Loss 7.0006 | Step 0.16s | GPU 9.23 GiB
+STEP 350/500 | Loss 7.0990 | Step 0.16s | GPU 9.23 GiB
+STEP 375/500 | Loss 7.6099 | Step 0.16s | GPU 9.23 GiB
+STEP 400/500 | Loss 7.1437 | Step 0.16s | GPU 9.23 GiB
+STEP 425/500 | Loss 7.5586 | Step 0.16s | GPU 9.23 GiB
+STEP 450/500 | Loss 7.3967 | Step 0.16s | GPU 9.23 GiB
+STEP 475/500 | Loss 7.2902 | Step 0.16s | GPU 9.23 GiB
+STEP 500/500 | Loss 7.2307 | Step 0.16s | GPU 9.23 GiB
+Training Duration: 53.30 s
+Peak GPU Memory Allocated: 11.53 GiB
+STATUS: SUCCESS
+===== COMPLETE =====

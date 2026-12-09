@@ -1,0 +1,195 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-18-2026 05:51:37
+Job ID:    15804082
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G046_exp168_missing
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 53 release files; hashes and Bash/Python syntax passed.
+POWER compiler: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc
+POWER gcc lookup: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+POWER compiler backend: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/include -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -Wl,-rpath -Wl,/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -lmpi
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+GPU: NVIDIA H200
+Experiment=EXP-168 group=G046 kind=finetune precision=fp32 job=15804082
+Staging start: 2026-11-18T05:51:54-05:00
+Staging end: 2026-11-18T06:47:41-05:00
+{"config": {"experiment_id": "EXP-168", "tag": "exp168", "group": "G046", "gpu": "H200", "precision": "fp32", "batch": 16, "model": "bert-large-uncased", "dataset": "IMDB", "source_seq_len": "512", "seq_len": 512, "epochs": 3, "steps": 500, "lr": 2e-05, "source_lr": "2.0000000000000002E-5", "optimizer": "AdamW", "default_submit": true, "replace_existing": false, "checkpointing": false, "changes": [], "kind": "finetune", "stop_rule": "epochs", "family": "BERT_Large", "walltime": "24:00:00", "wait_done_seconds": 86400}, "initialization": "pretrained checkpoint; full-parameter fine-tuning", "weight_dtype": "float32", "mixed_precision": "fp32", "gradient_accumulation": 1, "gradient_checkpointing": false, "position_policy": "original pretrained positions"}
+Formal start: 2026-11-18T06:48:39-05:00
+STEP 0001/1250 | loss=0.760318
+STEP 0025/1250 | loss=0.747973
+STEP 0050/1250 | loss=0.482072
+STEP 0075/1250 | loss=0.277263
+STEP 0100/1250 | loss=0.326454
+STEP 0125/1250 | loss=0.147611
+STEP 0150/1250 | loss=0.348546
+STEP 0175/1250 | loss=0.264151
+STEP 0200/1250 | loss=0.062657
+STEP 0225/1250 | loss=0.186734
+STEP 0250/1250 | loss=0.224171
+STEP 0275/1250 | loss=0.264722
+STEP 0300/1250 | loss=0.771439
+STEP 0325/1250 | loss=0.037452
+STEP 0350/1250 | loss=0.207582
+STEP 0375/1250 | loss=0.328187
+STEP 0400/1250 | loss=0.495728
+STEP 0425/1250 | loss=0.076470
+STEP 0450/1250 | loss=0.112080
+STEP 0475/1250 | loss=0.239027
+STEP 0500/1250 | loss=0.336268
+STEP 0525/1250 | loss=0.237822
+STEP 0550/1250 | loss=0.219243
+STEP 0575/1250 | loss=0.622563
+STEP 0600/1250 | loss=0.181306
+STEP 0625/1250 | loss=0.052693
+STEP 0650/1250 | loss=0.242578
+STEP 0675/1250 | loss=0.288592
+STEP 0700/1250 | loss=0.143366
+STEP 0725/1250 | loss=0.502003
+STEP 0750/1250 | loss=0.227180
+STEP 0775/1250 | loss=0.330296
+STEP 0800/1250 | loss=0.070608
+STEP 0825/1250 | loss=0.247166
+STEP 0850/1250 | loss=0.096629
+STEP 0875/1250 | loss=0.360350
+STEP 0900/1250 | loss=0.520797
+STEP 0925/1250 | loss=0.370942
+STEP 0950/1250 | loss=0.072824
+STEP 0975/1250 | loss=0.055225
+STEP 1000/1250 | loss=0.144919
+STEP 1025/1250 | loss=0.082319
+STEP 1050/1250 | loss=0.283514
+STEP 1075/1250 | loss=0.061566
+STEP 1100/1250 | loss=0.143042
+STEP 1125/1250 | loss=0.125673
+STEP 1150/1250 | loss=0.144519
+STEP 1175/1250 | loss=0.194685
+STEP 1200/1250 | loss=0.022421
+STEP 1225/1250 | loss=0.352956
+STEP 1250/1250 | loss=0.203815
+{"epoch": 1, "epochs_target": 3, "completed_updates": 1250, "validation": {"loss": 0.1645495562463999, "accuracy": 0.9346, "samples": 5000}}
+STEP 0001/1250 | loss=0.044924
+STEP 0025/1250 | loss=0.007758
+STEP 0050/1250 | loss=0.150449
+STEP 0075/1250 | loss=0.008081
+STEP 0100/1250 | loss=0.019675
+STEP 0125/1250 | loss=0.034714
+STEP 0150/1250 | loss=0.019526
+STEP 0175/1250 | loss=0.057100
+STEP 0200/1250 | loss=0.035664
+STEP 0225/1250 | loss=0.018787
+STEP 0250/1250 | loss=0.012538
+STEP 0275/1250 | loss=0.724711
+STEP 0300/1250 | loss=0.007201
+STEP 0325/1250 | loss=0.034820
+STEP 0350/1250 | loss=0.138088
+STEP 0375/1250 | loss=0.118030
+STEP 0400/1250 | loss=0.145507
+STEP 0425/1250 | loss=0.227700
+STEP 0450/1250 | loss=0.016637
+STEP 0475/1250 | loss=0.148450
+STEP 0500/1250 | loss=0.017378
+STEP 0525/1250 | loss=0.152960
+STEP 0550/1250 | loss=0.030337
+STEP 0575/1250 | loss=0.006181
+STEP 0600/1250 | loss=0.006283
+STEP 0625/1250 | loss=0.034385
+STEP 0650/1250 | loss=0.237577
+STEP 0675/1250 | loss=0.048721
+STEP 0700/1250 | loss=0.373667
+STEP 0725/1250 | loss=0.013381
+STEP 0750/1250 | loss=0.017425
+STEP 0775/1250 | loss=0.046706
+STEP 0800/1250 | loss=0.041946
+STEP 0825/1250 | loss=0.067386
+STEP 0850/1250 | loss=0.265901
+STEP 0875/1250 | loss=0.049120
+STEP 0900/1250 | loss=0.318349
+STEP 0925/1250 | loss=0.071075
+STEP 0950/1250 | loss=0.104840
+STEP 0975/1250 | loss=0.027741
+STEP 1000/1250 | loss=0.086530
+STEP 1025/1250 | loss=0.031331
+STEP 1050/1250 | loss=0.103913
+STEP 1075/1250 | loss=0.034474
+STEP 1100/1250 | loss=0.022140
+STEP 1125/1250 | loss=0.047241
+STEP 1150/1250 | loss=0.015144
+STEP 1175/1250 | loss=0.127774
+STEP 1200/1250 | loss=0.389452
+STEP 1225/1250 | loss=0.017627
+STEP 1250/1250 | loss=0.006682
+{"epoch": 2, "epochs_target": 3, "completed_updates": 2500, "validation": {"loss": 0.16678646846115588, "accuracy": 0.9408, "samples": 5000}}
+STEP 0001/1250 | loss=0.047314
+STEP 0025/1250 | loss=0.006060
+STEP 0050/1250 | loss=0.006207
+STEP 0075/1250 | loss=0.168860
+STEP 0100/1250 | loss=0.010462
+STEP 0125/1250 | loss=0.029812
+STEP 0150/1250 | loss=0.017078
+STEP 0175/1250 | loss=0.020665
+STEP 0200/1250 | loss=0.002268
+STEP 0225/1250 | loss=0.004421
+STEP 0250/1250 | loss=0.014441
+STEP 0275/1250 | loss=0.003181
+STEP 0300/1250 | loss=0.099272
+STEP 0325/1250 | loss=0.004643
+STEP 0350/1250 | loss=0.004911
+STEP 0375/1250 | loss=0.025891
+STEP 0400/1250 | loss=0.004050
+STEP 0425/1250 | loss=0.001466
+STEP 0450/1250 | loss=0.002744
+STEP 0475/1250 | loss=0.003305
+STEP 0500/1250 | loss=0.075344
+STEP 0525/1250 | loss=0.051109
+STEP 0550/1250 | loss=0.012836
+STEP 0575/1250 | loss=0.002169
+STEP 0600/1250 | loss=0.022714
+STEP 0625/1250 | loss=0.000983
+STEP 0650/1250 | loss=0.002032
+STEP 0675/1250 | loss=0.003310
+STEP 0700/1250 | loss=0.029380
+STEP 0725/1250 | loss=0.009518
+STEP 0750/1250 | loss=0.014643
+STEP 0775/1250 | loss=0.001999
+STEP 0800/1250 | loss=0.006093
+STEP 0825/1250 | loss=0.003598
+STEP 0850/1250 | loss=0.029881
+STEP 0875/1250 | loss=0.131054
+STEP 0900/1250 | loss=0.008293
+STEP 0925/1250 | loss=0.010050
+STEP 0950/1250 | loss=0.012311
+STEP 0975/1250 | loss=0.002727
+STEP 1000/1250 | loss=0.384447
+STEP 1025/1250 | loss=0.004254
+STEP 1050/1250 | loss=0.221691
+STEP 1075/1250 | loss=0.005295
+STEP 1100/1250 | loss=0.008388
+STEP 1125/1250 | loss=0.003889
+STEP 1150/1250 | loss=0.001997
+STEP 1175/1250 | loss=0.002809
+STEP 1200/1250 | loss=0.002338
+STEP 1225/1250 | loss=0.003870
+STEP 1250/1250 | loss=0.015852
+{"epoch": 3, "epochs_target": 3, "completed_updates": 3750, "validation": {"loss": 0.17289795743077993, "accuracy": 0.9438, "samples": 5000}}
+{"experiment_id": "EXP-168", "completed_epochs": 3, "completed_optimizer_steps": 3750, "test": {"loss": 0.16933401976456866, "accuracy": 0.946, "samples": 25000}}
+Formal end: 2026-11-18T07:18:45-05:00
+Stopping POWER after post-baseline.
+STATUS: SUCCESS
+Power samples: 366
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp168_power
+---------------------------------------
+Begin Slurm Epilog: Nov-18-2026 07:19:07
+Job ID:        15804082
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G046_exp168_missing
+Resources:     cpu=8,gres/gpu:h200=1,mem=32G,node=1
+Rsrc Used:     cput=11:40:32,vmem=0,walltime=01:27:34,mem=10960K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-03-020-18-0
+---------------------------------------

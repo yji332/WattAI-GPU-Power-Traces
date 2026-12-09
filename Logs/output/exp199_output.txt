@@ -1,0 +1,24 @@
+Experiment: EXP-260
+Group: G069
+Expected GPU: A100
+NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+make: Nothing to be done for 'all'.
+========================================
+Experiment ID: EXP-260
+Model: BERT Base
+Dataset: /storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB_tokenized_512
+Batch Size: 16
+LR: 0.0001
+Epochs: 3
+Precision: BF16
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/3 | Training Loss: 0.3468 | Training Acc: 85.21% | Validation Loss: 0.2705 | Validation Acc: 90.06% | Epoch Time: 90.84 s
+EPOCH 02/3 | Training Loss: 0.1713 | Training Acc: 93.89% | Validation Loss: 0.2117 | Validation Acc: 92.38% | Epoch Time: 91.31 s
+EPOCH 03/3 | Training Loss: 0.0597 | Training Acc: 98.39% | Validation Loss: 0.2394 | Validation Acc: 92.48% | Epoch Time: 91.51 s
+===== FINAL RESULT =====
+Test Loss: 0.2624
+Test Accuracy: 91.92%
+Training Duration: 302.14 s
+STATUS: SUCCESS
+===== EXP-260 COMPLETE =====

@@ -1,0 +1,60 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-01-2026 10:19:05
+Job ID:    15913587
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G101_exp327_H100
+Partition: gpu-h100
+QOS:       inferno
+---------------------------------------
+Verified 65 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-327", "gpu": {"name": "NVIDIA H100 80GB HBM3", "memory_mib": 81123.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-327", "source_experiment_id": "EXP-194", "source_group": "G053", "group": "G101", "tag": "exp327", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "Llama_1B", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "Llama-3.2-1B", "stage_model_weights": false, "command": ["{python}", "{vendor}/llama1b_pretrain_memsafe.py", "--experiment-id", "EXP-327", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--seq-len", "512", "--lr", "0.0003", "--steps", "500", "--precision", "bf16", "--num-workers", "2"], "changes": ["Preserve llama1b_pretrain_memsafe.py inherited config.use_cache=True; no gradient checkpointing/accumulation.", "500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_Llama_1B_1GPU_H100_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "LLaMA", "Model": "Llama_1B", "Num_Parameters_M": 1000, "Num_Layers": 16, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "On", "Comparison_Group": "G101", "Comparison_Label": "Llama_1B_Pretraining_sequence_H100", "Variable_Changed": "Sequence_Length", "Level_Value": "512", "Experiment_ID": "EXP-327", "Notes": "EXP-194 -> H100\n500 updates\nKV cache On", "Done?": "No"}}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-327", "source_experiment_id": "EXP-194", "source_group": "G053", "group": "G101", "tag": "exp327", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "Llama_1B", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "Llama-3.2-1B", "stage_model_weights": false, "command": ["{python}", "{vendor}/llama1b_pretrain_memsafe.py", "--experiment-id", "EXP-327", "--data-dir", "{data}", "--model-dir", "{model}", "--batch-size", "16", "--seq-len", "512", "--lr", "0.0003", "--steps", "500", "--precision", "bf16", "--num-workers", "2"], "changes": ["Preserve llama1b_pretrain_memsafe.py inherited config.use_cache=True; no gradient checkpointing/accumulation.", "500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_Llama_1B_1GPU_H100_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "LLaMA", "Model": "Llama_1B", "Num_Parameters_M": 1000, "Num_Layers": 16, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "On", "Comparison_Group": "G101", "Comparison_Label": "Llama_1B_Pretraining_sequence_H100", "Variable_Changed": "Sequence_Length", "Level_Value": "512", "Experiment_ID": "EXP-327", "Notes": "EXP-194 -> H100\n500 updates\nKV cache On", "Done?": "No"}}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/llama1b_pretrain_memsafe.py", "--experiment-id", "EXP-327", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/WikiText103", "--model-dir", "/tmp/yji332/h100_15913587_exp327_hyisi5vf/model", "--batch-size", "16", "--seq-len", "512", "--lr", "0.0003", "--steps", "500", "--precision", "bf16", "--num-workers", "2"]}
+FORMAL_START 1796138362.6665401
+Experiment ID: EXP-327
+GPU: NVIDIA H100 80GB HBM3
+Batch Size: 16
+Sequence Length: 512
+Precision: BF16
+Weights: FROM SCRATCH (config only)
+STEP 001/500 | Loss 12.1753 | Step 0.91s | GPU 9.27 GiB
+STEP 025/500 | Loss 7.8106 | Step 0.25s | GPU 9.27 GiB
+STEP 050/500 | Loss 7.6816 | Step 0.25s | GPU 9.27 GiB
+STEP 075/500 | Loss 7.5206 | Step 0.25s | GPU 9.27 GiB
+STEP 100/500 | Loss 7.6231 | Step 0.25s | GPU 9.27 GiB
+STEP 125/500 | Loss 7.5777 | Step 0.25s | GPU 9.27 GiB
+STEP 150/500 | Loss 7.3277 | Step 0.25s | GPU 9.27 GiB
+STEP 175/500 | Loss 7.4093 | Step 0.25s | GPU 9.27 GiB
+STEP 200/500 | Loss 7.5704 | Step 0.25s | GPU 9.27 GiB
+STEP 225/500 | Loss 7.3179 | Step 0.25s | GPU 9.27 GiB
+STEP 250/500 | Loss 7.3346 | Step 0.25s | GPU 9.27 GiB
+STEP 275/500 | Loss 7.0679 | Step 0.25s | GPU 9.27 GiB
+STEP 300/500 | Loss 7.2770 | Step 0.25s | GPU 9.27 GiB
+STEP 325/500 | Loss 7.2322 | Step 0.25s | GPU 9.27 GiB
+STEP 350/500 | Loss 7.2805 | Step 0.26s | GPU 9.27 GiB
+STEP 375/500 | Loss 6.9073 | Step 0.26s | GPU 9.27 GiB
+STEP 400/500 | Loss 6.8536 | Step 0.25s | GPU 9.27 GiB
+STEP 425/500 | Loss 7.2820 | Step 0.26s | GPU 9.27 GiB
+STEP 450/500 | Loss 7.2955 | Step 0.26s | GPU 9.27 GiB
+STEP 475/500 | Loss 7.1488 | Step 0.25s | GPU 9.27 GiB
+STEP 500/500 | Loss 7.1567 | Step 0.26s | GPU 9.27 GiB
+Training Duration: 100.99 s
+Peak GPU Memory Allocated: 32.10 GiB
+STATUS: SUCCESS
+FORMAL_END 1796138532.0607789
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp327_power
+---------------------------------------
+Begin Slurm Epilog: Dec-01-2026 10:22:23
+Job ID:        15913587
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G101_exp327_H100
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=00:26:56,vmem=0,walltime=00:03:22,mem=11016K,energy_used=0
+Partition:     gpu-h100
+QOS:           inferno
+Nodes:         atl1-1-03-008-27-0
+---------------------------------------

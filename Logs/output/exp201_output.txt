@@ -1,0 +1,24 @@
+Experiment: EXP-198
+Group: G054
+Expected GPU: A100
+NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+make: Nothing to be done for 'all'.
+========================================
+Experiment ID: EXP-198
+Model: BERT Base
+Dataset: /storage/scratch1/7/yji332/GPU_PROFILE/datasets/IMDB_tokenized_512
+Batch Size: 16
+LR: 2e-05
+Epochs: 3
+Precision: BF16
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/3 | Training Loss: 0.2456 | Training Acc: 90.03% | Validation Loss: 0.1745 | Validation Acc: 93.50% | Epoch Time: 91.65 s
+EPOCH 02/3 | Training Loss: 0.1079 | Training Acc: 96.52% | Validation Loss: 0.1853 | Validation Acc: 93.74% | Epoch Time: 91.68 s
+EPOCH 03/3 | Training Loss: 0.0428 | Training Acc: 98.84% | Validation Loss: 0.2133 | Validation Acc: 93.56% | Epoch Time: 91.42 s
+===== FINAL RESULT =====
+Test Loss: 0.2096
+Test Accuracy: 93.82%
+Training Duration: 303.21 s
+STATUS: SUCCESS
+===== EXP-198 COMPLETE =====

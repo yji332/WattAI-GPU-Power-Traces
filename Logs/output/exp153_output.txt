@@ -1,0 +1,64 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-04-2026 10:25:38
+Job ID:    16588247
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G118_exp350_H200
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 45 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-350", "gpu": {"name": "NVIDIA H200", "memory_mib": 143200.5, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-350", "source_experiment_id": "EXP-130", "source_group": "G034", "group": "G118", "tag": "exp350", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "BERT_Large", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "bert-large-uncased", "stage_model_weights": false, "command": ["{python}", "{vendor}/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-350", "--kind", "bert_large", "--data-dir", "{data}", "--model-dir", "{model}", "--local-batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"], "changes": ["500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_BERT_Large_1GPU_H200_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Large", "Num_Parameters_M": 340, "Num_Layers": 24, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G118", "Comparison_Label": "BERT_Large_Pretraining_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "16", "Experiment_ID": "EXP-350", "Notes": "H100 EXP-314\nEXP-130 -> H200\n500 updates", "Done?": "No"}, "h100_experiment_id": "EXP-314", "h100_group": "G090"}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-350", "source_experiment_id": "EXP-130", "source_group": "G034", "group": "G118", "tag": "exp350", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 16, "precision": "bf16", "dataset": "WikiText103", "model_name": "BERT_Large", "lr": 0.0003, "epochs": null, "steps": 500, "seq_len": 512, "optimizer": "AdamW", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "updates", "model": "bert-large-uncased", "stage_model_weights": false, "command": ["{python}", "{vendor}/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-350", "--kind", "bert_large", "--data-dir", "{data}", "--model-dir", "{model}", "--local-batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"], "changes": ["500 optimizer updates; Epochs is not a stopping limit for this workload."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Language_LLM_Training_Pretraining_Offline_BERT_Large_1GPU_H200_Single_BF16_BS16_DSWikiText103_SEQ512_PyTorch_PCAP100", "Job_Type": "LLM_Training", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Language", "Stage": "Pretraining", "Serving_Mode": "Offline", "Model_Family": "BERT", "Model": "BERT_Large", "Num_Parameters_M": 340, "Num_Layers": 24, "Dataset": "WikiText103", "Input_Resolution": null, "Sequence_Length": 512, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 16, "Learning_Rate": 0.0003, "Optimizer": "AdamW", "Epochs": null, "Training_Steps": 500, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "BF16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": "Off", "Comparison_Group": "G118", "Comparison_Label": "BERT_Large_Pretraining_Offline_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "16", "Experiment_ID": "EXP-350", "Notes": "H100 EXP-314\nEXP-130 -> H200\n500 updates", "Done?": "No"}, "h100_experiment_id": "EXP-314", "h100_group": "G090"}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_localdata_rerun_20261203 2/h200/workloads/h200_sources_20261123/pretrain_language_fixedsteps.py", "--experiment-id", "EXP-350", "--kind", "bert_large", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/WikiText103", "--model-dir", "/tmp/yji332/h200_16588247_exp350_x90glvh1/model", "--local-batch-size", "16", "--seq-len", "512", "--steps", "500", "--lr", "0.0003", "--expected-world-size", "1"]}
+FORMAL_START 1796397955.1931283
+Experiment ID: EXP-350
+Model kind: bert_large
+GPU: NVIDIA H200
+World size: 1
+Local batch: 16
+Global batch: 16
+Seq: 512 | BF16 | steps=500
+Weights: FROM SCRATCH
+STEP 001/500 | Loss 10.5740 | 0.416s
+Token indices sequence length is longer than the specified maximum sequence length for this model (647 > 512). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (591 > 512). Running this sequence through the model will result in indexing errors
+STEP 025/500 | Loss 7.5818 | 0.102s
+STEP 050/500 | Loss 7.4987 | 0.104s
+STEP 075/500 | Loss 7.6278 | 0.103s
+STEP 100/500 | Loss 7.2052 | 0.104s
+STEP 125/500 | Loss 7.1890 | 0.105s
+STEP 150/500 | Loss 7.4439 | 0.104s
+STEP 175/500 | Loss 7.2895 | 0.105s
+STEP 200/500 | Loss 7.2249 | 0.105s
+STEP 225/500 | Loss 7.4984 | 0.104s
+STEP 250/500 | Loss 7.3479 | 0.104s
+STEP 275/500 | Loss 7.2948 | 0.106s
+STEP 300/500 | Loss 7.3219 | 0.104s
+STEP 325/500 | Loss 7.2860 | 0.105s
+STEP 350/500 | Loss 7.2823 | 0.103s
+STEP 375/500 | Loss 7.4990 | 0.103s
+STEP 400/500 | Loss 7.2009 | 0.104s
+STEP 425/500 | Loss 7.2266 | 0.106s
+STEP 450/500 | Loss 7.4801 | 0.104s
+STEP 475/500 | Loss 7.2862 | 0.106s
+STEP 500/500 | Loss 7.2536 | 0.104s
+Training Duration: 37.90 s
+Peak GPU Memory Allocated: 14.77 GiB
+STATUS: SUCCESS
+FORMAL_END 1796398006.4463537
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp350_power
+---------------------------------------
+Begin Slurm Epilog: Dec-04-2026 10:27:00
+Job ID:        16588247
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G118_exp350_H200
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=00:11:44,vmem=0,walltime=00:01:28,mem=11148K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-02-014-9-0
+---------------------------------------
