@@ -30,7 +30,7 @@ The collection contains **304 power trace files**. Files with the same
 
 [`Workload_Experiment_Matrix.xlsx`](Workload_Experiment_Matrix.xlsx) has two sheets:
 
-- **Experiments:** one row per experiment, including its configuration and result status.
+- **Experiments:** one row per experiment, including its configuration.
 - **Group Compare:** experiments organized into comparison groups. An experiment
   may appear in multiple groups; highlighted cells identify the compared variables.
 
