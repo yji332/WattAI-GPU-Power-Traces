@@ -1,0 +1,22 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+POWER node_rank=1 local_gpu=0 global_gpu=2 bus=0000:25:00.0
+POWER node_rank=0 local_gpu=0 global_gpu=0 bus=0000:25:00.0
+POWER node_rank=1 local_gpu=1 global_gpu=3 bus=0000:C1:00.0
+POWER node_rank=0 local_gpu=1 global_gpu=1 bus=0000:C1:00.0
+POWER node_rank=0 start_unix_s=1795189186.568020
+POWER node_rank=1 start_unix_s=1795189186.563009
+/storage/home/hcoda1/7/yji332/.local/lib/python3.9/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/storage/home/hcoda1/7/yji332/.local/lib/python3.9/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/storage/home/hcoda1/7/yji332/.local/lib/python3.9/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/storage/home/hcoda1/7/yji332/.local/lib/python3.9/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once

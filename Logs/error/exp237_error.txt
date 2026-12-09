@@ -1,0 +1,13 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.05s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.05s/it]
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  25%|██▌       | 1/4 [00:01<00:03,  1.06s/it]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 4/4 [00:01<00:00,  3.62it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 97.90it/s]
+2026-12-01 09:54:37,865 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-12-01 09:54:38,335 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-12-01 09:54:39,855 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 0 configs to /tmp/yji332/h200_16061822_exp357_5q7mtxfv/cache/vllm/flashinfer_autotune_cache/0.7.0.post1/90a/f2410ff3f990b37bb26f5f5f9790b7bebf53e0a72c7d3974ba7ec926b8975dbf/autotune_configs.json (0 new, 0 from previous config)
+2026-12-01 09:54:42,042 - INFO - core.py:564 - flashinfer.jit: Building JIT module sampling; this can take several minutes on first use.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 4/4 [00:00<00:00, 64.28it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/3 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 3/3 [00:00<00:00, 106.03it/s]
+POWER mapped_bus=0000:3B:00.0 interval_s=5 start_unix_s=1796137092.931829

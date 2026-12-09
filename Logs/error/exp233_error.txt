@@ -1,0 +1,16 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.95it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.95it/s]
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/3 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  33%|███▎      | 1/3 [00:00<00:00,  2.59it/s]Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 2/3 [00:01<00:00,  1.80it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 3/3 [00:01<00:00,  2.69it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 33.95it/s]
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/3 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 3/3 [00:00<00:00, 64.71it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 81.50it/s]
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-02-018-25-0.pace.gatech.edu
+Numdevices: 1 
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-10-18T02:35:04.370] error: *** STEP 14147346.0 ON atl1-1-02-018-25-0 CANCELLED AT 2026-10-18T02:35:04 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-25-0: task 0: Killed

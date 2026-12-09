@@ -1,0 +1,10 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Some weights of LlamaForSequenceClassification were not initialized from the model checkpoint at /tmp/yji332/next_15804092_exp210.3MKM5f/model and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-35-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:25:00.0

@@ -1,0 +1,13 @@
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-27-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:C1:00.0
+Some weights of LlamaForSequenceClassification were not initialized from the model checkpoint at /tmp/yji332/14674391/exp146/model and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-01T08:32:27.724] error: *** STEP 14674391.0 ON atl1-1-02-018-27-0 CANCELLED AT 2026-11-01T08:32:27 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-27-0: task 0: Killed

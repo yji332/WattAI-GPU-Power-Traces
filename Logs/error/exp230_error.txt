@@ -1,0 +1,21 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.15s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.15s/it]
+
+/storage/scratch1/7/yji332/GPU_PROFILE/.venv-vllm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py:321: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  20%|██        | 1/5 [00:01<00:06,  1.64s/it]Capturing CUDA graphs (PIECEWISE):  40%|████      | 2/5 [00:03<00:05,  1.71s/it]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:05<00:00,  1.03it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:05<00:00,  1.08s/it]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 47.53it/s]
+2026-10-18 06:03:46,841 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-10-18 06:03:47,011 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-10-18 06:03:48,086 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 0 configs to /storage/scratch1/7/yji332/GPU_PROFILE/.cache/vllm/flashinfer_autotune_cache/0.7.0.post1/90a/57497411d5fd5b78df9d22c526d47955cecb8806640c59bfdaa7e92b76c9c14b/autotune_configs.json (0 new, 0 from previous config)
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 4/5 [00:00<00:00, 34.79it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 35.00it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 48.05it/s]
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-03-020-11-0.pace.gatech.edu
+Numdevices: 1 
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-10-18T06:06:03.042] error: *** STEP 14147352.0 ON atl1-1-03-020-11-0 CANCELLED AT 2026-10-18T06:06:03 DUE to SIGNAL Killed ***
+srun: error: atl1-1-03-020-11-0: task 0: Killed

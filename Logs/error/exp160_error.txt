@@ -1,0 +1,14 @@
+[2026-11-13T11:05:55.845] error: couldn't chdir to `/tmp/yji332/next_15535064_exp267.bUIfvg': No such file or directory: going to /tmp instead
+[2026-11-13T11:06:08.882] error: couldn't chdir to `/tmp/yji332/next_15535064_exp267.bUIfvg/pwrbuild': No such file or directory: going to /tmp instead
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-33-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:C1:00.0
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-13T11:09:11.191] error: *** STEP 15535064.1 ON atl1-1-02-018-33-0 CANCELLED AT 2026-11-13T11:09:11 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-33-0: task 0: Killed
