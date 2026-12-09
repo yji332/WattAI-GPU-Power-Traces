@@ -19,7 +19,7 @@ experiment matrix, execution logs, visualization notebook, and workload code.
 └── Code/
     ├── workloads/                  # Training and inference workloads
     ├── scripts/                    # Power collection and supporting scripts
-    ├── models/                     # Model download instructions; local assets excluded from Git
+    ├── models/                     # Model download instructions
     └── datasets/                   # Dataset download and preparation instructions
 ```
 
