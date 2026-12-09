@@ -1,0 +1,76 @@
+========================================
+Experiment: EXP-056
+Model: ResNet50
+Dataset: ImageNet100
+GPU Count: 1
+Local Batch Size: 16
+Global Batch Size: 16
+Precision: FP32
+GPU SKU target: A100 PCIe 40GB
+Nodes: 1
+SLURM_NTASKS: 1
+SLURM_JOB_ID: 13586601
+========================================
+===== NODE / GPU CHECK =====
+atl1-1-02-018-31-0
+HOST=atl1-1-02-018-31-0.pace.gatech.edu LOCALID=0
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+MASTER_ADDR=atl1-1-02-018-31-0
+MASTER_PORT=26601
+make: Nothing to be done for 'all'.
+Power logger running with PID=1415168
+===== START TRAINING =====
+Training command start: 2026-09-28T02:22:58-04:00
+========================================
+Experiment ID: EXP-056
+Model: ResNet50
+Dataset: ImageNet100
+World Size / GPU Count: 1
+Local Batch Size: 16
+Global Batch Size: 16
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 4.6919 | Training Acc: 1.44% | Validation Loss: 4.4795 | Validation Acc: 2.24% | Epoch Time: 166.34 s
+EPOCH 02/15 | Training Loss: 4.4058 | Training Acc: 3.34% | Validation Loss: 4.2141 | Validation Acc: 4.87% | Epoch Time: 166.94 s
+EPOCH 03/15 | Training Loss: 4.1204 | Training Acc: 7.47% | Validation Loss: 4.0629 | Validation Acc: 9.02% | Epoch Time: 167.50 s
+EPOCH 04/15 | Training Loss: 3.8782 | Training Acc: 10.69% | Validation Loss: 3.7471 | Validation Acc: 12.80% | Epoch Time: 166.71 s
+EPOCH 05/15 | Training Loss: 3.7266 | Training Acc: 13.20% | Validation Loss: 3.6324 | Validation Acc: 13.77% | Epoch Time: 166.00 s
+EPOCH 06/15 | Training Loss: 3.6116 | Training Acc: 14.95% | Validation Loss: 3.5070 | Validation Acc: 15.89% | Epoch Time: 166.32 s
+EPOCH 07/15 | Training Loss: 3.5106 | Training Acc: 16.62% | Validation Loss: 3.3304 | Validation Acc: 19.71% | Epoch Time: 165.94 s
+EPOCH 08/15 | Training Loss: 3.4192 | Training Acc: 18.47% | Validation Loss: 3.2124 | Validation Acc: 22.38% | Epoch Time: 201.97 s
+EPOCH 09/15 | Training Loss: 3.3354 | Training Acc: 19.88% | Validation Loss: 3.1574 | Validation Acc: 23.85% | Epoch Time: 170.22 s
+EPOCH 10/15 | Training Loss: 3.2240 | Training Acc: 22.04% | Validation Loss: 3.2859 | Validation Acc: 21.46% | Epoch Time: 168.54 s
+EPOCH 11/15 | Training Loss: 3.1010 | Training Acc: 24.53% | Validation Loss: 2.8332 | Validation Acc: 30.53% | Epoch Time: 165.86 s
+EPOCH 12/15 | Training Loss: 2.9480 | Training Acc: 27.90% | Validation Loss: 2.7103 | Validation Acc: 31.99% | Epoch Time: 169.35 s
+EPOCH 13/15 | Training Loss: 2.7798 | Training Acc: 31.55% | Validation Loss: 2.5580 | Validation Acc: 35.73% | Epoch Time: 169.43 s
+EPOCH 14/15 | Training Loss: 2.5937 | Training Acc: 35.47% | Validation Loss: 2.2471 | Validation Acc: 43.13% | Epoch Time: 166.51 s
+EPOCH 15/15 | Training Loss: 2.4308 | Training Acc: 39.22% | Validation Loss: 2.0853 | Validation Acc: 46.16% | Epoch Time: 186.45 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-056
+GPU Count: 1
+Local Batch Size: 16
+Global Batch Size: 16
+Validation Loss: 2.0853
+Validation Accuracy: 46.16%
+Training Duration: 2564.10 s
+Total Script Duration: 2574.57 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 2579 s
+Training command end: 2026-09-28T03:05:57-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp056_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp056_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp056_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp056_status.txt

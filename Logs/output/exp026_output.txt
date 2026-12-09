@@ -1,0 +1,93 @@
+========================================
+Experiment: EXP-083
+Model: ResNet50
+Dataset: CIFAR10
+GPU: A100 x 1
+Batch Size: 32
+Optimizer: RMSprop
+Learning Rate: 0.1
+Epochs: 15
+SLURM_JOB_ID: 13441553
+SLURM_ARRAY_TASK_ID: 3
+========================================
+Dataset check: OK
+===== GPU / PYTHON CHECK =====
+CUDA_VISIBLE_DEVICES=0
+Thu Sep 24 21:20:56 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:25:00.0 Off |                    0 |
+| N/A   49C    P0             47W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+GPU: NVIDIA A100-PCIE-40GB
+Torch: 2.8.0+cu128
+Torchvision: 0.23.0+cu128
+===== BUILD POWER LOGGER =====
+make: Nothing to be done for 'all'.
+===== START POWER LOGGER =====
+Power logger running with PID=1592957
+===== START TRAINING =====
+Training command start: 2026-09-24T21:21:23-04:00
+===== CONFIG =====
+Experiment ID: EXP-083
+Model: ResNet50 (custom implementation)
+Dataset: CIFAR10
+Global Batch Size: 32
+Epochs: 15
+Optimizer: RMSprop
+Learning Rate: 0.1
+Weight Decay: 0.0005
+Scheduler: CosineAnnealingLR
+Seed: 42
+Train samples: 40000
+Validation samples: 10000
+Test samples: 10000
+Per-GPU Batch Size: 32
+EPOCH 01/15 | Training Loss: 10.118 | Training Acc: 10.99% | Validation Loss: 108.437 | Validation Acc: 10.10% | Epoch Time: 30.02 s
+EPOCH 02/15 | Training Loss: 3.909 | Training Acc: 10.02% | Validation Loss: 607.685 | Validation Acc: 10.26% | Epoch Time: 29.88 s
+EPOCH 03/15 | Training Loss: 3.760 | Training Acc: 10.00% | Validation Loss: 2052075.750 | Validation Acc: 10.35% | Epoch Time: 30.03 s
+EPOCH 04/15 | Training Loss: 3.592 | Training Acc: 10.21% | Validation Loss: 35036016.000 | Validation Acc: 9.98% | Epoch Time: 29.79 s
+EPOCH 05/15 | Training Loss: 3.127 | Training Acc: 9.90% | Validation Loss: 168831.750 | Validation Acc: 10.06% | Epoch Time: 29.82 s
+EPOCH 06/15 | Training Loss: 2.847 | Training Acc: 9.80% | Validation Loss: 82.358 | Validation Acc: 10.24% | Epoch Time: 29.85 s
+EPOCH 07/15 | Training Loss: 2.686 | Training Acc: 10.00% | Validation Loss: 16.074 | Validation Acc: 9.99% | Epoch Time: 30.29 s
+EPOCH 08/15 | Training Loss: 2.555 | Training Acc: 9.99% | Validation Loss: 3652942592.000 | Validation Acc: 10.35% | Epoch Time: 30.19 s
+EPOCH 09/15 | Training Loss: 2.454 | Training Acc: 10.00% | Validation Loss: 192812368.000 | Validation Acc: 10.24% | Epoch Time: 30.37 s
+EPOCH 10/15 | Training Loss: 2.378 | Training Acc: 9.98% | Validation Loss: 3.201 | Validation Acc: 10.24% | Epoch Time: 30.10 s
+EPOCH 11/15 | Training Loss: 2.341 | Training Acc: 10.23% | Validation Loss: 5431.238 | Validation Acc: 9.63% | Epoch Time: 30.26 s
+EPOCH 12/15 | Training Loss: 2.317 | Training Acc: 10.03% | Validation Loss: 17.928 | Validation Acc: 10.35% | Epoch Time: 30.40 s
+EPOCH 13/15 | Training Loss: 2.309 | Training Acc: 9.94% | Validation Loss: 2.310 | Validation Acc: 9.67% | Epoch Time: 30.22 s
+EPOCH 14/15 | Training Loss: 2.303 | Training Acc: 9.97% | Validation Loss: 2.303 | Validation Acc: 9.98% | Epoch Time: 30.39 s
+EPOCH 15/15 | Training Loss: 2.303 | Training Acc: 9.85% | Validation Loss: 2.303 | Validation Acc: 9.67% | Epoch Time: 30.18 s
+===== FINAL RESULT =====
+Experiment ID: EXP-083
+Batch Size: 32
+Optimizer: RMSprop
+Learning Rate: 0.1
+Epochs: 15
+Test Loss: 2.303
+Test Accuracy: 10.00%
+Training Duration: 451.80 s
+Total Script Duration: 456.05 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 471 s
+Training command end: 2026-09-24T21:29:14-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp083_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp083_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp083_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp083_status.txt

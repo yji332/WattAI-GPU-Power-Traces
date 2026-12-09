@@ -1,0 +1,72 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-04-2026 09:33:05
+Job ID:    16588243
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G116_exp348_H200
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 45 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-348", "gpu": {"name": "NVIDIA H200", "memory_mib": 143200.5, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-348", "source_experiment_id": "EXP-097", "source_group": "G026", "group": "G116", "tag": "exp348", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 32, "precision": "fp32", "dataset": "ImageNet100", "model_name": "ResNet50", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_imagenet100_resolution_arch.py", "--experiment-id", "EXP-348", "--model", "ResNet50", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--resolution", "224"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule.", "Actual dataset ImageNet100, not matrix ImageNet1K.", "2026-12-03 rerun: copy full ImageNet100/IMDB dataset from shared scratch into this job's node-local /tmp directory before starting the sampler/workload. Dataset content and training parameters unchanged; copy timing saved separately."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ResNet50_1GPU_H200_Single_FP32_BS32_DSImageNet100_RES224_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ResNet", "Model": "ResNet50", "Num_Parameters_M": 25.6, "Num_Layers": 50, "Dataset": "ImageNet100", "Input_Resolution": 224, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G116", "Comparison_Label": "ResNet50_resolution_H200", "Variable_Changed": "Input_Resolution", "Level_Value": "224", "Experiment_ID": "EXP-348", "Notes": "H100 EXP-312\nEXP-097 -> H200\n15 epochs\nImageNet100", "Done?": "No"}, "h100_experiment_id": "EXP-312", "h100_group": "G088", "stage_data_local": true}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+DATA_STAGE_START /storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100 -> /tmp/yji332/h200_16588243_exp348_6bwq3upt/data
+DATA_STAGE_DONE {"source": "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100", "destination": "/tmp/yji332/h200_16588243_exp348_6bwq3upt/data", "files": 65006, "bytes": 2549390717, "elapsed_s": 1871.6905140799936, "free_bytes_before": 30505853964288, "measurement": "copy completed before sampler and FORMAL_START"}
+{"config": {"experiment_id": "EXP-348", "source_experiment_id": "EXP-097", "source_group": "G026", "group": "G116", "tag": "exp348", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 32, "precision": "fp32", "dataset": "ImageNet100", "model_name": "ResNet50", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_imagenet100_resolution_arch.py", "--experiment-id", "EXP-348", "--model", "ResNet50", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--resolution", "224"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule.", "Actual dataset ImageNet100, not matrix ImageNet1K.", "2026-12-03 rerun: copy full ImageNet100/IMDB dataset from shared scratch into this job's node-local /tmp directory before starting the sampler/workload. Dataset content and training parameters unchanged; copy timing saved separately."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ResNet50_1GPU_H200_Single_FP32_BS32_DSImageNet100_RES224_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ResNet", "Model": "ResNet50", "Num_Parameters_M": 25.6, "Num_Layers": 50, "Dataset": "ImageNet100", "Input_Resolution": 224, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G116", "Comparison_Label": "ResNet50_resolution_H200", "Variable_Changed": "Input_Resolution", "Level_Value": "224", "Experiment_ID": "EXP-348", "Notes": "H100 EXP-312\nEXP-097 -> H200\n15 epochs\nImageNet100", "Done?": "No"}, "h100_experiment_id": "EXP-312", "h100_group": "G088", "stage_data_local": true}, "command": ["/usr/bin/python3.9", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_localdata_rerun_20261203 2/h200/workloads/h200_sources_20261123/train_imagenet100_resolution_arch.py", "--experiment-id", "EXP-348", "--model", "ResNet50", "--data-dir", "/tmp/yji332/h200_16588243_exp348_6bwq3upt/data", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--resolution", "224"]}
+FORMAL_START 1796396677.0412726
+========================================
+Experiment ID: EXP-348
+Model: ResNet50
+Dataset: ImageNet100
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Input Resolution: 224
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+CUDA matmul TF32: False
+cuDNN TF32: False
+GPU: NVIDIA H200
+========================================
+EPOCH 01/15 | Training Loss: 4.7130 | Training Acc: 1.50% | Validation Loss: 4.4527 | Validation Acc: 2.50% | Epoch Time: 80.52 s
+EPOCH 02/15 | Training Loss: 4.3137 | Training Acc: 4.43% | Validation Loss: 4.1705 | Validation Acc: 6.61% | Epoch Time: 79.48 s
+EPOCH 03/15 | Training Loss: 4.0598 | Training Acc: 7.86% | Validation Loss: 3.8387 | Validation Acc: 10.37% | Epoch Time: 79.39 s
+EPOCH 04/15 | Training Loss: 3.7571 | Training Acc: 12.27% | Validation Loss: 3.5713 | Validation Acc: 15.30% | Epoch Time: 79.47 s
+EPOCH 05/15 | Training Loss: 3.5136 | Training Acc: 16.45% | Validation Loss: 3.3122 | Validation Acc: 19.28% | Epoch Time: 79.44 s
+EPOCH 06/15 | Training Loss: 3.3538 | Training Acc: 19.31% | Validation Loss: 3.2014 | Validation Acc: 21.40% | Epoch Time: 79.49 s
+EPOCH 07/15 | Training Loss: 3.2028 | Training Acc: 22.40% | Validation Loss: 3.3174 | Validation Acc: 21.08% | Epoch Time: 79.43 s
+EPOCH 08/15 | Training Loss: 3.0705 | Training Acc: 25.12% | Validation Loss: 3.1347 | Validation Acc: 23.63% | Epoch Time: 79.45 s
+EPOCH 09/15 | Training Loss: 2.9310 | Training Acc: 27.85% | Validation Loss: 2.8711 | Validation Acc: 29.23% | Epoch Time: 79.44 s
+EPOCH 10/15 | Training Loss: 2.8011 | Training Acc: 30.23% | Validation Loss: 2.8363 | Validation Acc: 30.39% | Epoch Time: 79.42 s
+EPOCH 11/15 | Training Loss: 2.6499 | Training Acc: 33.79% | Validation Loss: 2.4094 | Validation Acc: 39.27% | Epoch Time: 79.42 s
+EPOCH 12/15 | Training Loss: 2.4988 | Training Acc: 37.36% | Validation Loss: 2.2885 | Validation Acc: 41.14% | Epoch Time: 79.42 s
+EPOCH 13/15 | Training Loss: 2.3083 | Training Acc: 41.35% | Validation Loss: 2.0238 | Validation Acc: 47.38% | Epoch Time: 79.40 s
+EPOCH 14/15 | Training Loss: 2.1392 | Training Acc: 45.30% | Validation Loss: 1.8222 | Validation Acc: 51.79% | Epoch Time: 79.41 s
+EPOCH 15/15 | Training Loss: 1.9945 | Training Acc: 48.84% | Validation Loss: 1.7012 | Validation Acc: 54.66% | Epoch Time: 79.41 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-348
+Validation Loss: 1.7012
+Validation Accuracy: 54.66%
+Training Duration: 1192.58 s
+Total Script Duration: 1203.44 s
+STATUS: SUCCESS
+FORMAL_END 1796397887.057912
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp348_power
+---------------------------------------
+Begin Slurm Epilog: Dec-04-2026 10:25:05
+Job ID:        16588243
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G116_exp348_H200
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=06:56:40,vmem=0,walltime=00:52:05,mem=11208K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-02-014-9-0
+---------------------------------------

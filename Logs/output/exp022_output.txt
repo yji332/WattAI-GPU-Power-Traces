@@ -1,0 +1,108 @@
+========================================
+Experiment: EXP-059
+Model: ResNet50
+Dataset: ImageNet100
+GPU Count: 8
+Local Batch Size: 16
+Global Batch Size: 128
+Precision: FP32
+GPU SKU target: A100 PCIe 40GB
+Nodes: 4
+SLURM_NTASKS: 8
+SLURM_JOB_ID: 13586604
+========================================
+===== NODE / GPU CHECK =====
+atl1-1-02-018-25-0
+atl1-1-02-018-27-0
+atl1-1-02-018-29-0
+atl1-1-02-018-31-0
+HOST=atl1-1-02-018-31-0.pace.gatech.edu LOCALID=1
+HOST=atl1-1-02-018-31-0.pace.gatech.edu LOCALID=0
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+HOST=atl1-1-02-018-25-0.pace.gatech.edu LOCALID=1
+HOST=atl1-1-02-018-25-0.pace.gatech.edu LOCALID=0
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+HOST=atl1-1-02-018-27-0.pace.gatech.edu LOCALID=0
+HOST=atl1-1-02-018-27-0.pace.gatech.edu LOCALID=1
+HOST=atl1-1-02-018-29-0.pace.gatech.edu LOCALID=0
+HOST=atl1-1-02-018-29-0.pace.gatech.edu LOCALID=1
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+MASTER_ADDR=atl1-1-02-018-25-0
+MASTER_PORT=26604
+make: Nothing to be done for 'all'.
+Power logger running with PID=1745670
+===== START TRAINING =====
+Training command start: 2026-10-03T02:18:53-04:00
+========================================
+Experiment ID: EXP-059
+Model: ResNet50
+Dataset: ImageNet100
+World Size / GPU Count: 8
+Local Batch Size: 16
+Global Batch Size: 128
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 4.8912 | Training Acc: 1.37% | Validation Loss: 4.5113 | Validation Acc: 2.21% | Epoch Time: 40.53 s
+EPOCH 02/15 | Training Loss: 4.3913 | Training Acc: 3.40% | Validation Loss: 4.2232 | Validation Acc: 5.14% | Epoch Time: 23.48 s
+EPOCH 03/15 | Training Loss: 4.1846 | Training Acc: 5.79% | Validation Loss: 4.0005 | Validation Acc: 8.41% | Epoch Time: 23.58 s
+EPOCH 04/15 | Training Loss: 3.9630 | Training Acc: 8.91% | Validation Loss: 3.7786 | Validation Acc: 11.74% | Epoch Time: 23.53 s
+EPOCH 05/15 | Training Loss: 3.7424 | Training Acc: 12.29% | Validation Loss: 3.8307 | Validation Acc: 12.20% | Epoch Time: 23.54 s
+EPOCH 06/15 | Training Loss: 3.5582 | Training Acc: 15.51% | Validation Loss: 3.4173 | Validation Acc: 17.45% | Epoch Time: 23.54 s
+EPOCH 07/15 | Training Loss: 3.3952 | Training Acc: 18.54% | Validation Loss: 3.2941 | Validation Acc: 20.54% | Epoch Time: 23.48 s
+EPOCH 08/15 | Training Loss: 3.2318 | Training Acc: 21.77% | Validation Loss: 2.9975 | Validation Acc: 25.40% | Epoch Time: 23.44 s
+EPOCH 09/15 | Training Loss: 3.0815 | Training Acc: 24.72% | Validation Loss: 2.9505 | Validation Acc: 26.22% | Epoch Time: 23.48 s
+EPOCH 10/15 | Training Loss: 2.9148 | Training Acc: 28.01% | Validation Loss: 3.6130 | Validation Acc: 27.95% | Epoch Time: 23.46 s
+EPOCH 11/15 | Training Loss: 2.7628 | Training Acc: 31.08% | Validation Loss: 4.0254 | Validation Acc: 33.32% | Epoch Time: 23.48 s
+EPOCH 12/15 | Training Loss: 2.6071 | Training Acc: 34.48% | Validation Loss: 2.5874 | Validation Acc: 40.39% | Epoch Time: 23.60 s
+EPOCH 13/15 | Training Loss: 2.4542 | Training Acc: 37.88% | Validation Loss: 2.1892 | Validation Acc: 43.65% | Epoch Time: 23.64 s
+EPOCH 14/15 | Training Loss: 2.3432 | Training Acc: 40.80% | Validation Loss: 2.1609 | Validation Acc: 48.25% | Epoch Time: 23.50 s
+EPOCH 15/15 | Training Loss: 2.2576 | Training Acc: 42.83% | Validation Loss: 2.2291 | Validation Acc: 49.45% | Epoch Time: 23.52 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-059
+GPU Count: 8
+Local Batch Size: 16
+Global Batch Size: 128
+Validation Loss: 2.2291
+Validation Accuracy: 49.45%
+Training Duration: 369.83 s
+Total Script Duration: 373.66 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 381 s
+Training command end: 2026-10-03T02:25:14-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp059_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp059_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp059_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp059_status.txt

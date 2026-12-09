@@ -1,0 +1,70 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-20-2026 11:48:26
+Job ID:    15835000
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  rerun_G013_exp042
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 31 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-042", "gpu": {"name": "NVIDIA A100-PCIE-40GB", "memory_mib": 40470.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-042", "tag": "exp042", "group": "G013", "kind": "train", "dataset": "ImageNet100", "model": "ResNet50", "workload": "train_imagenet100_precision.py", "gpu": "A100", "batch": 32, "lr": 0.1, "optimizer": "SGD", "epochs": 15, "precision": "FP32", "default_submit": true, "precision_argument": true, "workload_unchanged": true}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+FORMAL_START 1795193322.6123075
+/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_rerun_audit_20261118 2/workloads/train_imagenet100_precision.py:263: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=(args.precision == "FP16"))
+========================================
+Experiment ID: EXP-042
+Model: ResNet50
+Dataset: ImageNet100
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Resolution: 224
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+CUDA matmul TF32: False
+cuDNN TF32: False
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/15 | Training Loss: 4.6992 | Training Acc: 1.53% | Validation Loss: 4.4279 | Validation Acc: 2.93% | Epoch Time: 599.62 s
+EPOCH 02/15 | Training Loss: 4.3528 | Training Acc: 3.72% | Validation Loss: 4.2200 | Validation Acc: 6.08% | Epoch Time: 154.65 s
+EPOCH 03/15 | Training Loss: 4.0928 | Training Acc: 7.55% | Validation Loss: 3.9059 | Validation Acc: 10.08% | Epoch Time: 153.41 s
+EPOCH 04/15 | Training Loss: 3.7921 | Training Acc: 12.11% | Validation Loss: 3.6961 | Validation Acc: 14.19% | Epoch Time: 153.39 s
+EPOCH 05/15 | Training Loss: 3.5640 | Training Acc: 15.50% | Validation Loss: 3.4788 | Validation Acc: 17.33% | Epoch Time: 151.78 s
+EPOCH 06/15 | Training Loss: 3.4097 | Training Acc: 18.10% | Validation Loss: 3.3088 | Validation Acc: 20.06% | Epoch Time: 151.75 s
+EPOCH 07/15 | Training Loss: 3.2547 | Training Acc: 21.65% | Validation Loss: 3.4092 | Validation Acc: 18.04% | Epoch Time: 151.57 s
+EPOCH 08/15 | Training Loss: 3.1114 | Training Acc: 24.39% | Validation Loss: 3.1250 | Validation Acc: 25.64% | Epoch Time: 151.24 s
+EPOCH 09/15 | Training Loss: 2.9751 | Training Acc: 26.90% | Validation Loss: 2.8558 | Validation Acc: 28.92% | Epoch Time: 151.49 s
+EPOCH 10/15 | Training Loss: 2.8440 | Training Acc: 29.69% | Validation Loss: 2.8793 | Validation Acc: 30.85% | Epoch Time: 151.55 s
+EPOCH 11/15 | Training Loss: 2.6893 | Training Acc: 32.82% | Validation Loss: 2.4961 | Validation Acc: 37.59% | Epoch Time: 151.41 s
+EPOCH 12/15 | Training Loss: 2.5293 | Training Acc: 36.47% | Validation Loss: 2.4667 | Validation Acc: 38.39% | Epoch Time: 151.30 s
+EPOCH 13/15 | Training Loss: 2.3392 | Training Acc: 40.71% | Validation Loss: 2.0594 | Validation Acc: 46.82% | Epoch Time: 151.35 s
+EPOCH 14/15 | Training Loss: 2.1697 | Training Acc: 44.58% | Validation Loss: 1.8807 | Validation Acc: 51.10% | Epoch Time: 151.44 s
+EPOCH 15/15 | Training Loss: 2.0288 | Training Acc: 47.85% | Validation Loss: 1.7482 | Validation Acc: 53.97% | Epoch Time: 151.34 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-042
+Validation Loss: 1.7482
+Validation Accuracy: 53.97%
+Training Duration: 2727.29 s
+Total Script Duration: 2738.38 s
+STATUS: SUCCESS
+FORMAL_END 1795196067.3804853
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp042_power
+---------------------------------------
+Begin Slurm Epilog: Nov-20-2026 12:34:38
+Job ID:        15835000
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      rerun_G013_exp042
+Resources:     cpu=8,gres/gpu:a100=1,mem=40G,node=1
+Rsrc Used:     cput=06:10:40,vmem=0,walltime=00:46:20,mem=10988K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-33-0
+---------------------------------------

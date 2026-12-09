@@ -1,0 +1,64 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-20-2026 12:12:22
+Job ID:    15835003
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  rerun_G030_exp113
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 31 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-113", "gpu": {"name": "NVIDIA A100-PCIE-40GB", "memory_mib": 40470.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-113", "tag": "exp113", "group": "G030", "kind": "train", "dataset": "CIFAR10", "model": "ResNet50_custom", "workload": "train_cifar10_rerun_20261118.py", "gpu": "A100", "batch": 32, "lr": 0.1, "optimizer": "SGD", "epochs": 10, "precision": "FP32", "default_submit": true, "changes": ["A100 PCIe 40GB resource/runtime constraint", "Validation uses held-out indices with test transforms, not training random augmentation", "Reject non-finite loss"], "stop_rule": "epochs"}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+FORMAL_START 1795194756.357671
+===== CONFIG =====
+Experiment ID: EXP-113
+Model: ResNet50 (custom implementation)
+Dataset: CIFAR10
+Global Batch Size: 32
+Epochs: 10
+Optimizer: SGD
+Learning Rate: 0.1
+Weight Decay: 0.0005
+Scheduler: CosineAnnealingLR
+Seed: 42
+Train samples: 40000
+Validation samples: 10000
+Test samples: 10000
+Per-GPU Batch Size: 32
+EPOCH 01/10 | Training Loss: 2.067 | Training Acc: 29.69% | Validation Loss: 1.575 | Validation Acc: 43.97% | Epoch Time: 28.84 s
+EPOCH 02/10 | Training Loss: 1.450 | Training Acc: 46.70% | Validation Loss: 1.433 | Validation Acc: 54.76% | Epoch Time: 28.58 s
+EPOCH 03/10 | Training Loss: 1.193 | Training Acc: 57.24% | Validation Loss: 1.142 | Validation Acc: 62.11% | Epoch Time: 28.83 s
+EPOCH 04/10 | Training Loss: 1.009 | Training Acc: 64.45% | Validation Loss: 1.203 | Validation Acc: 67.33% | Epoch Time: 29.01 s
+EPOCH 05/10 | Training Loss: 0.877 | Training Acc: 68.91% | Validation Loss: 2.065 | Validation Acc: 67.93% | Epoch Time: 29.12 s
+EPOCH 06/10 | Training Loss: 0.761 | Training Acc: 73.21% | Validation Loss: 0.923 | Validation Acc: 72.98% | Epoch Time: 29.03 s
+EPOCH 07/10 | Training Loss: 0.650 | Training Acc: 77.23% | Validation Loss: 0.742 | Validation Acc: 75.08% | Epoch Time: 29.12 s
+EPOCH 08/10 | Training Loss: 0.530 | Training Acc: 81.43% | Validation Loss: 0.831 | Validation Acc: 76.62% | Epoch Time: 28.99 s
+EPOCH 09/10 | Training Loss: 0.437 | Training Acc: 84.71% | Validation Loss: 0.943 | Validation Acc: 77.08% | Epoch Time: 28.75 s
+EPOCH 10/10 | Training Loss: 0.359 | Training Acc: 87.55% | Validation Loss: 1.076 | Validation Acc: 79.30% | Epoch Time: 28.86 s
+===== FINAL RESULT =====
+Experiment ID: EXP-113
+Batch Size: 32
+Optimizer: SGD
+Learning Rate: 0.1
+Epochs: 10
+Test Loss: 1.352
+Test Accuracy: 78.10%
+Training Duration: 289.13 s
+Total Script Duration: 292.55 s
+STATUS: SUCCESS
+FORMAL_END 1795195054.6605449
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp113_power
+---------------------------------------
+Begin Slurm Epilog: Nov-20-2026 12:17:47
+Job ID:        15835003
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      rerun_G030_exp113
+Resources:     cpu=8,gres/gpu:a100=1,mem=40G,node=1
+Rsrc Used:     cput=00:44:24,vmem=0,walltime=00:05:33,mem=10600K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-29-0
+---------------------------------------

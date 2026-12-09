@@ -1,0 +1,77 @@
+===== EXPERIMENT =====
+Experiment: EXP-001
+Batch Size: 16
+SLURM_JOB_ID: 13266020
+GPU: A100 x 1
+Dataset check: OK
+===== GPU CHECK =====
+CUDA_VISIBLE_DEVICES=0
+Wed Sep 16 17:15:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:25:00.0 Off |                    0 |
+| N/A   44C    P0             47W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+===== BUILD POWER LOGGER =====
+mpicc -fopenmp -O3 -I/usr/local/cuda-11.1/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/storage/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/cuda-12.6.1-fgbhrk26npivybjj65zswagcf4zv6p2n/targets/x86_64-linux/lib/stubs -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+===== START POWER LOGGER =====
+===== START TRAINING =====
+===== CONFIG =====
+Experiment ID: EXP-001
+Model: ResNet50 (custom implementation)
+Dataset: CIFAR10
+Global Batch Size: 16
+Epochs: 15
+Optimizer: Adam
+Learning Rate: 0.001
+Weight Decay: 5e-4
+Scheduler: CosineAnnealingLR
+Seed: 42
+Train samples: 40000
+Validation samples: 10000
+Test samples: 10000
+Per-GPU Batch Size: 16
+EPOCH 01/15 | Training Loss: 1.712 | Training Acc: 38.81% | Validation Loss: 1.546 | Validation Acc: 47.21% | Epoch Time: 62.60 s
+EPOCH 02/15 | Training Loss: 1.347 | Training Acc: 52.08% | Validation Loss: 1.203 | Validation Acc: 57.12% | Epoch Time: 59.70 s
+EPOCH 03/15 | Training Loss: 1.179 | Training Acc: 58.41% | Validation Loss: 1.049 | Validation Acc: 62.01% | Epoch Time: 59.31 s
+EPOCH 04/15 | Training Loss: 1.035 | Training Acc: 63.79% | Validation Loss: 0.951 | Validation Acc: 66.05% | Epoch Time: 59.06 s
+EPOCH 05/15 | Training Loss: 0.929 | Training Acc: 67.65% | Validation Loss: 0.854 | Validation Acc: 69.67% | Epoch Time: 59.40 s
+EPOCH 06/15 | Training Loss: 0.839 | Training Acc: 70.61% | Validation Loss: 0.780 | Validation Acc: 72.26% | Epoch Time: 59.85 s
+EPOCH 07/15 | Training Loss: 0.769 | Training Acc: 73.20% | Validation Loss: 0.727 | Validation Acc: 74.22% | Epoch Time: 59.76 s
+EPOCH 08/15 | Training Loss: 0.698 | Training Acc: 75.85% | Validation Loss: 0.679 | Validation Acc: 76.18% | Epoch Time: 59.45 s
+EPOCH 09/15 | Training Loss: 0.641 | Training Acc: 77.81% | Validation Loss: 0.618 | Validation Acc: 78.22% | Epoch Time: 59.88 s
+EPOCH 10/15 | Training Loss: 0.592 | Training Acc: 79.67% | Validation Loss: 0.586 | Validation Acc: 79.59% | Epoch Time: 59.76 s
+EPOCH 11/15 | Training Loss: 0.539 | Training Acc: 81.43% | Validation Loss: 0.530 | Validation Acc: 81.65% | Epoch Time: 59.98 s
+EPOCH 12/15 | Training Loss: 0.492 | Training Acc: 83.12% | Validation Loss: 0.511 | Validation Acc: 82.24% | Epoch Time: 59.89 s
+EPOCH 13/15 | Training Loss: 0.447 | Training Acc: 84.67% | Validation Loss: 0.474 | Validation Acc: 83.94% | Epoch Time: 60.04 s
+EPOCH 14/15 | Training Loss: 0.414 | Training Acc: 85.76% | Validation Loss: 0.466 | Validation Acc: 84.01% | Epoch Time: 59.96 s
+EPOCH 15/15 | Training Loss: 0.396 | Training Acc: 86.61% | Validation Loss: 0.457 | Validation Acc: 83.84% | Epoch Time: 59.81 s
+===== FINAL RESULT =====
+Experiment ID: EXP-001
+Batch Size: 16
+Test Loss: 0.456
+Test Accuracy: 84.47%
+Training Duration: 898.44 s
+Total Script Duration: 904.26 s
+STATUS: SUCCESS
+SLURM measured training command duration: 996 s
+===== COMPLETE =====
+Status: SUCCESS
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp001_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp001_error.txt
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp001_power

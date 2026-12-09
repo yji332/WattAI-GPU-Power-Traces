@@ -1,0 +1,90 @@
+========================================
+Experiment: EXP-058
+Model: ResNet50
+Dataset: ImageNet100
+GPU Count: 4
+Local Batch Size: 16
+Global Batch Size: 64
+Precision: FP32
+GPU SKU target: A100 PCIe 40GB
+Nodes: 2
+SLURM_NTASKS: 4
+SLURM_JOB_ID: 13586603
+========================================
+===== NODE / GPU CHECK =====
+atl1-1-02-018-25-0
+atl1-1-02-018-31-0
+HOST=atl1-1-02-018-31-0.pace.gatech.edu LOCALID=0
+HOST=atl1-1-02-018-31-0.pace.gatech.edu LOCALID=1
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+HOST=atl1-1-02-018-25-0.pace.gatech.edu LOCALID=0
+HOST=atl1-1-02-018-25-0.pace.gatech.edu LOCALID=1
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+GPU=NVIDIA A100-PCIE-40GB VRAM_MiB=40441
+MASTER_ADDR=atl1-1-02-018-25-0
+MASTER_PORT=26603
+make: Nothing to be done for 'all'.
+Power logger running with PID=3499829
+===== START TRAINING =====
+Training command start: 2026-09-28T04:59:33-04:00
+========================================
+Experiment ID: EXP-058
+Model: ResNet50
+Dataset: ImageNet100
+World Size / GPU Count: 4
+Local Batch Size: 16
+Global Batch Size: 64
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 4.7387 | Training Acc: 1.77% | Validation Loss: 4.4810 | Validation Acc: 2.44% | Epoch Time: 64.84 s
+EPOCH 02/15 | Training Loss: 4.3923 | Training Acc: 3.31% | Validation Loss: 4.3001 | Validation Acc: 4.15% | Epoch Time: 44.25 s
+EPOCH 03/15 | Training Loss: 4.2452 | Training Acc: 5.03% | Validation Loss: 4.1029 | Validation Acc: 6.87% | Epoch Time: 44.80 s
+EPOCH 04/15 | Training Loss: 4.0033 | Training Acc: 8.49% | Validation Loss: 3.7549 | Validation Acc: 11.85% | Epoch Time: 44.46 s
+EPOCH 05/15 | Training Loss: 3.7249 | Training Acc: 12.81% | Validation Loss: 3.5533 | Validation Acc: 16.14% | Epoch Time: 44.35 s
+EPOCH 06/15 | Training Loss: 3.5001 | Training Acc: 16.82% | Validation Loss: 3.7345 | Validation Acc: 17.67% | Epoch Time: 44.45 s
+EPOCH 07/15 | Training Loss: 3.3029 | Training Acc: 20.57% | Validation Loss: 3.1506 | Validation Acc: 23.88% | Epoch Time: 44.32 s
+EPOCH 08/15 | Training Loss: 3.1382 | Training Acc: 23.61% | Validation Loss: 3.0083 | Validation Acc: 26.56% | Epoch Time: 44.25 s
+EPOCH 09/15 | Training Loss: 2.9774 | Training Acc: 27.00% | Validation Loss: 2.7378 | Validation Acc: 30.29% | Epoch Time: 44.14 s
+EPOCH 10/15 | Training Loss: 2.8172 | Training Acc: 30.33% | Validation Loss: 2.6635 | Validation Acc: 34.21% | Epoch Time: 44.19 s
+EPOCH 11/15 | Training Loss: 2.6649 | Training Acc: 33.71% | Validation Loss: 2.6298 | Validation Acc: 35.08% | Epoch Time: 44.09 s
+EPOCH 12/15 | Training Loss: 2.5086 | Training Acc: 37.13% | Validation Loss: 2.2892 | Validation Acc: 41.04% | Epoch Time: 44.15 s
+EPOCH 13/15 | Training Loss: 2.3376 | Training Acc: 40.91% | Validation Loss: 2.1005 | Validation Acc: 45.95% | Epoch Time: 44.14 s
+EPOCH 14/15 | Training Loss: 2.1985 | Training Acc: 43.94% | Validation Loss: 1.8796 | Validation Acc: 50.77% | Epoch Time: 44.15 s
+EPOCH 15/15 | Training Loss: 2.0840 | Training Acc: 46.83% | Validation Loss: 1.7410 | Validation Acc: 54.00% | Epoch Time: 44.19 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-058
+GPU Count: 4
+Local Batch Size: 16
+Global Batch Size: 64
+Validation Loss: 1.7410
+Validation Accuracy: 54.00%
+Training Duration: 684.77 s
+Total Script Duration: 688.82 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 696 s
+Training command end: 2026-09-28T05:11:09-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp058_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp058_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp058_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp058_status.txt

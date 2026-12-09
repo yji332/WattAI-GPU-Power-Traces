@@ -1,0 +1,19 @@
+main.c: In function 'main':
+main.c:74:49: warning: passing argument 2 of 'nvmlDeviceGetPowerUsage' from incompatible pointer type [-Wincompatible-pointer-types]
+   74 |                 nvmlDeviceGetPowerUsage(device, &power); //returns milliwatts
+      |                                                 ^~~~~~
+      |                                                 |
+      |                                                 uint64_t * {aka long unsigned int *}
+In file included from main.c:13:
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include/nvml.h:6006:81: note: expected 'unsigned int *' but argument is of type 'uint64_t *' {aka 'long unsigned int *'}
+ 6006 | nvmlReturn_t DECLDIR nvmlDeviceGetPowerUsage(nvmlDevice_t device, unsigned int *power);
+      |                                                                   ~~~~~~~~~~~~~~^~~~~
+[2026-09-16T17:17:02.461] error: couldn't chdir to `/tmp/exp002_pwr_13266152': No such file or directory: going to /tmp instead
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-02-018-33-0.pace.gatech.edu
+Numdevices: 1 
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-09-16T17:25:47.443] error: *** STEP 13266152.0 ON atl1-1-02-018-33-0 CANCELLED AT 2026-09-16T17:25:47 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-33-0: task 0: Killed

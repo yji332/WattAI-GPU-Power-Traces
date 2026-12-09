@@ -1,0 +1,66 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-22-2026 19:48:02
+Job ID:    15913569
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G082_exp306_H100
+Partition: gpu-h100
+QOS:       inferno
+---------------------------------------
+Verified 65 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-306", "gpu": {"name": "NVIDIA H100 80GB HBM3", "memory_mib": 81123.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-306", "source_experiment_id": "EXP-005", "source_group": "G002", "group": "G082", "tag": "exp306", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "fp32", "dataset": "CIFAR100", "model_name": "ResNet101", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_image_classification_g002_g003.py", "--experiment-id", "EXP-306", "--model", "ResNet101", "--dataset", "CIFAR100", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ResNet101_1GPU_H100_Single_FP32_BS32_DSCIFAR100_RES32_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ResNet", "Model": "ResNet101", "Num_Parameters_M": 44.5, "Num_Layers": 101, "Dataset": "CIFAR100", "Input_Resolution": 32, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G082", "Comparison_Label": "ResNet101_CIFAR100_batch_H100", "Variable_Changed": "Batch_Size", "Level_Value": "32", "Experiment_ID": "EXP-306", "Notes": "EXP-005 -> H100\n15 epochs", "Done?": "No"}}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-306", "source_experiment_id": "EXP-005", "source_group": "G002", "group": "G082", "tag": "exp306", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "fp32", "dataset": "CIFAR100", "model_name": "ResNet101", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_image_classification_g002_g003.py", "--experiment-id", "EXP-306", "--model", "ResNet101", "--dataset", "CIFAR100", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ResNet101_1GPU_H100_Single_FP32_BS32_DSCIFAR100_RES32_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ResNet", "Model": "ResNet101", "Num_Parameters_M": 44.5, "Num_Layers": 101, "Dataset": "CIFAR100", "Input_Resolution": 32, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G082", "Comparison_Label": "ResNet101_CIFAR100_batch_H100", "Variable_Changed": "Batch_Size", "Level_Value": "32", "Experiment_ID": "EXP-306", "Notes": "EXP-005 -> H100\n15 epochs", "Done?": "No"}}, "command": ["/usr/bin/python3.9", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/train_image_classification_g002_g003.py", "--experiment-id", "EXP-306", "--model", "ResNet101", "--dataset", "CIFAR100", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/CIFAR100", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15"]}
+FORMAL_START 1795394900.3715618
+========================================
+Experiment ID: EXP-306
+Model: ResNet101
+Dataset: CIFAR100
+Global Batch Size: 32
+Per-GPU Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+World Size: 1
+GPU: NVIDIA H100 80GB HBM3
+Train/Val/Test: 40000/10000/10000
+========================================
+EPOCH 01/15 | Training Loss: 4.7409 | Training Acc: 1.09% | Validation Loss: 4.5986 | Validation Acc: 1.35% | Epoch Time: 36.07 s
+EPOCH 02/15 | Training Loss: 4.3743 | Training Acc: 3.37% | Validation Loss: 4.0601 | Validation Acc: 6.59% | Epoch Time: 36.00 s
+EPOCH 03/15 | Training Loss: 3.8723 | Training Acc: 9.10% | Validation Loss: 3.7358 | Validation Acc: 11.57% | Epoch Time: 35.65 s
+EPOCH 04/15 | Training Loss: 3.5122 | Training Acc: 15.20% | Validation Loss: 3.3232 | Validation Acc: 18.19% | Epoch Time: 37.32 s
+EPOCH 05/15 | Training Loss: 3.1632 | Training Acc: 21.60% | Validation Loss: 3.0039 | Validation Acc: 24.12% | Epoch Time: 38.30 s
+EPOCH 06/15 | Training Loss: 2.8615 | Training Acc: 27.17% | Validation Loss: 2.8195 | Validation Acc: 28.25% | Epoch Time: 38.24 s
+EPOCH 07/15 | Training Loss: 2.6306 | Training Acc: 32.02% | Validation Loss: 2.7273 | Validation Acc: 29.68% | Epoch Time: 38.65 s
+EPOCH 08/15 | Training Loss: 2.4389 | Training Acc: 35.81% | Validation Loss: 2.4210 | Validation Acc: 36.83% | Epoch Time: 38.70 s
+EPOCH 09/15 | Training Loss: 2.2471 | Training Acc: 40.08% | Validation Loss: 2.5574 | Validation Acc: 35.84% | Epoch Time: 38.60 s
+EPOCH 10/15 | Training Loss: 2.0644 | Training Acc: 44.25% | Validation Loss: 2.2492 | Validation Acc: 39.97% | Epoch Time: 38.57 s
+EPOCH 11/15 | Training Loss: 1.8877 | Training Acc: 48.29% | Validation Loss: 1.9927 | Validation Acc: 45.90% | Epoch Time: 38.87 s
+EPOCH 12/15 | Training Loss: 1.6829 | Training Acc: 53.01% | Validation Loss: 1.8444 | Validation Acc: 48.90% | Epoch Time: 38.54 s
+EPOCH 13/15 | Training Loss: 1.4665 | Training Acc: 58.40% | Validation Loss: 1.6458 | Validation Acc: 53.68% | Epoch Time: 38.61 s
+EPOCH 14/15 | Training Loss: 1.2445 | Training Acc: 64.43% | Validation Loss: 1.4915 | Validation Acc: 57.49% | Epoch Time: 38.89 s
+EPOCH 15/15 | Training Loss: 1.0747 | Training Acc: 69.36% | Validation Loss: 1.4063 | Validation Acc: 60.17% | Epoch Time: 38.83 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-306
+Test Loss: 1.3897
+Test Accuracy: 61.01%
+Training Duration: 569.85 s
+Total Script Duration: 574.79 s
+STATUS: SUCCESS
+FORMAL_END 1795395481.90017
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp306_power
+---------------------------------------
+Begin Slurm Epilog: Nov-22-2026 19:58:15
+Job ID:        15913569
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G082_exp306_H100
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=01:22:16,vmem=0,walltime=00:10:17,mem=11616K,energy_used=0
+Partition:     gpu-h100
+QOS:           inferno
+Nodes:         atl1-1-03-008-32-0
+---------------------------------------

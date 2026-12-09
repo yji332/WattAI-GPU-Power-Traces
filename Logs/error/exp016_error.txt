@@ -1,0 +1,1 @@
+POWER mapped_bus=0000:C1:00.0 interval_s=5 start_unix_s=1795195110.378160
