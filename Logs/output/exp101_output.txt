@@ -1,0 +1,168 @@
+Experiment=EXP-119 model=ViT_B16 dataset=ImageNet100 batch=32 lr=0.1 optimizer=SGD precision=FP32 epochs=15 training_steps=2000
+Manifest=/storage/scratch1/7/yji332/GPU_PROFILE/manifests/G031.csv row=3 job=15114230 root=/storage/scratch1/7/yji332/GPU_PROFILE
+Data paths stay on shared scratch, matching the reference image runners.
+GPU: NVIDIA A100-PCIE-40GB MiB: 40470.625
+torch: 2.8.0+cu128 torchvision: 0.23.0+cu128
+Thu Nov  5 05:40:12 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:25:00.0 Off |                    0 |
+| N/A   46C    P0             49W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+Training command start: 2026-11-05T05:40:23-05:00
+{
+  "experiment_id": "EXP-119",
+  "config": {
+    "experiment_id": "EXP-119",
+    "model": "ViT_B16",
+    "data_dir": "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100",
+    "batch_size": 32,
+    "learning_rate": 0.1,
+    "optimizer": "SGD",
+    "epochs": 15,
+    "precision": "FP32",
+    "dataset": "ImageNet100",
+    "training_steps": 2000,
+    "metrics_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/metrics/exp119_metrics.json",
+    "events_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/events/exp119_events.jsonl"
+  },
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "seed": 42,
+  "train_samples": 50000,
+  "validation_samples": 10000,
+  "classes": 100,
+  "num_workers": 4,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8"
+}
+STEP 0001/2000 | Loss 4.605170
+STEP 0025/2000 | Loss 18.627415
+STEP 0050/2000 | Loss 17.765774
+STEP 0075/2000 | Loss 15.350009
+STEP 0100/2000 | Loss 7.926085
+STEP 0125/2000 | Loss 8.777176
+STEP 0150/2000 | Loss 8.592411
+STEP 0175/2000 | Loss 7.281858
+STEP 0200/2000 | Loss 4.994762
+STEP 0225/2000 | Loss 4.913432
+STEP 0250/2000 | Loss 4.706081
+STEP 0275/2000 | Loss 4.763409
+STEP 0300/2000 | Loss 4.729026
+STEP 0325/2000 | Loss 5.025492
+STEP 0350/2000 | Loss 4.946413
+STEP 0375/2000 | Loss 4.872401
+STEP 0400/2000 | Loss 4.788822
+STEP 0425/2000 | Loss 4.626091
+STEP 0450/2000 | Loss 4.778631
+STEP 0475/2000 | Loss 4.683251
+STEP 0500/2000 | Loss 4.651818
+STEP 0525/2000 | Loss 4.471868
+STEP 0550/2000 | Loss 4.725982
+STEP 0575/2000 | Loss 4.560321
+STEP 0600/2000 | Loss 4.872291
+STEP 0625/2000 | Loss 4.705610
+STEP 0650/2000 | Loss 4.793058
+STEP 0675/2000 | Loss 4.656822
+STEP 0700/2000 | Loss 4.765234
+STEP 0725/2000 | Loss 4.798314
+STEP 0750/2000 | Loss 4.593751
+STEP 0775/2000 | Loss 5.089361
+STEP 0800/2000 | Loss 4.571416
+STEP 0825/2000 | Loss 4.607659
+STEP 0850/2000 | Loss 4.604483
+STEP 0875/2000 | Loss 4.436416
+STEP 0900/2000 | Loss 4.605144
+STEP 0925/2000 | Loss 4.528869
+STEP 0950/2000 | Loss 4.571812
+STEP 0975/2000 | Loss 4.622865
+STEP 1000/2000 | Loss 4.632545
+STEP 1025/2000 | Loss 4.494018
+STEP 1050/2000 | Loss 4.521579
+STEP 1075/2000 | Loss 4.402404
+STEP 1100/2000 | Loss 4.495348
+STEP 1125/2000 | Loss 4.511527
+STEP 1150/2000 | Loss 4.535920
+STEP 1175/2000 | Loss 4.463699
+STEP 1200/2000 | Loss 4.389815
+STEP 1225/2000 | Loss 4.628836
+STEP 1250/2000 | Loss 4.548611
+STEP 1275/2000 | Loss 4.338901
+STEP 1300/2000 | Loss 4.450710
+STEP 1325/2000 | Loss 4.528654
+STEP 1350/2000 | Loss 4.379917
+STEP 1375/2000 | Loss 4.449706
+STEP 1400/2000 | Loss 4.499602
+STEP 1425/2000 | Loss 4.391051
+STEP 1450/2000 | Loss 4.336831
+STEP 1475/2000 | Loss 4.371980
+STEP 1500/2000 | Loss 4.494366
+STEP 1525/2000 | Loss 4.575082
+STEP 1550/2000 | Loss 4.332857
+STEP 1575/2000 | Loss 4.478895
+STEP 1600/2000 | Loss 4.427861
+STEP 1625/2000 | Loss 4.513823
+STEP 1650/2000 | Loss 4.386063
+STEP 1675/2000 | Loss 4.468742
+STEP 1700/2000 | Loss 4.360206
+STEP 1725/2000 | Loss 4.318239
+STEP 1750/2000 | Loss 4.307320
+STEP 1775/2000 | Loss 4.395519
+STEP 1800/2000 | Loss 4.336852
+STEP 1825/2000 | Loss 4.360329
+STEP 1850/2000 | Loss 4.312651
+STEP 1875/2000 | Loss 4.403565
+STEP 1900/2000 | Loss 4.582271
+STEP 1925/2000 | Loss 4.327514
+STEP 1950/2000 | Loss 4.333202
+STEP 1975/2000 | Loss 4.192422
+STEP 2000/2000 | Loss 4.407808
+{
+  "experiment_id": "EXP-119",
+  "config": {
+    "experiment_id": "EXP-119",
+    "model": "ViT_B16",
+    "data_dir": "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100",
+    "batch_size": 32,
+    "learning_rate": 0.1,
+    "optimizer": "SGD",
+    "epochs": 15,
+    "precision": "FP32",
+    "dataset": "ImageNet100",
+    "training_steps": 2000,
+    "metrics_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/metrics/exp119_metrics.json",
+    "events_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/events/exp119_events.jsonl"
+  },
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "training_batches": 2000,
+  "completed_optimizer_steps": 2000,
+  "training_duration_s": 610.8982955510146,
+  "training_duration_includes_epoch_validation": false,
+  "final_evaluation_split": "validation",
+  "final_loss": 4.374154668426514,
+  "final_accuracy": 0.0384,
+  "epoch_history": [],
+  "peak_gpu_allocated_bytes": 5530982912,
+  "total_script_duration_s": 721.6883505060105
+}
+STATUS: SUCCESS
+Training command end: 2026-11-05T05:52:31-05:00
+Validated power samples: 150 training batches: 2000
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp119_power

@@ -1,0 +1,53 @@
+{"rank": 1, "local_rank": 1, "visible": "0,1", "logical_device": 1, "bus_id": "0000:C1:00.0", "hostname": "atl1-1-02-018-31-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+{"rank": 0, "local_rank": 0, "visible": "0,1", "logical_device": 0, "bus_id": "0000:25:00.0", "hostname": "atl1-1-02-018-31-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+Unique physical GPUs verified: 2
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+NCCL version 2.27.3+cuda12.9
+========================================
+Experiment ID: EXP-065
+Model: ViT_B16
+Dataset: ImageNet100
+World Size / GPU Count: 2
+Local Batch Size: 16
+Global Batch Size: 32
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 5.1148 | Training Acc: 2.36% | Validation Loss: 4.3047 | Validation Acc: 4.53% | Epoch Time: 225.00 s
+EPOCH 02/15 | Training Loss: 4.1586 | Training Acc: 6.98% | Validation Loss: 3.9734 | Validation Acc: 9.38% | Epoch Time: 224.76 s
+EPOCH 03/15 | Training Loss: 3.9145 | Training Acc: 10.72% | Validation Loss: 3.8088 | Validation Acc: 12.21% | Epoch Time: 224.87 s
+EPOCH 04/15 | Training Loss: 3.7449 | Training Acc: 13.35% | Validation Loss: 3.6862 | Validation Acc: 14.18% | Epoch Time: 224.58 s
+EPOCH 05/15 | Training Loss: 3.6467 | Training Acc: 14.95% | Validation Loss: 3.4972 | Validation Acc: 17.04% | Epoch Time: 224.75 s
+EPOCH 06/15 | Training Loss: 3.5863 | Training Acc: 15.96% | Validation Loss: 3.4525 | Validation Acc: 18.14% | Epoch Time: 224.46 s
+EPOCH 07/15 | Training Loss: 3.5277 | Training Acc: 17.37% | Validation Loss: 3.4196 | Validation Acc: 19.07% | Epoch Time: 224.67 s
+EPOCH 08/15 | Training Loss: 3.4572 | Training Acc: 18.19% | Validation Loss: 3.3484 | Validation Acc: 20.02% | Epoch Time: 224.62 s
+EPOCH 09/15 | Training Loss: 3.3961 | Training Acc: 19.66% | Validation Loss: 3.3036 | Validation Acc: 21.34% | Epoch Time: 224.60 s
+EPOCH 10/15 | Training Loss: 3.3262 | Training Acc: 20.98% | Validation Loss: 3.2810 | Validation Acc: 21.82% | Epoch Time: 224.51 s
+EPOCH 11/15 | Training Loss: 3.2434 | Training Acc: 22.52% | Validation Loss: 3.1463 | Validation Acc: 24.20% | Epoch Time: 224.58 s
+EPOCH 12/15 | Training Loss: 3.1730 | Training Acc: 23.97% | Validation Loss: 3.0338 | Validation Acc: 26.70% | Epoch Time: 224.60 s
+EPOCH 13/15 | Training Loss: 3.0786 | Training Acc: 25.89% | Validation Loss: 2.9830 | Validation Acc: 28.10% | Epoch Time: 224.66 s
+EPOCH 14/15 | Training Loss: 3.0028 | Training Acc: 27.38% | Validation Loss: 2.8838 | Validation Acc: 30.28% | Epoch Time: 224.63 s
+EPOCH 15/15 | Training Loss: 2.9371 | Training Acc: 28.87% | Validation Loss: 2.8514 | Validation Acc: 30.86% | Epoch Time: 224.57 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-065
+GPU Count: 2
+Local Batch Size: 16
+Global Batch Size: 32
+Validation Loss: 2.8514
+Validation Accuracy: 30.86%
+Training Duration: 3369.85 s
+Total Script Duration: 3385.51 s
+STATUS: SUCCESS
+Power validated: {"ranks": 2, "samples": 682, "rank_last_seconds": [3408.718311071396, 3408.718209028244]}
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-065/job_15165410/exp065_power
+RESULT_DIRECTORY=/storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-065/job_15165410

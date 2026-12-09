@@ -1,0 +1,83 @@
+========================================
+Experiment: EXP-007
+Model: VGG16
+Dataset: CIFAR10
+GPU Type: A100
+Batch Size: 16
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+SLURM_JOB_ID: 13567341
+========================================
+===== GPU / PYTHON CHECK =====
+Fri Sep 25 23:18:04 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   45C    P0             49W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+GPU: NVIDIA A100 80GB PCIe
+Torch: 2.8.0+cu128
+Torchvision: 0.23.0+cu128
+make: Nothing to be done for 'all'.
+Power logger running with PID=3059800
+===== START TRAINING =====
+Training command start: 2026-09-25T23:18:21-04:00
+========================================
+Experiment ID: EXP-007
+Model: VGG16
+Dataset: CIFAR10
+Global Batch Size: 16
+Per-GPU Batch Size: 16
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+World Size: 1
+GPU: NVIDIA A100 80GB PCIe
+Train/Val/Test: 40000/10000/10000
+========================================
+EPOCH 01/15 | Training Loss: 2.3163 | Training Acc: 9.87% | Validation Loss: 2.3227 | Validation Acc: 9.98% | Epoch Time: 25.05 s
+EPOCH 02/15 | Training Loss: 2.3168 | Training Acc: 9.94% | Validation Loss: 2.3147 | Validation Acc: 10.06% | Epoch Time: 24.82 s
+EPOCH 03/15 | Training Loss: 2.3160 | Training Acc: 9.94% | Validation Loss: 2.3148 | Validation Acc: 9.99% | Epoch Time: 24.81 s
+EPOCH 04/15 | Training Loss: 2.3151 | Training Acc: 10.23% | Validation Loss: 2.3178 | Validation Acc: 10.06% | Epoch Time: 24.81 s
+EPOCH 05/15 | Training Loss: 2.3149 | Training Acc: 9.99% | Validation Loss: 2.3046 | Validation Acc: 9.98% | Epoch Time: 24.80 s
+EPOCH 06/15 | Training Loss: 2.3124 | Training Acc: 10.32% | Validation Loss: 2.3062 | Validation Acc: 9.63% | Epoch Time: 24.79 s
+EPOCH 07/15 | Training Loss: 2.3124 | Training Acc: 9.89% | Validation Loss: 2.3122 | Validation Acc: 9.73% | Epoch Time: 24.82 s
+EPOCH 08/15 | Training Loss: 2.3105 | Training Acc: 9.79% | Validation Loss: 2.3064 | Validation Acc: 10.25% | Epoch Time: 24.80 s
+EPOCH 09/15 | Training Loss: 2.3092 | Training Acc: 9.97% | Validation Loss: 2.3060 | Validation Acc: 10.35% | Epoch Time: 24.79 s
+EPOCH 10/15 | Training Loss: 2.3076 | Training Acc: 9.80% | Validation Loss: 2.3126 | Validation Acc: 9.67% | Epoch Time: 24.81 s
+EPOCH 11/15 | Training Loss: 2.3064 | Training Acc: 10.05% | Validation Loss: 2.3043 | Validation Acc: 9.98% | Epoch Time: 24.79 s
+EPOCH 12/15 | Training Loss: 2.3047 | Training Acc: 10.18% | Validation Loss: 2.3056 | Validation Acc: 10.06% | Epoch Time: 24.79 s
+EPOCH 13/15 | Training Loss: 2.3039 | Training Acc: 9.76% | Validation Loss: 2.3051 | Validation Acc: 9.73% | Epoch Time: 24.81 s
+EPOCH 14/15 | Training Loss: 2.3034 | Training Acc: 9.86% | Validation Loss: 2.3030 | Validation Acc: 10.25% | Epoch Time: 24.81 s
+EPOCH 15/15 | Training Loss: 2.3029 | Training Acc: 9.94% | Validation Loss: 2.3027 | Validation Acc: 9.67% | Epoch Time: 24.80 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-007
+Test Loss: 2.3026
+Test Accuracy: 10.00%
+Training Duration: 372.30 s
+Total Script Duration: 376.32 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 383 s
+Training command end: 2026-09-25T23:24:44-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp007_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp007_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp007_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp007_status.txt

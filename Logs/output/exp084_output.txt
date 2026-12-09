@@ -1,0 +1,72 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-22-2026 20:24:09
+Job ID:    15913571
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G087_exp311_H100
+Partition: gpu-h100
+QOS:       inferno
+---------------------------------------
+Verified 65 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-311", "gpu": {"name": "NVIDIA H100 80GB HBM3", "memory_mib": 81123.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-311", "source_experiment_id": "EXP-049", "source_group": "G014", "group": "G087", "tag": "exp311", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "fp16", "dataset": "ImageNet100", "model_name": "ViT_B16", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_imagenet100_precision.py", "--experiment-id", "EXP-311", "--model", "ViT_B16", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--precision", "FP16"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule.", "Actual dataset ImageNet100, not matrix ImageNet1K."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ViT_B16_1GPU_H100_Single_FP16_BS32_DSImageNet100_RES224_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ViT", "Model": "ViT_B16", "Num_Parameters_M": 86, "Num_Layers": 12, "Dataset": "ImageNet100", "Input_Resolution": 224, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G087", "Comparison_Label": "ViT_B16_ImageNet100_precision_H100", "Variable_Changed": "Precision", "Level_Value": "FP16", "Experiment_ID": "EXP-311", "Notes": "EXP-049 -> H100\n15 epochs\nImageNet100", "Done?": "No"}}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-311", "source_experiment_id": "EXP-049", "source_group": "G014", "group": "G087", "tag": "exp311", "gpu": "H100", "gpu_sku": "H100 HGX 80GB", "batch": 32, "precision": "fp16", "dataset": "ImageNet100", "model_name": "ViT_B16", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "{vendor}/train_imagenet100_precision.py", "--experiment-id", "EXP-311", "--model", "ViT_B16", "--data-dir", "{data}", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--precision", "FP16"], "changes": ["Stop after 15 complete epochs; original matrix Training_Steps=500 is not the active stop rule.", "Actual dataset ImageNet100, not matrix ImageNet1K."], "walltime": "08:00:00", "wait_done_seconds": 30000, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Classification_Training_Offline_ViT_B16_1GPU_H100_Single_FP16_BS32_DSImageNet100_RES224_PyTorch_PCAP100", "Job_Type": "Image_Classification", "GPU_Count": 1, "GPU_Type": "H100", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "ViT", "Model": "ViT_B16", "Num_Parameters_M": 86, "Num_Layers": 12, "Dataset": "ImageNet100", "Input_Resolution": 224, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 32, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP16", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G087", "Comparison_Label": "ViT_B16_ImageNet100_precision_H100", "Variable_Changed": "Precision", "Level_Value": "FP16", "Experiment_ID": "EXP-311", "Notes": "EXP-049 -> H100\n15 epochs\nImageNet100", "Done?": "No"}}, "command": ["/usr/bin/python3.9", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=1", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/train_imagenet100_precision.py", "--experiment-id", "EXP-311", "--model", "ViT_B16", "--data-dir", "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100", "--batch-size", "32", "--learning-rate", "0.1", "--optimizer", "SGD", "--epochs", "15", "--precision", "FP16"]}
+FORMAL_START 1795397068.3492494
+/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h100_extension_20261118 2/workloads/h100_sources_20261118/train_imagenet100_precision.py:263: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=(args.precision == "FP16"))
+========================================
+Experiment ID: EXP-311
+Model: ViT_B16
+Dataset: ImageNet100
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Resolution: 224
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP16
+CUDA matmul TF32: False
+cuDNN TF32: False
+GPU: NVIDIA H100 80GB HBM3
+========================================
+EPOCH 01/15 | Training Loss: 5.3276 | Training Acc: 1.38% | Validation Loss: 4.5194 | Validation Acc: 1.85% | Epoch Time: 56.76 s
+EPOCH 02/15 | Training Loss: 4.3688 | Training Acc: 3.95% | Validation Loss: 4.1875 | Validation Acc: 6.52% | Epoch Time: 55.43 s
+EPOCH 03/15 | Training Loss: 4.0476 | Training Acc: 8.68% | Validation Loss: 3.9318 | Validation Acc: 10.55% | Epoch Time: 55.09 s
+EPOCH 04/15 | Training Loss: 3.8821 | Training Acc: 11.32% | Validation Loss: 3.7674 | Validation Acc: 12.95% | Epoch Time: 54.94 s
+EPOCH 05/15 | Training Loss: 3.7795 | Training Acc: 12.89% | Validation Loss: 3.7362 | Validation Acc: 12.77% | Epoch Time: 55.19 s
+EPOCH 06/15 | Training Loss: 3.7054 | Training Acc: 13.89% | Validation Loss: 3.6138 | Validation Acc: 15.18% | Epoch Time: 55.59 s
+EPOCH 07/15 | Training Loss: 3.6360 | Training Acc: 15.32% | Validation Loss: 3.5707 | Validation Acc: 16.17% | Epoch Time: 54.94 s
+EPOCH 08/15 | Training Loss: 3.5730 | Training Acc: 16.55% | Validation Loss: 3.4775 | Validation Acc: 17.67% | Epoch Time: 55.62 s
+EPOCH 09/15 | Training Loss: 3.5044 | Training Acc: 17.56% | Validation Loss: 3.4434 | Validation Acc: 18.51% | Epoch Time: 64.30 s
+EPOCH 10/15 | Training Loss: 3.4407 | Training Acc: 18.69% | Validation Loss: 3.3351 | Validation Acc: 20.30% | Epoch Time: 55.27 s
+EPOCH 11/15 | Training Loss: 3.3542 | Training Acc: 20.31% | Validation Loss: 3.2326 | Validation Acc: 22.33% | Epoch Time: 55.23 s
+EPOCH 12/15 | Training Loss: 3.2822 | Training Acc: 21.70% | Validation Loss: 3.2193 | Validation Acc: 22.75% | Epoch Time: 56.38 s
+EPOCH 13/15 | Training Loss: 3.2055 | Training Acc: 23.29% | Validation Loss: 3.0984 | Validation Acc: 25.76% | Epoch Time: 55.56 s
+EPOCH 14/15 | Training Loss: 3.1202 | Training Acc: 24.91% | Validation Loss: 3.0203 | Validation Acc: 26.96% | Epoch Time: 55.45 s
+EPOCH 15/15 | Training Loss: 3.0509 | Training Acc: 26.56% | Validation Loss: 2.9619 | Validation Acc: 28.36% | Epoch Time: 55.78 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-311
+Validation Loss: 2.9619
+Validation Accuracy: 28.36%
+Training Duration: 841.53 s
+Total Script Duration: 854.03 s
+STATUS: SUCCESS
+FORMAL_END 1795397929.1165278
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp311_power
+---------------------------------------
+Begin Slurm Epilog: Nov-22-2026 20:39:03
+Job ID:        15913571
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G087_exp311_H100
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=02:00:08,vmem=0,walltime=00:15:01,mem=11324K,energy_used=0
+Partition:     gpu-h100
+QOS:           inferno
+Nodes:         atl1-1-03-008-32-0
+---------------------------------------

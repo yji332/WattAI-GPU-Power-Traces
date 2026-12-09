@@ -1,0 +1,90 @@
+========================================
+Experiment: EXP-036
+Model: ViT_B16
+Dataset: ImageNet100
+Expected GPU family: H200
+Batch Size: 32
+Resolution: 224
+Precision: FP32
+SLURM_JOB_ID: 13586075
+========================================
+===== GPU / PYTHON CHECK =====
+Sat Sep 26 00:19:49 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   34C    P0             75W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Detected GPU: NVIDIA H200
+Detected GPU memory: 143771 MiB
+Detected GPU power limit: 700 W
+GPU: NVIDIA H200
+Torch: 2.8.0+cu128
+Torchvision: 0.23.0+cu128
+make: Nothing to be done for 'all'.
+Power logger running with PID=1135698
+===== START TRAINING =====
+Training command start: 2026-09-26T00:20:23-04:00
+========================================
+Experiment ID: EXP-036
+Model: ViT_B16
+Dataset: ImageNet100
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Resolution: 224
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Expected GPU family: H200
+Actual GPU: NVIDIA H200
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 5.7506 | Training Acc: 1.76% | Validation Loss: 4.4429 | Validation Acc: 3.03% | Epoch Time: 255.87 s
+EPOCH 02/15 | Training Loss: 4.2806 | Training Acc: 5.35% | Validation Loss: 4.1039 | Validation Acc: 7.51% | Epoch Time: 231.25 s
+EPOCH 03/15 | Training Loss: 4.0392 | Training Acc: 8.85% | Validation Loss: 3.9063 | Validation Acc: 11.21% | Epoch Time: 235.57 s
+EPOCH 04/15 | Training Loss: 3.8584 | Training Acc: 11.57% | Validation Loss: 3.6774 | Validation Acc: 13.71% | Epoch Time: 225.54 s
+EPOCH 05/15 | Training Loss: 3.7391 | Training Acc: 13.63% | Validation Loss: 3.6216 | Validation Acc: 14.41% | Epoch Time: 236.95 s
+EPOCH 06/15 | Training Loss: 3.6725 | Training Acc: 14.61% | Validation Loss: 3.6271 | Validation Acc: 15.04% | Epoch Time: 230.85 s
+EPOCH 07/15 | Training Loss: 3.6030 | Training Acc: 15.98% | Validation Loss: 3.4662 | Validation Acc: 17.94% | Epoch Time: 219.83 s
+EPOCH 08/15 | Training Loss: 3.5393 | Training Acc: 16.88% | Validation Loss: 3.4836 | Validation Acc: 17.62% | Epoch Time: 231.65 s
+EPOCH 09/15 | Training Loss: 3.4829 | Training Acc: 18.08% | Validation Loss: 3.4179 | Validation Acc: 19.07% | Epoch Time: 218.39 s
+EPOCH 10/15 | Training Loss: 3.4196 | Training Acc: 19.12% | Validation Loss: 3.3998 | Validation Acc: 19.35% | Epoch Time: 237.59 s
+EPOCH 11/15 | Training Loss: 3.3386 | Training Acc: 20.76% | Validation Loss: 3.2434 | Validation Acc: 22.35% | Epoch Time: 349.68 s
+EPOCH 12/15 | Training Loss: 3.2649 | Training Acc: 22.29% | Validation Loss: 3.1380 | Validation Acc: 25.24% | Epoch Time: 330.41 s
+EPOCH 13/15 | Training Loss: 3.1883 | Training Acc: 23.60% | Validation Loss: 3.0772 | Validation Acc: 26.50% | Epoch Time: 322.01 s
+EPOCH 14/15 | Training Loss: 3.0981 | Training Acc: 25.66% | Validation Loss: 2.9912 | Validation Acc: 28.13% | Epoch Time: 325.33 s
+EPOCH 15/15 | Training Loss: 3.0349 | Training Acc: 26.98% | Validation Loss: 2.9381 | Validation Acc: 29.11% | Epoch Time: 308.73 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-036
+Validation Loss: 2.9381
+Validation Accuracy: 29.11%
+Training Duration: 3959.66 s
+Total Script Duration: 3972.54 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 3985 s
+Training command end: 2026-09-26T01:26:48-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp036_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp036_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp036_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp036_status.txt

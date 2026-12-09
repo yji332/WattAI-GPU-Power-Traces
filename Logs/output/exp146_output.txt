@@ -1,0 +1,33 @@
+===== STAGING DATASET + MODEL TO /tmp =====
+===== PREPARING PWR ON SHARED SCRATCH =====
+make: Nothing to be done for 'all'.
+===== START PWR AFTER STAGING =====
+Experiment ID: EXP-186
+GPU: NVIDIA A100-PCIE-40GB
+BS=16 seq=512 precision=bf16 optimizer=AdamW
+Weights: FROM SCRATCH
+STEP 001/500 | Loss 10.4379 | 0.34s
+STEP 025/500 | Loss 7.5612 | 0.12s
+STEP 050/500 | Loss 7.4133 | 0.12s
+STEP 075/500 | Loss 7.3976 | 0.12s
+STEP 100/500 | Loss 7.0242 | 0.12s
+STEP 125/500 | Loss 7.3172 | 0.12s
+STEP 150/500 | Loss 7.4835 | 0.12s
+STEP 175/500 | Loss 7.3349 | 0.12s
+STEP 200/500 | Loss 7.3270 | 0.12s
+STEP 225/500 | Loss 7.2802 | 0.12s
+STEP 250/500 | Loss 7.2976 | 0.12s
+STEP 275/500 | Loss 7.2978 | 0.12s
+STEP 300/500 | Loss 7.0749 | 0.12s
+STEP 325/500 | Loss 7.2165 | 0.12s
+STEP 350/500 | Loss 7.1993 | 0.12s
+STEP 375/500 | Loss 7.3802 | 0.12s
+STEP 400/500 | Loss 7.1471 | 0.12s
+STEP 425/500 | Loss 7.0389 | 0.12s
+STEP 450/500 | Loss 7.2799 | 0.12s
+STEP 475/500 | Loss 7.3180 | 0.12s
+STEP 500/500 | Loss 7.0339 | 0.12s
+Training Duration: 36.21 s
+Peak GPU Memory Allocated: 6.87 GiB
+STATUS: SUCCESS
+===== COMPLETE =====

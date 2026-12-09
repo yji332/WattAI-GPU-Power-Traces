@@ -1,0 +1,2316 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-18-2026 13:38:47
+Job ID:    15804071
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G006_exp017_missing
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 53 release files; hashes and Bash/Python syntax passed.
+POWER compiler: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc
+POWER gcc lookup: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+POWER compiler backend: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/include -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -Wl,-rpath -Wl,/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -lmpi
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+GPU: NVIDIA A100-PCIE-40GB
+Experiment=EXP-017 group=G006 kind=yolo precision=fp32 job=15804071
+Staging start: 2026-11-18T13:38:58-05:00
+Staging end: 2026-11-18T17:17:33-05:00
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/tmp/yji332/next_15804071_exp017.D0VVxy/config/ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings.
+Ultralytics 8.4.193 🚀 Python-3.9.25 torch-2.8.0+cu128 CUDA:0 (NVIDIA A100-PCIE-40GB, 40471MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=False, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=True, cutmix=0.0, data=/tmp/yji332/next_15804071_exp017.D0VVxy/coco.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=15, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=0.7, kobj=1.0, line_width=None, lr0=0.1, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolov8m.yaml, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=EXP-017, nbs=8, nms=None, opset=None, optimize=False, optimizer=SGD, overlap_mask=True, patience=0, perspective=0.0, plots=False, pose=12.0, pretrained=False, profile=False, project=/tmp/yji332/next_15804071_exp017.D0VVxy/yolo, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=False, save_conf=False, save_crop=False, save_dir=/tmp/yji332/next_15804071_exp017.D0VVxy/yolo/EXP-017, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.1, val=False, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=4, workspace=None
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '/tmp/yji332/next_15804071_exp017.D0VVxy/config/ultralytics/Ultralytics/Arial.ttf': 100% ━━━━━━━━━━━━ 755.1KB 10.0MB/s 0.1s
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1      1392  ultralytics.nn.modules.conv.Conv             [3, 48, 3, 2]                 
+  1                  -1  1     41664  ultralytics.nn.modules.conv.Conv             [48, 96, 3, 2]                
+  2                  -1  2    111360  ultralytics.nn.modules.block.C2f             [96, 96, 2, True]             
+  3                  -1  1    166272  ultralytics.nn.modules.conv.Conv             [96, 192, 3, 2]               
+  4                  -1  4    813312  ultralytics.nn.modules.block.C2f             [192, 192, 4, True]           
+  5                  -1  1    664320  ultralytics.nn.modules.conv.Conv             [192, 384, 3, 2]              
+  6                  -1  4   3248640  ultralytics.nn.modules.block.C2f             [384, 384, 4, True]           
+  7                  -1  1   1991808  ultralytics.nn.modules.conv.Conv             [384, 576, 3, 2]              
+  8                  -1  2   3985920  ultralytics.nn.modules.block.C2f             [576, 576, 2, True]           
+  9                  -1  1    831168  ultralytics.nn.modules.block.SPPF            [576, 576, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  2   1993728  ultralytics.nn.modules.block.C2f             [960, 384, 2]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  2    517632  ultralytics.nn.modules.block.C2f             [576, 192, 2]                 
+ 16                  -1  1    332160  ultralytics.nn.modules.conv.Conv             [192, 192, 3, 2]              
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  2   1846272  ultralytics.nn.modules.block.C2f             [576, 384, 2]                 
+ 19                  -1  1   1327872  ultralytics.nn.modules.conv.Conv             [384, 384, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  2   4207104  ultralytics.nn.modules.block.C2f             [960, 576, 2]                 
+ 22        [15, 18, 21]  1   3822016  ultralytics.nn.modules.head.Detect           [80, 16, None, [192, 384, 576]]
+YOLOv8m summary: 169 layers, 25,902,640 parameters, 25,902,624 gradients, 79.3 GFLOPs
+
+Freezing layer 'model.22.dfl.conv.weight'
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 6080.0±3058.3 MB/s, size: 146.4 KB)
+[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 1 images, 0 backgrounds, 0 corrupt: 0% ──────────── 1/118287 1.7it/s 0.2s<18:46:35[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 373 images, 4 backgrounds, 0 corrupt: 0% ──────────── 377/118287 1.1Kit/s 0.3s<1:45[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 743 images, 9 backgrounds, 0 corrupt: 0% ──────────── 752/118287 1.9Kit/s 0.4s<1:02[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 1118 images, 13 backgrounds, 0 corrupt: 0% ──────────── 1131/118287 2.5Kit/s 0.5s<47.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 1497 images, 17 backgrounds, 0 corrupt: 1% ──────────── 1514/118287 2.9Kit/s 0.6s<40.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 1884 images, 19 backgrounds, 0 corrupt: 1% ──────────── 1903/118287 3.2Kit/s 0.7s<36.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 2258 images, 28 backgrounds, 0 corrupt: 1% ──────────── 2286/118287 3.4Kit/s 0.8s<34.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 2645 images, 31 backgrounds, 0 corrupt: 2% ──────────── 2676/118287 3.5Kit/s 0.9s<32.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 3023 images, 33 backgrounds, 0 corrupt: 2% ──────────── 3056/118287 3.6Kit/s 1.0s<32.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 3410 images, 39 backgrounds, 0 corrupt: 2% ──────────── 3449/118287 3.7Kit/s 1.1s<31.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 3792 images, 39 backgrounds, 0 corrupt: 3% ──────────── 3831/118287 3.7Kit/s 1.2s<30.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 4173 images, 40 backgrounds, 0 corrupt: 3% ──────────── 4213/118287 3.7Kit/s 1.3s<30.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 4559 images, 45 backgrounds, 0 corrupt: 3% ──────────── 4604/118287 3.8Kit/s 1.4s<30.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 4943 images, 49 backgrounds, 0 corrupt: 4% ╸─────────── 4992/118287 3.8Kit/s 1.5s<29.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 5324 images, 54 backgrounds, 0 corrupt: 4% ╸─────────── 5378/118287 3.8Kit/s 1.6s<29.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 5708 images, 55 backgrounds, 0 corrupt: 4% ╸─────────── 5763/118287 3.8Kit/s 1.7s<29.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 6090 images, 63 backgrounds, 0 corrupt: 5% ╸─────────── 6153/118287 3.8Kit/s 1.8s<29.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 6477 images, 66 backgrounds, 0 corrupt: 5% ╸─────────── 6543/118287 3.8Kit/s 1.9s<29.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 6864 images, 70 backgrounds, 0 corrupt: 5% ╸─────────── 6934/118287 3.8Kit/s 2.0s<29.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 7247 images, 74 backgrounds, 0 corrupt: 6% ╸─────────── 7321/118287 3.9Kit/s 2.1s<28.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 7632 images, 77 backgrounds, 0 corrupt: 6% ╸─────────── 7709/118287 3.8Kit/s 2.2s<28.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 8011 images, 83 backgrounds, 0 corrupt: 6% ╸─────────── 8094/118287 3.8Kit/s 2.3s<28.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 8396 images, 86 backgrounds, 0 corrupt: 7% ╸─────────── 8482/118287 3.8Kit/s 2.4s<28.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 8784 images, 87 backgrounds, 0 corrupt: 7% ╸─────────── 8871/118287 3.8Kit/s 2.5s<28.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 9167 images, 89 backgrounds, 0 corrupt: 7% ╸─────────── 9256/118287 3.8Kit/s 2.6s<28.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 9552 images, 93 backgrounds, 0 corrupt: 8% ╸─────────── 9645/118287 3.9Kit/s 2.7s<28.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 9900 images, 95 backgrounds, 0 corrupt: 8% ━─────────── 9995/118287 3.7Kit/s 2.8s<28.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 10273 images, 100 backgrounds, 0 corrupt: 8% ━─────────── 10373/118287 3.7Kit/s 2.9s<28.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 10653 images, 102 backgrounds, 0 corrupt: 9% ━─────────── 10755/118287 3.8Kit/s 3.0s<28.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 11030 images, 104 backgrounds, 0 corrupt: 9% ━─────────── 11134/118287 3.8Kit/s 3.1s<28.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 11405 images, 108 backgrounds, 0 corrupt: 9% ━─────────── 11513/118287 3.8Kit/s 3.2s<28.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 11788 images, 111 backgrounds, 0 corrupt: 10% ━─────────── 11899/118287 3.8Kit/s 3.3s<28.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 12172 images, 117 backgrounds, 0 corrupt: 10% ━─────────── 12289/118287 3.8Kit/s 3.4s<27.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 12549 images, 121 backgrounds, 0 corrupt: 10% ━─────────── 12670/118287 3.8Kit/s 3.5s<27.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 12935 images, 124 backgrounds, 0 corrupt: 11% ━─────────── 13059/118287 3.8Kit/s 3.6s<27.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 13316 images, 126 backgrounds, 0 corrupt: 11% ━─────────── 13442/118287 3.8Kit/s 3.7s<27.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 13703 images, 129 backgrounds, 0 corrupt: 11% ━─────────── 13832/118287 3.8Kit/s 3.8s<27.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 14084 images, 134 backgrounds, 0 corrupt: 12% ━─────────── 14218/118287 3.8Kit/s 3.9s<27.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 14465 images, 137 backgrounds, 0 corrupt: 12% ━─────────── 14602/118287 3.8Kit/s 4.0s<27.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 14846 images, 140 backgrounds, 0 corrupt: 12% ━╸────────── 14986/118287 3.8Kit/s 4.1s<27.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 15226 images, 142 backgrounds, 0 corrupt: 12% ━╸────────── 15368/118287 3.8Kit/s 4.2s<26.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 15608 images, 148 backgrounds, 0 corrupt: 13% ━╸────────── 15756/118287 3.8Kit/s 4.3s<26.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 15988 images, 151 backgrounds, 0 corrupt: 13% ━╸────────── 16139/118287 3.8Kit/s 4.4s<26.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 16374 images, 156 backgrounds, 0 corrupt: 13% ━╸────────── 16530/118287 3.8Kit/s 4.5s<26.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 16758 images, 158 backgrounds, 0 corrupt: 14% ━╸────────── 16916/118287 3.8Kit/s 4.6s<26.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 17135 images, 162 backgrounds, 0 corrupt: 14% ━╸────────── 17297/118287 3.8Kit/s 4.7s<26.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 17519 images, 165 backgrounds, 0 corrupt: 14% ━╸────────── 17684/118287 3.8Kit/s 4.8s<26.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 17904 images, 168 backgrounds, 0 corrupt: 15% ━╸────────── 18072/118287 3.8Kit/s 4.9s<26.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 18282 images, 173 backgrounds, 0 corrupt: 15% ━╸────────── 18455/118287 3.8Kit/s 5.0s<26.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 18663 images, 178 backgrounds, 0 corrupt: 15% ━╸────────── 18841/118287 3.8Kit/s 5.1s<25.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 19045 images, 180 backgrounds, 0 corrupt: 16% ━╸────────── 19225/118287 3.8Kit/s 5.2s<25.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 19431 images, 182 backgrounds, 0 corrupt: 16% ━╸────────── 19613/118287 3.8Kit/s 5.3s<25.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 19812 images, 188 backgrounds, 0 corrupt: 16% ━━────────── 20000/118287 3.8Kit/s 5.4s<25.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 20193 images, 192 backgrounds, 0 corrupt: 17% ━━────────── 20385/118287 3.8Kit/s 5.5s<25.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 20580 images, 196 backgrounds, 0 corrupt: 17% ━━────────── 20776/118287 3.9Kit/s 5.6s<25.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 20960 images, 200 backgrounds, 0 corrupt: 17% ━━────────── 21160/118287 3.9Kit/s 5.7s<25.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 21340 images, 204 backgrounds, 0 corrupt: 18% ━━────────── 21544/118287 3.8Kit/s 5.8s<25.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 21723 images, 205 backgrounds, 0 corrupt: 18% ━━────────── 21928/118287 3.8Kit/s 5.9s<25.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 22100 images, 211 backgrounds, 0 corrupt: 18% ━━────────── 22311/118287 3.8Kit/s 6.0s<25.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 22481 images, 214 backgrounds, 0 corrupt: 19% ━━────────── 22695/118287 3.8Kit/s 6.1s<24.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 22866 images, 218 backgrounds, 0 corrupt: 19% ━━────────── 23084/118287 3.8Kit/s 6.2s<24.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 23252 images, 220 backgrounds, 0 corrupt: 19% ━━────────── 23472/118287 3.8Kit/s 6.3s<24.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 23625 images, 224 backgrounds, 0 corrupt: 20% ━━────────── 23849/118287 3.8Kit/s 6.4s<24.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 24016 images, 226 backgrounds, 0 corrupt: 20% ━━────────── 24242/118287 3.8Kit/s 6.5s<24.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 24395 images, 229 backgrounds, 0 corrupt: 20% ━━────────── 24624/118287 3.8Kit/s 6.6s<24.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 24780 images, 231 backgrounds, 0 corrupt: 21% ━━╸───────── 25011/118287 3.8Kit/s 6.7s<24.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 25157 images, 238 backgrounds, 0 corrupt: 21% ━━╸───────── 25395/118287 3.8Kit/s 6.8s<24.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 25539 images, 244 backgrounds, 0 corrupt: 21% ━━╸───────── 25783/118287 3.8Kit/s 6.9s<24.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 25922 images, 246 backgrounds, 0 corrupt: 22% ━━╸───────── 26168/118287 3.8Kit/s 7.0s<24.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 26307 images, 251 backgrounds, 0 corrupt: 22% ━━╸───────── 26558/118287 3.9Kit/s 7.1s<23.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 26689 images, 254 backgrounds, 0 corrupt: 22% ━━╸───────── 26943/118287 3.9Kit/s 7.2s<23.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 27072 images, 257 backgrounds, 0 corrupt: 23% ━━╸───────── 27329/118287 3.8Kit/s 7.3s<23.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 27453 images, 260 backgrounds, 0 corrupt: 23% ━━╸───────── 27713/118287 3.8Kit/s 7.4s<23.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 27840 images, 263 backgrounds, 0 corrupt: 23% ━━╸───────── 28103/118287 3.8Kit/s 7.5s<23.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 28218 images, 267 backgrounds, 0 corrupt: 24% ━━╸───────── 28485/118287 3.8Kit/s 7.6s<23.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 28597 images, 273 backgrounds, 0 corrupt: 24% ━━╸───────── 28870/118287 3.8Kit/s 7.7s<23.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 28935 images, 274 backgrounds, 0 corrupt: 24% ━━╸───────── 29209/118287 3.7Kit/s 7.8s<24.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 29316 images, 278 backgrounds, 0 corrupt: 25% ━━━───────── 29594/118287 3.7Kit/s 7.9s<23.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 29702 images, 278 backgrounds, 0 corrupt: 25% ━━━───────── 29980/118287 3.8Kit/s 8.0s<23.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 30080 images, 282 backgrounds, 0 corrupt: 25% ━━━───────── 30362/118287 3.8Kit/s 8.1s<23.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 30465 images, 286 backgrounds, 0 corrupt: 25% ━━━───────── 30751/118287 3.8Kit/s 8.2s<23.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 30851 images, 287 backgrounds, 0 corrupt: 26% ━━━───────── 31138/118287 3.8Kit/s 8.3s<22.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 31233 images, 290 backgrounds, 0 corrupt: 26% ━━━───────── 31523/118287 3.8Kit/s 8.4s<22.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 31617 images, 294 backgrounds, 0 corrupt: 26% ━━━───────── 31911/118287 3.8Kit/s 8.5s<22.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 31997 images, 294 backgrounds, 0 corrupt: 27% ━━━───────── 32291/118287 3.8Kit/s 8.6s<22.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 32379 images, 300 backgrounds, 0 corrupt: 27% ━━━───────── 32679/118287 3.8Kit/s 8.7s<22.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 32756 images, 301 backgrounds, 0 corrupt: 27% ━━━───────── 33057/118287 3.8Kit/s 8.8s<22.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 33139 images, 304 backgrounds, 0 corrupt: 28% ━━━───────── 33443/118287 3.8Kit/s 8.9s<22.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 33519 images, 305 backgrounds, 0 corrupt: 28% ━━━───────── 33824/118287 3.8Kit/s 9.0s<22.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 33903 images, 310 backgrounds, 0 corrupt: 28% ━━━───────── 34213/118287 3.8Kit/s 9.1s<21.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 34283 images, 312 backgrounds, 0 corrupt: 29% ━━━╸──────── 34595/118287 3.8Kit/s 9.2s<21.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 34669 images, 313 backgrounds, 0 corrupt: 29% ━━━╸──────── 34982/118287 3.8Kit/s 9.3s<21.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 35051 images, 315 backgrounds, 0 corrupt: 29% ━━━╸──────── 35366/118287 3.8Kit/s 9.4s<21.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 35434 images, 319 backgrounds, 0 corrupt: 30% ━━━╸──────── 35753/118287 3.8Kit/s 9.5s<21.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 35814 images, 325 backgrounds, 0 corrupt: 30% ━━━╸──────── 36139/118287 3.8Kit/s 9.6s<21.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 36196 images, 326 backgrounds, 0 corrupt: 30% ━━━╸──────── 36522/118287 3.8Kit/s 9.7s<21.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 36580 images, 328 backgrounds, 0 corrupt: 31% ━━━╸──────── 36908/118287 3.8Kit/s 9.8s<21.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 36960 images, 329 backgrounds, 0 corrupt: 31% ━━━╸──────── 37289/118287 3.8Kit/s 9.9s<21.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 37343 images, 333 backgrounds, 0 corrupt: 31% ━━━╸──────── 37676/118287 3.8Kit/s 10.0s<21.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 37731 images, 334 backgrounds, 0 corrupt: 32% ━━━╸──────── 38065/118287 3.8Kit/s 10.1s<20.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 38110 images, 338 backgrounds, 0 corrupt: 32% ━━━╸──────── 38448/118287 3.8Kit/s 10.2s<20.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 38492 images, 339 backgrounds, 0 corrupt: 32% ━━━╸──────── 38831/118287 3.8Kit/s 10.3s<20.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 38876 images, 345 backgrounds, 0 corrupt: 33% ━━━╸──────── 39221/118287 3.8Kit/s 10.4s<20.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 39258 images, 352 backgrounds, 0 corrupt: 33% ━━━━──────── 39610/118287 3.9Kit/s 10.5s<20.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 39636 images, 358 backgrounds, 0 corrupt: 33% ━━━━──────── 39994/118287 3.8Kit/s 10.6s<20.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 40024 images, 361 backgrounds, 0 corrupt: 34% ━━━━──────── 40385/118287 3.9Kit/s 10.7s<20.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 40409 images, 363 backgrounds, 0 corrupt: 34% ━━━━──────── 40772/118287 3.9Kit/s 10.8s<20.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 40792 images, 365 backgrounds, 0 corrupt: 34% ━━━━──────── 41157/118287 3.8Kit/s 10.9s<20.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 41176 images, 369 backgrounds, 0 corrupt: 35% ━━━━──────── 41545/118287 3.8Kit/s 11.0s<20.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 41566 images, 369 backgrounds, 0 corrupt: 35% ━━━━──────── 41935/118287 3.9Kit/s 11.1s<19.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 41948 images, 370 backgrounds, 0 corrupt: 35% ━━━━──────── 42318/118287 3.8Kit/s 11.2s<19.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 42327 images, 374 backgrounds, 0 corrupt: 36% ━━━━──────── 42701/118287 3.8Kit/s 11.3s<19.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 42708 images, 378 backgrounds, 0 corrupt: 36% ━━━━──────── 43086/118287 3.8Kit/s 11.4s<19.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 43089 images, 380 backgrounds, 0 corrupt: 36% ━━━━──────── 43469/118287 3.8Kit/s 11.5s<19.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 43474 images, 382 backgrounds, 0 corrupt: 37% ━━━━──────── 43856/118287 3.8Kit/s 11.6s<19.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 43858 images, 385 backgrounds, 0 corrupt: 37% ━━━━──────── 44243/118287 3.8Kit/s 11.7s<19.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 44244 images, 387 backgrounds, 0 corrupt: 37% ━━━━╸─────── 44631/118287 3.8Kit/s 11.8s<19.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 44622 images, 395 backgrounds, 0 corrupt: 38% ━━━━╸─────── 45017/118287 3.8Kit/s 11.9s<19.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 45005 images, 400 backgrounds, 0 corrupt: 38% ━━━━╸─────── 45405/118287 3.8Kit/s 12.0s<18.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 45389 images, 403 backgrounds, 0 corrupt: 38% ━━━━╸─────── 45792/118287 3.8Kit/s 12.1s<18.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 45771 images, 407 backgrounds, 0 corrupt: 39% ━━━━╸─────── 46178/118287 3.9Kit/s 12.2s<18.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 46153 images, 411 backgrounds, 0 corrupt: 39% ━━━━╸─────── 46564/118287 3.9Kit/s 12.3s<18.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 46533 images, 417 backgrounds, 0 corrupt: 39% ━━━━╸─────── 46950/118287 3.8Kit/s 12.4s<18.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 46922 images, 418 backgrounds, 0 corrupt: 40% ━━━━╸─────── 47340/118287 3.8Kit/s 12.5s<18.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 47304 images, 422 backgrounds, 0 corrupt: 40% ━━━━╸─────── 47726/118287 3.8Kit/s 12.6s<18.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 47686 images, 425 backgrounds, 0 corrupt: 40% ━━━━╸─────── 48111/118287 3.8Kit/s 12.7s<18.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 48068 images, 429 backgrounds, 0 corrupt: 40% ━━━━╸─────── 48497/118287 3.8Kit/s 12.8s<18.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 48449 images, 433 backgrounds, 0 corrupt: 41% ━━━━╸─────── 48882/118287 3.8Kit/s 12.9s<18.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 48827 images, 438 backgrounds, 0 corrupt: 41% ━━━━╸─────── 49265/118287 3.8Kit/s 13.0s<18.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 49205 images, 444 backgrounds, 0 corrupt: 41% ━━━━━─────── 49649/118287 3.8Kit/s 13.1s<17.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 49592 images, 449 backgrounds, 0 corrupt: 42% ━━━━━─────── 50041/118287 3.9Kit/s 13.2s<17.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 49967 images, 454 backgrounds, 0 corrupt: 42% ━━━━━─────── 50421/118287 3.8Kit/s 13.3s<17.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 50351 images, 456 backgrounds, 0 corrupt: 42% ━━━━━─────── 50807/118287 3.8Kit/s 13.4s<17.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 50732 images, 462 backgrounds, 0 corrupt: 43% ━━━━━─────── 51194/118287 3.8Kit/s 13.5s<17.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 51111 images, 468 backgrounds, 0 corrupt: 43% ━━━━━─────── 51579/118287 3.8Kit/s 13.6s<17.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 51496 images, 469 backgrounds, 0 corrupt: 43% ━━━━━─────── 51965/118287 3.8Kit/s 13.7s<17.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 51883 images, 471 backgrounds, 0 corrupt: 44% ━━━━━─────── 52354/118287 3.8Kit/s 13.8s<17.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 52264 images, 475 backgrounds, 0 corrupt: 44% ━━━━━─────── 52739/118287 3.8Kit/s 13.9s<17.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 52647 images, 477 backgrounds, 0 corrupt: 44% ━━━━━─────── 53124/118287 3.8Kit/s 14.0s<17.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 53027 images, 482 backgrounds, 0 corrupt: 45% ━━━━━─────── 53509/118287 3.8Kit/s 14.1s<16.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 53410 images, 485 backgrounds, 0 corrupt: 45% ━━━━━─────── 53895/118287 3.8Kit/s 14.2s<16.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 53791 images, 492 backgrounds, 0 corrupt: 45% ━━━━━╸────── 54283/118287 3.9Kit/s 14.3s<16.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 54169 images, 497 backgrounds, 0 corrupt: 46% ━━━━━╸────── 54666/118287 3.8Kit/s 14.4s<16.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 54555 images, 498 backgrounds, 0 corrupt: 46% ━━━━━╸────── 55053/118287 3.8Kit/s 14.5s<16.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 54932 images, 500 backgrounds, 0 corrupt: 46% ━━━━━╸────── 55432/118287 3.8Kit/s 14.6s<16.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 55318 images, 503 backgrounds, 0 corrupt: 47% ━━━━━╸────── 55821/118287 3.8Kit/s 14.7s<16.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 55699 images, 509 backgrounds, 0 corrupt: 47% ━━━━━╸────── 56208/118287 3.8Kit/s 14.8s<16.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 56083 images, 512 backgrounds, 0 corrupt: 47% ━━━━━╸────── 56595/118287 3.8Kit/s 14.9s<16.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 56462 images, 518 backgrounds, 0 corrupt: 48% ━━━━━╸────── 56980/118287 3.8Kit/s 15.0s<16.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 56842 images, 522 backgrounds, 0 corrupt: 48% ━━━━━╸────── 57364/118287 3.8Kit/s 15.1s<15.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 57227 images, 525 backgrounds, 0 corrupt: 48% ━━━━━╸────── 57752/118287 3.8Kit/s 15.2s<15.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 57611 images, 527 backgrounds, 0 corrupt: 49% ━━━━━╸────── 58138/118287 3.9Kit/s 15.3s<15.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 57993 images, 531 backgrounds, 0 corrupt: 49% ━━━━━╸────── 58524/118287 3.8Kit/s 15.4s<15.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 58374 images, 533 backgrounds, 0 corrupt: 49% ━━━━━╸────── 58907/118287 3.8Kit/s 15.5s<15.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 58759 images, 537 backgrounds, 0 corrupt: 50% ━━━━━━────── 59296/118287 3.8Kit/s 15.6s<15.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 59140 images, 540 backgrounds, 0 corrupt: 50% ━━━━━━────── 59680/118287 3.8Kit/s 15.7s<15.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 59519 images, 542 backgrounds, 0 corrupt: 50% ━━━━━━────── 60061/118287 3.8Kit/s 15.8s<15.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 59903 images, 545 backgrounds, 0 corrupt: 51% ━━━━━━────── 60448/118287 3.8Kit/s 15.9s<15.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 60282 images, 552 backgrounds, 0 corrupt: 51% ━━━━━━────── 60834/118287 3.8Kit/s 16.0s<15.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 60662 images, 554 backgrounds, 0 corrupt: 51% ━━━━━━────── 61216/118287 3.8Kit/s 16.1s<14.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 61045 images, 557 backgrounds, 0 corrupt: 52% ━━━━━━────── 61602/118287 3.8Kit/s 16.2s<14.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 61431 images, 560 backgrounds, 0 corrupt: 52% ━━━━━━────── 61991/118287 3.8Kit/s 16.3s<14.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 61812 images, 563 backgrounds, 0 corrupt: 52% ━━━━━━────── 62375/118287 3.8Kit/s 16.5s<14.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 62195 images, 564 backgrounds, 0 corrupt: 53% ━━━━━━────── 62759/118287 3.8Kit/s 16.6s<14.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 62580 images, 568 backgrounds, 0 corrupt: 53% ━━━━━━────── 63148/118287 3.8Kit/s 16.7s<14.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 62961 images, 569 backgrounds, 0 corrupt: 53% ━━━━━━────── 63530/118287 3.8Kit/s 16.8s<14.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 63341 images, 570 backgrounds, 0 corrupt: 54% ━━━━━━────── 63911/118287 3.8Kit/s 16.9s<14.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 63726 images, 573 backgrounds, 0 corrupt: 54% ━━━━━━╸───── 64299/118287 3.8Kit/s 17.0s<14.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 64106 images, 578 backgrounds, 0 corrupt: 54% ━━━━━━╸───── 64684/118287 3.8Kit/s 17.1s<14.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 64482 images, 580 backgrounds, 0 corrupt: 55% ━━━━━━╸───── 65062/118287 3.8Kit/s 17.2s<13.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 64865 images, 582 backgrounds, 0 corrupt: 55% ━━━━━━╸───── 65447/118287 3.8Kit/s 17.3s<13.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 65245 images, 584 backgrounds, 0 corrupt: 55% ━━━━━━╸───── 65829/118287 3.8Kit/s 17.4s<13.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 65623 images, 589 backgrounds, 0 corrupt: 55% ━━━━━━╸───── 66212/118287 3.8Kit/s 17.5s<13.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 66005 images, 592 backgrounds, 0 corrupt: 56% ━━━━━━╸───── 66597/118287 3.8Kit/s 17.6s<13.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 66391 images, 595 backgrounds, 0 corrupt: 56% ━━━━━━╸───── 66986/118287 3.8Kit/s 17.7s<13.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 66778 images, 596 backgrounds, 0 corrupt: 56% ━━━━━━╸───── 67374/118287 3.8Kit/s 17.8s<13.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 67161 images, 600 backgrounds, 0 corrupt: 57% ━━━━━━╸───── 67761/118287 3.8Kit/s 17.9s<13.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 67539 images, 603 backgrounds, 0 corrupt: 57% ━━━━━━╸───── 68142/118287 3.8Kit/s 18.0s<13.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 67922 images, 607 backgrounds, 0 corrupt: 57% ━━━━━━╸───── 68529/118287 3.8Kit/s 18.1s<13.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 68305 images, 610 backgrounds, 0 corrupt: 58% ━━━━━━╸───── 68915/118287 3.8Kit/s 18.2s<12.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 68683 images, 614 backgrounds, 0 corrupt: 58% ━━━━━━━───── 69297/118287 3.8Kit/s 18.3s<12.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 69063 images, 617 backgrounds, 0 corrupt: 58% ━━━━━━━───── 69680/118287 3.8Kit/s 18.4s<12.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 69450 images, 620 backgrounds, 0 corrupt: 59% ━━━━━━━───── 70070/118287 3.8Kit/s 18.5s<12.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 69831 images, 628 backgrounds, 0 corrupt: 59% ━━━━━━━───── 70459/118287 3.9Kit/s 18.6s<12.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 70211 images, 630 backgrounds, 0 corrupt: 59% ━━━━━━━───── 70841/118287 3.8Kit/s 18.7s<12.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 70592 images, 635 backgrounds, 0 corrupt: 60% ━━━━━━━───── 71227/118287 3.8Kit/s 18.8s<12.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 70978 images, 636 backgrounds, 0 corrupt: 60% ━━━━━━━───── 71614/118287 3.8Kit/s 18.9s<12.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 71364 images, 638 backgrounds, 0 corrupt: 60% ━━━━━━━───── 72002/118287 3.8Kit/s 19.0s<12.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 71744 images, 639 backgrounds, 0 corrupt: 61% ━━━━━━━───── 72383/118287 3.8Kit/s 19.1s<12.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 72128 images, 641 backgrounds, 0 corrupt: 61% ━━━━━━━───── 72769/118287 3.8Kit/s 19.2s<11.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 72510 images, 648 backgrounds, 0 corrupt: 61% ━━━━━━━───── 73158/118287 3.8Kit/s 19.3s<11.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 72891 images, 650 backgrounds, 0 corrupt: 62% ━━━━━━━───── 73541/118287 3.8Kit/s 19.4s<11.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 73271 images, 658 backgrounds, 0 corrupt: 62% ━━━━━━━───── 73929/118287 3.8Kit/s 19.5s<11.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 73647 images, 659 backgrounds, 0 corrupt: 62% ━━━━━━━╸──── 74306/118287 3.8Kit/s 19.6s<11.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 74033 images, 662 backgrounds, 0 corrupt: 63% ━━━━━━━╸──── 74695/118287 3.8Kit/s 19.7s<11.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 74416 images, 666 backgrounds, 0 corrupt: 63% ━━━━━━━╸──── 75082/118287 3.8Kit/s 19.8s<11.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 74794 images, 670 backgrounds, 0 corrupt: 63% ━━━━━━━╸──── 75464/118287 3.8Kit/s 19.9s<11.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 75176 images, 674 backgrounds, 0 corrupt: 64% ━━━━━━━╸──── 75850/118287 3.8Kit/s 20.0s<11.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 75561 images, 674 backgrounds, 0 corrupt: 64% ━━━━━━━╸──── 76235/118287 3.8Kit/s 20.1s<11.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 75945 images, 677 backgrounds, 0 corrupt: 64% ━━━━━━━╸──── 76622/118287 3.8Kit/s 20.2s<10.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 76325 images, 680 backgrounds, 0 corrupt: 65% ━━━━━━━╸──── 77005/118287 3.8Kit/s 20.3s<10.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 76705 images, 685 backgrounds, 0 corrupt: 65% ━━━━━━━╸──── 77390/118287 3.8Kit/s 20.4s<10.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 77035 images, 688 backgrounds, 0 corrupt: 65% ━━━━━━━╸──── 77723/118287 3.7Kit/s 20.5s<11.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 77415 images, 693 backgrounds, 0 corrupt: 66% ━━━━━━━╸──── 78108/118287 3.7Kit/s 20.6s<10.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 77806 images, 694 backgrounds, 0 corrupt: 66% ━━━━━━━╸──── 78500/118287 3.8Kit/s 20.7s<10.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 78193 images, 697 backgrounds, 0 corrupt: 66% ━━━━━━━━──── 78890/118287 3.8Kit/s 20.8s<10.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 78575 images, 698 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 79273/118287 3.8Kit/s 20.9s<10.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 78955 images, 701 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 79656/118287 3.8Kit/s 21.0s<10.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 79342 images, 703 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 80045/118287 3.8Kit/s 21.1s<10.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 79723 images, 707 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 80430/118287 3.8Kit/s 21.2s<9.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 80099 images, 712 backgrounds, 0 corrupt: 68% ━━━━━━━━──── 80811/118287 3.8Kit/s 21.3s<9.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 80485 images, 713 backgrounds, 0 corrupt: 68% ━━━━━━━━──── 81198/118287 3.8Kit/s 21.4s<9.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 80869 images, 715 backgrounds, 0 corrupt: 68% ━━━━━━━━──── 81584/118287 3.8Kit/s 21.5s<9.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 81250 images, 720 backgrounds, 0 corrupt: 69% ━━━━━━━━──── 81970/118287 3.8Kit/s 21.6s<9.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 81632 images, 726 backgrounds, 0 corrupt: 69% ━━━━━━━━──── 82358/118287 3.8Kit/s 21.7s<9.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 82013 images, 737 backgrounds, 0 corrupt: 69% ━━━━━━━━──── 82750/118287 3.9Kit/s 21.8s<9.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 82396 images, 741 backgrounds, 0 corrupt: 70% ━━━━━━━━──── 83137/118287 3.8Kit/s 21.9s<9.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 82778 images, 744 backgrounds, 0 corrupt: 70% ━━━━━━━━──── 83522/118287 3.8Kit/s 22.0s<9.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 83165 images, 747 backgrounds, 0 corrupt: 70% ━━━━━━━━╸─── 83912/118287 3.9Kit/s 22.1s<8.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 83545 images, 753 backgrounds, 0 corrupt: 71% ━━━━━━━━╸─── 84298/118287 3.8Kit/s 22.2s<8.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 83926 images, 757 backgrounds, 0 corrupt: 71% ━━━━━━━━╸─── 84683/118287 3.8Kit/s 22.3s<8.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 84310 images, 759 backgrounds, 0 corrupt: 71% ━━━━━━━━╸─── 85069/118287 3.8Kit/s 22.4s<8.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 84696 images, 760 backgrounds, 0 corrupt: 72% ━━━━━━━━╸─── 85456/118287 3.8Kit/s 22.5s<8.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 85079 images, 762 backgrounds, 0 corrupt: 72% ━━━━━━━━╸─── 85841/118287 3.8Kit/s 22.6s<8.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 85464 images, 764 backgrounds, 0 corrupt: 72% ━━━━━━━━╸─── 86228/118287 3.8Kit/s 22.7s<8.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 85845 images, 769 backgrounds, 0 corrupt: 73% ━━━━━━━━╸─── 86614/118287 3.8Kit/s 22.8s<8.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 86229 images, 771 backgrounds, 0 corrupt: 73% ━━━━━━━━╸─── 87000/118287 3.8Kit/s 22.9s<8.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 86605 images, 778 backgrounds, 0 corrupt: 73% ━━━━━━━━╸─── 87383/118287 3.8Kit/s 23.0s<8.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 86988 images, 783 backgrounds, 0 corrupt: 74% ━━━━━━━━╸─── 87771/118287 3.8Kit/s 23.1s<8.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 87372 images, 788 backgrounds, 0 corrupt: 74% ━━━━━━━━╸─── 88160/118287 3.8Kit/s 23.2s<7.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 87749 images, 793 backgrounds, 0 corrupt: 74% ━━━━━━━━╸─── 88542/118287 3.8Kit/s 23.3s<7.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 88131 images, 796 backgrounds, 0 corrupt: 75% ━━━━━━━━━─── 88927/118287 3.8Kit/s 23.4s<7.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 88514 images, 796 backgrounds, 0 corrupt: 75% ━━━━━━━━━─── 89310/118287 3.8Kit/s 23.5s<7.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 88899 images, 799 backgrounds, 0 corrupt: 75% ━━━━━━━━━─── 89698/118287 3.8Kit/s 23.6s<7.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 89278 images, 802 backgrounds, 0 corrupt: 76% ━━━━━━━━━─── 90080/118287 3.8Kit/s 23.7s<7.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 89660 images, 808 backgrounds, 0 corrupt: 76% ━━━━━━━━━─── 90468/118287 3.8Kit/s 23.8s<7.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 90040 images, 812 backgrounds, 0 corrupt: 76% ━━━━━━━━━─── 90852/118287 3.8Kit/s 23.9s<7.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 90427 images, 813 backgrounds, 0 corrupt: 77% ━━━━━━━━━─── 91240/118287 3.8Kit/s 24.0s<7.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 90807 images, 818 backgrounds, 0 corrupt: 77% ━━━━━━━━━─── 91625/118287 3.8Kit/s 24.1s<7.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 91190 images, 820 backgrounds, 0 corrupt: 77% ━━━━━━━━━─── 92010/118287 3.8Kit/s 24.2s<6.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 91564 images, 827 backgrounds, 0 corrupt: 78% ━━━━━━━━━─── 92391/118287 3.8Kit/s 24.3s<6.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 91941 images, 830 backgrounds, 0 corrupt: 78% ━━━━━━━━━─── 92771/118287 3.8Kit/s 24.4s<6.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 92331 images, 831 backgrounds, 0 corrupt: 78% ━━━━━━━━━─── 93162/118287 3.8Kit/s 24.5s<6.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 92710 images, 834 backgrounds, 0 corrupt: 79% ━━━━━━━━━─── 93544/118287 3.8Kit/s 24.6s<6.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 93099 images, 834 backgrounds, 0 corrupt: 79% ━━━━━━━━━╸── 93933/118287 3.8Kit/s 24.7s<6.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 93483 images, 834 backgrounds, 0 corrupt: 79% ━━━━━━━━━╸── 94317/118287 3.8Kit/s 24.8s<6.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 93863 images, 840 backgrounds, 0 corrupt: 80% ━━━━━━━━━╸── 94703/118287 3.8Kit/s 24.9s<6.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 94249 images, 844 backgrounds, 0 corrupt: 80% ━━━━━━━━━╸── 95093/118287 3.8Kit/s 25.0s<6.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 94628 images, 846 backgrounds, 0 corrupt: 80% ━━━━━━━━━╸── 95474/118287 3.8Kit/s 25.1s<6.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 95009 images, 847 backgrounds, 0 corrupt: 81% ━━━━━━━━━╸── 95856/118287 3.8Kit/s 25.2s<5.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 95390 images, 847 backgrounds, 0 corrupt: 81% ━━━━━━━━━╸── 96237/118287 3.8Kit/s 25.3s<5.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 95776 images, 850 backgrounds, 0 corrupt: 81% ━━━━━━━━━╸── 96626/118287 3.8Kit/s 25.4s<5.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 96158 images, 852 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 97010/118287 3.8Kit/s 25.5s<5.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 96538 images, 853 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 97391/118287 3.8Kit/s 25.6s<5.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 96919 images, 855 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 97774/118287 3.8Kit/s 25.7s<5.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 97307 images, 856 backgrounds, 0 corrupt: 82% ━━━━━━━━━╸── 98163/118287 3.8Kit/s 25.8s<5.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 97690 images, 858 backgrounds, 0 corrupt: 83% ━━━━━━━━━╸── 98548/118287 3.8Kit/s 25.9s<5.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 98073 images, 858 backgrounds, 0 corrupt: 83% ━━━━━━━━━━── 98931/118287 3.8Kit/s 26.0s<5.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 98454 images, 863 backgrounds, 0 corrupt: 83% ━━━━━━━━━━── 99317/118287 3.8Kit/s 26.1s<5.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 98840 images, 867 backgrounds, 0 corrupt: 84% ━━━━━━━━━━── 99707/118287 3.8Kit/s 26.2s<4.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 99221 images, 869 backgrounds, 0 corrupt: 84% ━━━━━━━━━━── 100090/118287 3.8Kit/s 26.3s<4.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 99607 images, 870 backgrounds, 0 corrupt: 84% ━━━━━━━━━━── 100477/118287 3.8Kit/s 26.4s<4.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 99993 images, 873 backgrounds, 0 corrupt: 85% ━━━━━━━━━━── 100866/118287 3.8Kit/s 26.5s<4.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 100372 images, 874 backgrounds, 0 corrupt: 85% ━━━━━━━━━━── 101246/118287 3.8Kit/s 26.6s<4.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 100750 images, 882 backgrounds, 0 corrupt: 85% ━━━━━━━━━━── 101632/118287 3.8Kit/s 26.7s<4.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 101132 images, 885 backgrounds, 0 corrupt: 86% ━━━━━━━━━━── 102017/118287 3.8Kit/s 26.8s<4.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 101513 images, 889 backgrounds, 0 corrupt: 86% ━━━━━━━━━━── 102402/118287 3.8Kit/s 26.9s<4.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 101892 images, 895 backgrounds, 0 corrupt: 86% ━━━━━━━━━━── 102787/118287 3.8Kit/s 27.0s<4.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 102271 images, 901 backgrounds, 0 corrupt: 87% ━━━━━━━━━━── 103172/118287 3.8Kit/s 27.1s<3.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 102651 images, 907 backgrounds, 0 corrupt: 87% ━━━━━━━━━━╸─ 103558/118287 3.8Kit/s 27.2s<3.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 103026 images, 909 backgrounds, 0 corrupt: 87% ━━━━━━━━━━╸─ 103935/118287 3.8Kit/s 27.3s<3.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 103415 images, 911 backgrounds, 0 corrupt: 88% ━━━━━━━━━━╸─ 104326/118287 3.8Kit/s 27.4s<3.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 103798 images, 913 backgrounds, 0 corrupt: 88% ━━━━━━━━━━╸─ 104711/118287 3.8Kit/s 27.5s<3.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 104179 images, 918 backgrounds, 0 corrupt: 88% ━━━━━━━━━━╸─ 105097/118287 3.8Kit/s 27.6s<3.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 104559 images, 921 backgrounds, 0 corrupt: 89% ━━━━━━━━━━╸─ 105480/118287 3.8Kit/s 27.7s<3.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 104946 images, 925 backgrounds, 0 corrupt: 89% ━━━━━━━━━━╸─ 105871/118287 3.8Kit/s 27.8s<3.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 105324 images, 929 backgrounds, 0 corrupt: 89% ━━━━━━━━━━╸─ 106253/118287 3.8Kit/s 27.9s<3.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 105705 images, 931 backgrounds, 0 corrupt: 90% ━━━━━━━━━━╸─ 106636/118287 3.8Kit/s 28.0s<3.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 106085 images, 935 backgrounds, 0 corrupt: 90% ━━━━━━━━━━╸─ 107020/118287 3.8Kit/s 28.1s<2.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 106466 images, 936 backgrounds, 0 corrupt: 90% ━━━━━━━━━━╸─ 107402/118287 3.8Kit/s 28.2s<2.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 106851 images, 938 backgrounds, 0 corrupt: 91% ━━━━━━━━━━╸─ 107789/118287 3.8Kit/s 28.3s<2.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 107227 images, 944 backgrounds, 0 corrupt: 91% ━━━━━━━━━━╸─ 108171/118287 3.8Kit/s 28.4s<2.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 107608 images, 946 backgrounds, 0 corrupt: 91% ━━━━━━━━━━━─ 108554/118287 3.8Kit/s 28.5s<2.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 107991 images, 949 backgrounds, 0 corrupt: 92% ━━━━━━━━━━━─ 108940/118287 3.8Kit/s 28.6s<2.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 108373 images, 953 backgrounds, 0 corrupt: 92% ━━━━━━━━━━━─ 109326/118287 3.8Kit/s 28.7s<2.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 108754 images, 956 backgrounds, 0 corrupt: 92% ━━━━━━━━━━━─ 109710/118287 3.8Kit/s 28.8s<2.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 109139 images, 959 backgrounds, 0 corrupt: 93% ━━━━━━━━━━━─ 110098/118287 3.8Kit/s 28.9s<2.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 109522 images, 962 backgrounds, 0 corrupt: 93% ━━━━━━━━━━━─ 110484/118287 3.8Kit/s 29.0s<2.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 109901 images, 967 backgrounds, 0 corrupt: 93% ━━━━━━━━━━━─ 110868/118287 3.8Kit/s 29.1s<1.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 110294 images, 970 backgrounds, 0 corrupt: 94% ━━━━━━━━━━━─ 111264/118287 3.9Kit/s 29.2s<1.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 110672 images, 974 backgrounds, 0 corrupt: 94% ━━━━━━━━━━━─ 111646/118287 3.8Kit/s 29.3s<1.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 111054 images, 977 backgrounds, 0 corrupt: 94% ━━━━━━━━━━━─ 112031/118287 3.8Kit/s 29.4s<1.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 111440 images, 981 backgrounds, 0 corrupt: 95% ━━━━━━━━━━━─ 112421/118287 3.9Kit/s 29.5s<1.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 111817 images, 983 backgrounds, 0 corrupt: 95% ━━━━━━━━━━━─ 112800/118287 3.8Kit/s 29.6s<1.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 112203 images, 985 backgrounds, 0 corrupt: 95% ━━━━━━━━━━━─ 113188/118287 3.8Kit/s 29.7s<1.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 112582 images, 987 backgrounds, 0 corrupt: 96% ━━━━━━━━━━━╸ 113569/118287 3.8Kit/s 29.8s<1.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 112966 images, 989 backgrounds, 0 corrupt: 96% ━━━━━━━━━━━╸ 113955/118287 3.8Kit/s 29.9s<1.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 113350 images, 992 backgrounds, 0 corrupt: 96% ━━━━━━━━━━━╸ 114342/118287 3.8Kit/s 30.0s<1.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 113731 images, 994 backgrounds, 0 corrupt: 96% ━━━━━━━━━━━╸ 114725/118287 3.8Kit/s 30.1s<0.9s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 114115 images, 997 backgrounds, 0 corrupt: 97% ━━━━━━━━━━━╸ 115112/118287 3.8Kit/s 30.2s<0.8s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 114496 images, 999 backgrounds, 0 corrupt: 97% ━━━━━━━━━━━╸ 115495/118287 3.8Kit/s 30.3s<0.7s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 114874 images, 1003 backgrounds, 0 corrupt: 97% ━━━━━━━━━━━╸ 115877/118287 3.8Kit/s 30.4s<0.6s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 115260 images, 1006 backgrounds, 0 corrupt: 98% ━━━━━━━━━━━╸ 116266/118287 3.8Kit/s 30.5s<0.5s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 115639 images, 1010 backgrounds, 0 corrupt: 98% ━━━━━━━━━━━╸ 116649/118287 3.8Kit/s 30.6s<0.4s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 116027 images, 1011 backgrounds, 0 corrupt: 98% ━━━━━━━━━━━╸ 117038/118287 3.8Kit/s 30.7s<0.3s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 116411 images, 1014 backgrounds, 0 corrupt: 99% ━━━━━━━━━━━╸ 117425/118287 3.8Kit/s 30.8s<0.2s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 116793 images, 1020 backgrounds, 0 corrupt: 99% ━━━━━━━━━━━╸ 117813/118287 3.8Kit/s 30.9s<0.1s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 117177 images, 1021 backgrounds, 0 corrupt: 99% ━━━━━━━━━━━╸ 118198/118287 3.8Kit/s 31.0s<0.0s[K[34m[1mtrain: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017... 117266 images, 1021 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 118287/118287 3.8Kit/s 31.1s
+[34m[1mtrain: [0mNew cache created: /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/train2017.cache
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 4444.6±1484.6 MB/s, size: 174.0 KB)
+[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 364 images, 1 backgrounds, 0 corrupt: 7% ╸─────────── 365/5000 1.1Kit/s 0.1s<4.3s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 701 images, 6 backgrounds, 0 corrupt: 14% ━╸────────── 707/5000 1.1Kit/s 0.4s<3.8s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 1086 images, 10 backgrounds, 0 corrupt: 21% ━━╸───────── 1096/5000 2.0Kit/s 0.5s<2.0s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 1463 images, 10 backgrounds, 0 corrupt: 29% ━━━╸──────── 1473/5000 2.5Kit/s 0.6s<1.4s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 1842 images, 14 backgrounds, 0 corrupt: 37% ━━━━──────── 1856/5000 2.9Kit/s 0.7s<1.1s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 2218 images, 17 backgrounds, 0 corrupt: 44% ━━━━━─────── 2235/5000 3.2Kit/s 0.8s<0.9s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 2600 images, 23 backgrounds, 0 corrupt: 52% ━━━━━━────── 2623/5000 3.4Kit/s 0.9s<0.7s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 2982 images, 29 backgrounds, 0 corrupt: 60% ━━━━━━━───── 3011/5000 3.5Kit/s 1.0s<0.6s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 3363 images, 32 backgrounds, 0 corrupt: 67% ━━━━━━━━──── 3395/5000 3.6Kit/s 1.1s<0.4s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 3741 images, 34 backgrounds, 0 corrupt: 75% ━━━━━━━━━─── 3775/5000 3.7Kit/s 1.2s<0.3s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 4121 images, 39 backgrounds, 0 corrupt: 83% ━━━━━━━━━╸── 4160/5000 3.7Kit/s 1.3s<0.2s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 4505 images, 42 backgrounds, 0 corrupt: 90% ━━━━━━━━━━╸─ 4547/5000 3.8Kit/s 1.4s<0.1s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 4885 images, 48 backgrounds, 0 corrupt: 98% ━━━━━━━━━━━╸ 4933/5000 3.8Kit/s 1.5s<0.0s[K[34m[1mval: [0mScanning /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017... 4952 images, 48 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 5000/5000 3.3Kit/s 1.5s
+[34m[1mval: [0mNew cache created: /tmp/yji332/next_15804071_exp017.D0VVxy/data/labels/val2017.cache
+[34m[1moptimizer:[0m SGD(lr=0.1, momentum=0.937) with parameter groups 77 weight(decay=0.0), 84 weight(decay=0.0005), 83 bias(decay=0.0)
+[34m[1moptimizer:[0m SGD(lr=0.1, momentum=0.937) with parameter groups 77 weight(decay=0.0), 84 weight(decay=0.0005), 83 bias(decay=0.0)
+{"config": {"experiment_id": "EXP-017", "tag": "exp017", "group": "G006", "gpu": "A100", "precision": "fp32", "batch": 8, "model": "YOLOv8m", "dataset": "COCO", "source_seq_len": "", "seq_len": 0, "epochs": 15, "steps": 500, "lr": 0.1, "source_lr": "0.1", "optimizer": "SGD", "default_submit": true, "replace_existing": true, "checkpointing": false, "changes": ["Replace the old 500-batch result with all 15 complete COCO epochs; requested walltime 72h.", "Common explicit Ultralytics detection-loss loop; native optimizer groups/warmup/mosaic-close and epoch cosine, no EMA or validation; one optimizer update per batch. All G032 precisions use this implementation."], "kind": "yolo", "stop_rule": "epochs", "family": "YOLOv8m", "walltime": "3-00:00:00", "wait_done_seconds": 259200}, "updates_target": 221790, "batches_per_epoch": 14786, "weight_dtype": "torch.float32", "warmup_epochs": 3.0, "ema": false, "gradient_accumulation": 1, "validation": false, "ultralytics_version": "8.4.193"}
+Formal start: 2026-11-18T17:18:44-05:00
+UPDATE 1/221790 epoch=1 loss=108.558609
+UPDATE 100/221790 epoch=1 loss=94.753510
+UPDATE 200/221790 epoch=1 loss=92.967346
+UPDATE 300/221790 epoch=1 loss=93.595825
+UPDATE 400/221790 epoch=1 loss=92.790421
+UPDATE 500/221790 epoch=1 loss=90.585869
+UPDATE 600/221790 epoch=1 loss=89.035118
+UPDATE 700/221790 epoch=1 loss=89.582031
+UPDATE 800/221790 epoch=1 loss=84.320427
+UPDATE 900/221790 epoch=1 loss=85.060226
+UPDATE 1000/221790 epoch=1 loss=89.014648
+UPDATE 1100/221790 epoch=1 loss=83.954498
+UPDATE 1200/221790 epoch=1 loss=86.275520
+UPDATE 1300/221790 epoch=1 loss=84.564056
+UPDATE 1400/221790 epoch=1 loss=84.161224
+UPDATE 1500/221790 epoch=1 loss=76.617767
+UPDATE 1600/221790 epoch=1 loss=86.037575
+UPDATE 1700/221790 epoch=1 loss=80.452164
+UPDATE 1800/221790 epoch=1 loss=75.797485
+UPDATE 1900/221790 epoch=1 loss=76.280106
+UPDATE 2000/221790 epoch=1 loss=74.766846
+UPDATE 2100/221790 epoch=1 loss=78.066574
+UPDATE 2200/221790 epoch=1 loss=75.497253
+UPDATE 2300/221790 epoch=1 loss=74.859482
+UPDATE 2400/221790 epoch=1 loss=73.270294
+UPDATE 2500/221790 epoch=1 loss=73.553551
+UPDATE 2600/221790 epoch=1 loss=75.022766
+UPDATE 2700/221790 epoch=1 loss=70.827911
+UPDATE 2800/221790 epoch=1 loss=71.378250
+UPDATE 2900/221790 epoch=1 loss=70.009354
+UPDATE 3000/221790 epoch=1 loss=71.253838
+UPDATE 3100/221790 epoch=1 loss=66.201164
+UPDATE 3200/221790 epoch=1 loss=68.884224
+UPDATE 3300/221790 epoch=1 loss=68.381096
+UPDATE 3400/221790 epoch=1 loss=71.116692
+UPDATE 3500/221790 epoch=1 loss=71.758179
+UPDATE 3600/221790 epoch=1 loss=68.785370
+UPDATE 3700/221790 epoch=1 loss=70.086220
+UPDATE 3800/221790 epoch=1 loss=69.024124
+UPDATE 3900/221790 epoch=1 loss=70.471436
+UPDATE 4000/221790 epoch=1 loss=64.477783
+UPDATE 4100/221790 epoch=1 loss=66.127365
+UPDATE 4200/221790 epoch=1 loss=68.340263
+UPDATE 4300/221790 epoch=1 loss=71.805275
+UPDATE 4400/221790 epoch=1 loss=70.140259
+UPDATE 4500/221790 epoch=1 loss=67.040405
+UPDATE 4600/221790 epoch=1 loss=70.524376
+UPDATE 4700/221790 epoch=1 loss=66.408325
+UPDATE 4800/221790 epoch=1 loss=69.309570
+UPDATE 4900/221790 epoch=1 loss=66.691025
+UPDATE 5000/221790 epoch=1 loss=69.368317
+UPDATE 5100/221790 epoch=1 loss=64.525131
+UPDATE 5200/221790 epoch=1 loss=64.270706
+UPDATE 5300/221790 epoch=1 loss=65.303757
+UPDATE 5400/221790 epoch=1 loss=66.931709
+UPDATE 5500/221790 epoch=1 loss=66.371246
+UPDATE 5600/221790 epoch=1 loss=66.495712
+UPDATE 5700/221790 epoch=1 loss=66.996323
+UPDATE 5800/221790 epoch=1 loss=59.639500
+UPDATE 5900/221790 epoch=1 loss=61.151249
+UPDATE 6000/221790 epoch=1 loss=68.778473
+UPDATE 6100/221790 epoch=1 loss=66.251411
+UPDATE 6200/221790 epoch=1 loss=67.912552
+UPDATE 6300/221790 epoch=1 loss=62.034042
+UPDATE 6400/221790 epoch=1 loss=64.266533
+UPDATE 6500/221790 epoch=1 loss=63.681290
+UPDATE 6600/221790 epoch=1 loss=68.147774
+UPDATE 6700/221790 epoch=1 loss=63.496758
+UPDATE 6800/221790 epoch=1 loss=62.036396
+UPDATE 6900/221790 epoch=1 loss=62.227890
+UPDATE 7000/221790 epoch=1 loss=67.788918
+UPDATE 7100/221790 epoch=1 loss=66.894547
+UPDATE 7200/221790 epoch=1 loss=61.837532
+UPDATE 7300/221790 epoch=1 loss=61.268074
+UPDATE 7400/221790 epoch=1 loss=60.973671
+UPDATE 7500/221790 epoch=1 loss=61.553280
+UPDATE 7600/221790 epoch=1 loss=63.046207
+UPDATE 7700/221790 epoch=1 loss=61.042747
+UPDATE 7800/221790 epoch=1 loss=59.899536
+UPDATE 7900/221790 epoch=1 loss=68.311203
+UPDATE 8000/221790 epoch=1 loss=61.448048
+UPDATE 8100/221790 epoch=1 loss=64.439255
+UPDATE 8200/221790 epoch=1 loss=62.779396
+UPDATE 8300/221790 epoch=1 loss=63.112862
+UPDATE 8400/221790 epoch=1 loss=63.650208
+UPDATE 8500/221790 epoch=1 loss=61.128960
+UPDATE 8600/221790 epoch=1 loss=59.818207
+UPDATE 8700/221790 epoch=1 loss=63.963570
+UPDATE 8800/221790 epoch=1 loss=59.755630
+UPDATE 8900/221790 epoch=1 loss=63.628937
+UPDATE 9000/221790 epoch=1 loss=59.075569
+UPDATE 9100/221790 epoch=1 loss=59.661255
+UPDATE 9200/221790 epoch=1 loss=55.193199
+UPDATE 9300/221790 epoch=1 loss=61.067299
+UPDATE 9400/221790 epoch=1 loss=61.832680
+UPDATE 9500/221790 epoch=1 loss=62.465446
+UPDATE 9600/221790 epoch=1 loss=61.755363
+UPDATE 9700/221790 epoch=1 loss=60.458626
+UPDATE 9800/221790 epoch=1 loss=63.207298
+UPDATE 9900/221790 epoch=1 loss=60.933765
+UPDATE 10000/221790 epoch=1 loss=66.184509
+UPDATE 10100/221790 epoch=1 loss=61.853245
+UPDATE 10200/221790 epoch=1 loss=60.958191
+UPDATE 10300/221790 epoch=1 loss=61.159649
+UPDATE 10400/221790 epoch=1 loss=55.336853
+UPDATE 10500/221790 epoch=1 loss=58.743103
+UPDATE 10600/221790 epoch=1 loss=55.333000
+UPDATE 10700/221790 epoch=1 loss=60.010681
+UPDATE 10800/221790 epoch=1 loss=59.902317
+UPDATE 10900/221790 epoch=1 loss=59.348793
+UPDATE 11000/221790 epoch=1 loss=54.717842
+UPDATE 11100/221790 epoch=1 loss=61.442356
+UPDATE 11200/221790 epoch=1 loss=62.509804
+UPDATE 11300/221790 epoch=1 loss=60.004749
+UPDATE 11400/221790 epoch=1 loss=62.414925
+UPDATE 11500/221790 epoch=1 loss=60.449387
+UPDATE 11600/221790 epoch=1 loss=54.351868
+UPDATE 11700/221790 epoch=1 loss=56.713905
+UPDATE 11800/221790 epoch=1 loss=53.468872
+UPDATE 11900/221790 epoch=1 loss=60.628326
+UPDATE 12000/221790 epoch=1 loss=59.458939
+UPDATE 12100/221790 epoch=1 loss=66.552460
+UPDATE 12200/221790 epoch=1 loss=57.764698
+UPDATE 12300/221790 epoch=1 loss=57.284840
+UPDATE 12400/221790 epoch=1 loss=55.866322
+UPDATE 12500/221790 epoch=1 loss=62.002449
+UPDATE 12600/221790 epoch=1 loss=58.238678
+UPDATE 12700/221790 epoch=1 loss=56.364826
+UPDATE 12800/221790 epoch=1 loss=59.729958
+UPDATE 12900/221790 epoch=1 loss=55.468758
+UPDATE 13000/221790 epoch=1 loss=66.376625
+UPDATE 13100/221790 epoch=1 loss=62.768848
+UPDATE 13200/221790 epoch=1 loss=52.058159
+UPDATE 13300/221790 epoch=1 loss=57.209423
+UPDATE 13400/221790 epoch=1 loss=54.973724
+UPDATE 13500/221790 epoch=1 loss=57.892273
+UPDATE 13600/221790 epoch=1 loss=63.337559
+UPDATE 13700/221790 epoch=1 loss=61.340851
+UPDATE 13800/221790 epoch=1 loss=61.769943
+UPDATE 13900/221790 epoch=1 loss=56.261002
+UPDATE 14000/221790 epoch=1 loss=65.567108
+UPDATE 14100/221790 epoch=1 loss=56.449642
+UPDATE 14200/221790 epoch=1 loss=58.993370
+UPDATE 14300/221790 epoch=1 loss=55.023731
+UPDATE 14400/221790 epoch=1 loss=55.182716
+UPDATE 14500/221790 epoch=1 loss=57.685772
+UPDATE 14600/221790 epoch=1 loss=59.270477
+UPDATE 14700/221790 epoch=1 loss=61.202141
+EPOCH 1/15 complete
+UPDATE 14800/221790 epoch=2 loss=56.997604
+UPDATE 14900/221790 epoch=2 loss=60.239243
+UPDATE 15000/221790 epoch=2 loss=61.576946
+UPDATE 15100/221790 epoch=2 loss=55.094559
+UPDATE 15200/221790 epoch=2 loss=54.927353
+UPDATE 15300/221790 epoch=2 loss=60.348576
+UPDATE 15400/221790 epoch=2 loss=55.818481
+UPDATE 15500/221790 epoch=2 loss=57.614952
+UPDATE 15600/221790 epoch=2 loss=54.030365
+UPDATE 15700/221790 epoch=2 loss=56.370644
+UPDATE 15800/221790 epoch=2 loss=57.039440
+UPDATE 15900/221790 epoch=2 loss=58.982845
+UPDATE 16000/221790 epoch=2 loss=58.664307
+UPDATE 16100/221790 epoch=2 loss=61.417133
+UPDATE 16200/221790 epoch=2 loss=54.755272
+UPDATE 16300/221790 epoch=2 loss=53.906448
+UPDATE 16400/221790 epoch=2 loss=58.354481
+UPDATE 16500/221790 epoch=2 loss=58.400539
+UPDATE 16600/221790 epoch=2 loss=59.674316
+UPDATE 16700/221790 epoch=2 loss=50.491844
+UPDATE 16800/221790 epoch=2 loss=55.883202
+UPDATE 16900/221790 epoch=2 loss=51.058331
+UPDATE 17000/221790 epoch=2 loss=57.935570
+UPDATE 17100/221790 epoch=2 loss=53.306561
+UPDATE 17200/221790 epoch=2 loss=52.842701
+UPDATE 17300/221790 epoch=2 loss=56.937897
+UPDATE 17400/221790 epoch=2 loss=61.118282
+UPDATE 17500/221790 epoch=2 loss=48.735985
+UPDATE 17600/221790 epoch=2 loss=57.219845
+UPDATE 17700/221790 epoch=2 loss=61.090431
+UPDATE 17800/221790 epoch=2 loss=54.236122
+UPDATE 17900/221790 epoch=2 loss=55.295788
+UPDATE 18000/221790 epoch=2 loss=58.173401
+UPDATE 18100/221790 epoch=2 loss=55.427395
+UPDATE 18200/221790 epoch=2 loss=55.470196
+UPDATE 18300/221790 epoch=2 loss=56.445442
+UPDATE 18400/221790 epoch=2 loss=54.820877
+UPDATE 18500/221790 epoch=2 loss=53.764091
+UPDATE 18600/221790 epoch=2 loss=55.501106
+UPDATE 18700/221790 epoch=2 loss=64.203522
+UPDATE 18800/221790 epoch=2 loss=55.892563
+UPDATE 18900/221790 epoch=2 loss=59.928192
+UPDATE 19000/221790 epoch=2 loss=59.635162
+UPDATE 19100/221790 epoch=2 loss=51.464321
+UPDATE 19200/221790 epoch=2 loss=57.396477
+UPDATE 19300/221790 epoch=2 loss=60.165157
+UPDATE 19400/221790 epoch=2 loss=54.438805
+UPDATE 19500/221790 epoch=2 loss=56.920830
+UPDATE 19600/221790 epoch=2 loss=56.255505
+UPDATE 19700/221790 epoch=2 loss=60.684017
+UPDATE 19800/221790 epoch=2 loss=57.503735
+UPDATE 19900/221790 epoch=2 loss=57.576187
+UPDATE 20000/221790 epoch=2 loss=56.458496
+UPDATE 20100/221790 epoch=2 loss=57.418484
+UPDATE 20200/221790 epoch=2 loss=60.412384
+UPDATE 20300/221790 epoch=2 loss=54.071381
+UPDATE 20400/221790 epoch=2 loss=56.199257
+UPDATE 20500/221790 epoch=2 loss=56.481514
+UPDATE 20600/221790 epoch=2 loss=48.165337
+UPDATE 20700/221790 epoch=2 loss=60.070843
+UPDATE 20800/221790 epoch=2 loss=58.010181
+UPDATE 20900/221790 epoch=2 loss=55.437897
+UPDATE 21000/221790 epoch=2 loss=56.297554
+UPDATE 21100/221790 epoch=2 loss=53.586510
+UPDATE 21200/221790 epoch=2 loss=53.161621
+UPDATE 21300/221790 epoch=2 loss=56.466423
+UPDATE 21400/221790 epoch=2 loss=52.884632
+UPDATE 21500/221790 epoch=2 loss=54.731911
+UPDATE 21600/221790 epoch=2 loss=53.681545
+UPDATE 21700/221790 epoch=2 loss=56.601986
+UPDATE 21800/221790 epoch=2 loss=61.196022
+UPDATE 21900/221790 epoch=2 loss=57.092815
+UPDATE 22000/221790 epoch=2 loss=57.684647
+UPDATE 22100/221790 epoch=2 loss=56.122475
+UPDATE 22200/221790 epoch=2 loss=52.923714
+UPDATE 22300/221790 epoch=2 loss=61.677803
+UPDATE 22400/221790 epoch=2 loss=55.777260
+UPDATE 22500/221790 epoch=2 loss=59.379684
+UPDATE 22600/221790 epoch=2 loss=58.096252
+UPDATE 22700/221790 epoch=2 loss=54.150932
+UPDATE 22800/221790 epoch=2 loss=57.365292
+UPDATE 22900/221790 epoch=2 loss=55.003342
+UPDATE 23000/221790 epoch=2 loss=53.894386
+UPDATE 23100/221790 epoch=2 loss=58.109917
+UPDATE 23200/221790 epoch=2 loss=56.027489
+UPDATE 23300/221790 epoch=2 loss=57.181686
+UPDATE 23400/221790 epoch=2 loss=51.940781
+UPDATE 23500/221790 epoch=2 loss=55.451973
+UPDATE 23600/221790 epoch=2 loss=53.234394
+UPDATE 23700/221790 epoch=2 loss=54.828629
+UPDATE 23800/221790 epoch=2 loss=59.356133
+UPDATE 23900/221790 epoch=2 loss=60.189503
+UPDATE 24000/221790 epoch=2 loss=51.080193
+UPDATE 24100/221790 epoch=2 loss=56.582970
+UPDATE 24200/221790 epoch=2 loss=59.476265
+UPDATE 24300/221790 epoch=2 loss=54.711964
+UPDATE 24400/221790 epoch=2 loss=54.564903
+UPDATE 24500/221790 epoch=2 loss=57.049545
+UPDATE 24600/221790 epoch=2 loss=55.568081
+UPDATE 24700/221790 epoch=2 loss=54.313797
+UPDATE 24800/221790 epoch=2 loss=61.797382
+UPDATE 24900/221790 epoch=2 loss=58.382030
+UPDATE 25000/221790 epoch=2 loss=55.147533
+UPDATE 25100/221790 epoch=2 loss=54.857525
+UPDATE 25200/221790 epoch=2 loss=55.964684
+UPDATE 25300/221790 epoch=2 loss=54.681324
+UPDATE 25400/221790 epoch=2 loss=52.489761
+UPDATE 25500/221790 epoch=2 loss=49.595497
+UPDATE 25600/221790 epoch=2 loss=50.113846
+UPDATE 25700/221790 epoch=2 loss=55.304382
+UPDATE 25800/221790 epoch=2 loss=54.769775
+UPDATE 25900/221790 epoch=2 loss=64.143440
+UPDATE 26000/221790 epoch=2 loss=60.405521
+UPDATE 26100/221790 epoch=2 loss=60.436638
+UPDATE 26200/221790 epoch=2 loss=59.411552
+UPDATE 26300/221790 epoch=2 loss=55.044983
+UPDATE 26400/221790 epoch=2 loss=54.984756
+UPDATE 26500/221790 epoch=2 loss=56.036301
+UPDATE 26600/221790 epoch=2 loss=56.697029
+UPDATE 26700/221790 epoch=2 loss=56.974701
+UPDATE 26800/221790 epoch=2 loss=55.855782
+UPDATE 26900/221790 epoch=2 loss=54.000397
+UPDATE 27000/221790 epoch=2 loss=55.051781
+UPDATE 27100/221790 epoch=2 loss=52.754314
+UPDATE 27200/221790 epoch=2 loss=51.678688
+UPDATE 27300/221790 epoch=2 loss=54.113670
+UPDATE 27400/221790 epoch=2 loss=53.868080
+UPDATE 27500/221790 epoch=2 loss=52.979485
+UPDATE 27600/221790 epoch=2 loss=52.959229
+UPDATE 27700/221790 epoch=2 loss=60.726562
+UPDATE 27800/221790 epoch=2 loss=55.029594
+UPDATE 27900/221790 epoch=2 loss=55.141205
+UPDATE 28000/221790 epoch=2 loss=54.094479
+UPDATE 28100/221790 epoch=2 loss=51.885948
+UPDATE 28200/221790 epoch=2 loss=55.626053
+UPDATE 28300/221790 epoch=2 loss=60.344048
+UPDATE 28400/221790 epoch=2 loss=56.825439
+UPDATE 28500/221790 epoch=2 loss=56.379715
+UPDATE 28600/221790 epoch=2 loss=57.921883
+UPDATE 28700/221790 epoch=2 loss=49.317337
+UPDATE 28800/221790 epoch=2 loss=54.466820
+UPDATE 28900/221790 epoch=2 loss=54.276302
+UPDATE 29000/221790 epoch=2 loss=53.838100
+UPDATE 29100/221790 epoch=2 loss=58.328461
+UPDATE 29200/221790 epoch=2 loss=54.860226
+UPDATE 29300/221790 epoch=2 loss=51.199440
+UPDATE 29400/221790 epoch=2 loss=51.640182
+UPDATE 29500/221790 epoch=2 loss=54.040428
+EPOCH 2/15 complete
+UPDATE 29600/221790 epoch=3 loss=55.813065
+UPDATE 29700/221790 epoch=3 loss=53.847198
+UPDATE 29800/221790 epoch=3 loss=56.661888
+UPDATE 29900/221790 epoch=3 loss=59.812454
+UPDATE 30000/221790 epoch=3 loss=53.142921
+UPDATE 30100/221790 epoch=3 loss=55.873840
+UPDATE 30200/221790 epoch=3 loss=54.692513
+UPDATE 30300/221790 epoch=3 loss=56.335472
+UPDATE 30400/221790 epoch=3 loss=55.371048
+UPDATE 30500/221790 epoch=3 loss=56.848137
+UPDATE 30600/221790 epoch=3 loss=55.991806
+UPDATE 30700/221790 epoch=3 loss=57.870766
+UPDATE 30800/221790 epoch=3 loss=55.045662
+UPDATE 30900/221790 epoch=3 loss=58.060749
+UPDATE 31000/221790 epoch=3 loss=55.326897
+UPDATE 31100/221790 epoch=3 loss=58.106049
+UPDATE 31200/221790 epoch=3 loss=57.436733
+UPDATE 31300/221790 epoch=3 loss=55.387695
+UPDATE 31400/221790 epoch=3 loss=53.493176
+UPDATE 31500/221790 epoch=3 loss=57.988335
+UPDATE 31600/221790 epoch=3 loss=55.967484
+UPDATE 31700/221790 epoch=3 loss=56.048439
+UPDATE 31800/221790 epoch=3 loss=56.735153
+UPDATE 31900/221790 epoch=3 loss=54.682053
+UPDATE 32000/221790 epoch=3 loss=55.530689
+UPDATE 32100/221790 epoch=3 loss=54.507542
+UPDATE 32200/221790 epoch=3 loss=57.852936
+UPDATE 32300/221790 epoch=3 loss=59.707855
+UPDATE 32400/221790 epoch=3 loss=66.573677
+UPDATE 32500/221790 epoch=3 loss=57.395668
+UPDATE 32600/221790 epoch=3 loss=54.165268
+UPDATE 32700/221790 epoch=3 loss=51.829277
+UPDATE 32800/221790 epoch=3 loss=57.688889
+UPDATE 32900/221790 epoch=3 loss=59.596882
+UPDATE 33000/221790 epoch=3 loss=55.669521
+UPDATE 33100/221790 epoch=3 loss=55.645981
+UPDATE 33200/221790 epoch=3 loss=56.251717
+UPDATE 33300/221790 epoch=3 loss=60.345161
+UPDATE 33400/221790 epoch=3 loss=57.855865
+UPDATE 33500/221790 epoch=3 loss=56.553547
+UPDATE 33600/221790 epoch=3 loss=51.406113
+UPDATE 33700/221790 epoch=3 loss=56.817432
+UPDATE 33800/221790 epoch=3 loss=58.301689
+UPDATE 33900/221790 epoch=3 loss=55.372978
+UPDATE 34000/221790 epoch=3 loss=55.817047
+UPDATE 34100/221790 epoch=3 loss=56.481060
+UPDATE 34200/221790 epoch=3 loss=55.810341
+UPDATE 34300/221790 epoch=3 loss=58.560135
+UPDATE 34400/221790 epoch=3 loss=57.697029
+UPDATE 34500/221790 epoch=3 loss=59.702507
+UPDATE 34600/221790 epoch=3 loss=56.018017
+UPDATE 34700/221790 epoch=3 loss=53.243137
+UPDATE 34800/221790 epoch=3 loss=55.848457
+UPDATE 34900/221790 epoch=3 loss=54.481625
+UPDATE 35000/221790 epoch=3 loss=55.405964
+UPDATE 35100/221790 epoch=3 loss=53.695637
+UPDATE 35200/221790 epoch=3 loss=59.475647
+UPDATE 35300/221790 epoch=3 loss=55.961563
+UPDATE 35400/221790 epoch=3 loss=57.953094
+UPDATE 35500/221790 epoch=3 loss=57.781212
+UPDATE 35600/221790 epoch=3 loss=59.717834
+UPDATE 35700/221790 epoch=3 loss=58.047054
+UPDATE 35800/221790 epoch=3 loss=58.646656
+UPDATE 35900/221790 epoch=3 loss=54.121086
+UPDATE 36000/221790 epoch=3 loss=56.036003
+UPDATE 36100/221790 epoch=3 loss=59.953587
+UPDATE 36200/221790 epoch=3 loss=51.613365
+UPDATE 36300/221790 epoch=3 loss=58.562916
+UPDATE 36400/221790 epoch=3 loss=53.931705
+UPDATE 36500/221790 epoch=3 loss=60.771885
+UPDATE 36600/221790 epoch=3 loss=58.702553
+UPDATE 36700/221790 epoch=3 loss=54.993309
+UPDATE 36800/221790 epoch=3 loss=54.857006
+UPDATE 36900/221790 epoch=3 loss=56.842758
+UPDATE 37000/221790 epoch=3 loss=59.145470
+UPDATE 37100/221790 epoch=3 loss=53.428612
+UPDATE 37200/221790 epoch=3 loss=56.820591
+UPDATE 37300/221790 epoch=3 loss=59.169418
+UPDATE 37400/221790 epoch=3 loss=56.011795
+UPDATE 37500/221790 epoch=3 loss=55.415749
+UPDATE 37600/221790 epoch=3 loss=53.998428
+UPDATE 37700/221790 epoch=3 loss=63.606445
+UPDATE 37800/221790 epoch=3 loss=52.785015
+UPDATE 37900/221790 epoch=3 loss=53.047043
+UPDATE 38000/221790 epoch=3 loss=51.361637
+UPDATE 38100/221790 epoch=3 loss=60.845722
+UPDATE 38200/221790 epoch=3 loss=54.658382
+UPDATE 38300/221790 epoch=3 loss=61.965553
+UPDATE 38400/221790 epoch=3 loss=58.706863
+UPDATE 38500/221790 epoch=3 loss=54.159508
+UPDATE 38600/221790 epoch=3 loss=56.971222
+UPDATE 38700/221790 epoch=3 loss=59.936825
+UPDATE 38800/221790 epoch=3 loss=52.934414
+UPDATE 38900/221790 epoch=3 loss=53.877075
+UPDATE 39000/221790 epoch=3 loss=59.174217
+UPDATE 39100/221790 epoch=3 loss=61.347763
+UPDATE 39200/221790 epoch=3 loss=54.685097
+UPDATE 39300/221790 epoch=3 loss=55.323837
+UPDATE 39400/221790 epoch=3 loss=57.461544
+UPDATE 39500/221790 epoch=3 loss=56.340813
+UPDATE 39600/221790 epoch=3 loss=57.591461
+UPDATE 39700/221790 epoch=3 loss=55.665962
+UPDATE 39800/221790 epoch=3 loss=57.383492
+UPDATE 39900/221790 epoch=3 loss=54.212784
+UPDATE 40000/221790 epoch=3 loss=62.935112
+UPDATE 40100/221790 epoch=3 loss=61.048786
+UPDATE 40200/221790 epoch=3 loss=61.724884
+UPDATE 40300/221790 epoch=3 loss=53.783794
+UPDATE 40400/221790 epoch=3 loss=45.259781
+UPDATE 40500/221790 epoch=3 loss=58.045559
+UPDATE 40600/221790 epoch=3 loss=53.455383
+UPDATE 40700/221790 epoch=3 loss=57.433048
+UPDATE 40800/221790 epoch=3 loss=49.950363
+UPDATE 40900/221790 epoch=3 loss=56.894531
+UPDATE 41000/221790 epoch=3 loss=55.618301
+UPDATE 41100/221790 epoch=3 loss=57.793213
+UPDATE 41200/221790 epoch=3 loss=51.345173
+UPDATE 41300/221790 epoch=3 loss=59.992149
+UPDATE 41400/221790 epoch=3 loss=58.550865
+UPDATE 41500/221790 epoch=3 loss=58.558121
+UPDATE 41600/221790 epoch=3 loss=55.561790
+UPDATE 41700/221790 epoch=3 loss=56.750038
+UPDATE 41800/221790 epoch=3 loss=55.781670
+UPDATE 41900/221790 epoch=3 loss=53.664177
+UPDATE 42000/221790 epoch=3 loss=53.073776
+UPDATE 42100/221790 epoch=3 loss=57.606033
+UPDATE 42200/221790 epoch=3 loss=56.708794
+UPDATE 42300/221790 epoch=3 loss=56.853363
+UPDATE 42400/221790 epoch=3 loss=60.966709
+UPDATE 42500/221790 epoch=3 loss=58.393761
+UPDATE 42600/221790 epoch=3 loss=63.057163
+UPDATE 42700/221790 epoch=3 loss=57.689907
+UPDATE 42800/221790 epoch=3 loss=59.228050
+UPDATE 42900/221790 epoch=3 loss=61.020073
+UPDATE 43000/221790 epoch=3 loss=59.224045
+UPDATE 43100/221790 epoch=3 loss=59.491882
+UPDATE 43200/221790 epoch=3 loss=52.682526
+UPDATE 43300/221790 epoch=3 loss=60.959900
+UPDATE 43400/221790 epoch=3 loss=60.030327
+UPDATE 43500/221790 epoch=3 loss=55.824631
+UPDATE 43600/221790 epoch=3 loss=55.713039
+UPDATE 43700/221790 epoch=3 loss=54.301079
+UPDATE 43800/221790 epoch=3 loss=57.946129
+UPDATE 43900/221790 epoch=3 loss=57.401917
+UPDATE 44000/221790 epoch=3 loss=59.050751
+UPDATE 44100/221790 epoch=3 loss=53.232796
+UPDATE 44200/221790 epoch=3 loss=58.157112
+UPDATE 44300/221790 epoch=3 loss=59.275856
+EPOCH 3/15 complete
+UPDATE 44400/221790 epoch=4 loss=60.719849
+UPDATE 44500/221790 epoch=4 loss=56.931923
+UPDATE 44600/221790 epoch=4 loss=58.946640
+UPDATE 44700/221790 epoch=4 loss=58.256550
+UPDATE 44800/221790 epoch=4 loss=58.394726
+UPDATE 44900/221790 epoch=4 loss=61.661789
+UPDATE 45000/221790 epoch=4 loss=56.630417
+UPDATE 45100/221790 epoch=4 loss=59.973534
+UPDATE 45200/221790 epoch=4 loss=55.786453
+UPDATE 45300/221790 epoch=4 loss=52.801315
+UPDATE 45400/221790 epoch=4 loss=57.195820
+UPDATE 45500/221790 epoch=4 loss=49.289680
+UPDATE 45600/221790 epoch=4 loss=57.014153
+UPDATE 45700/221790 epoch=4 loss=56.302528
+UPDATE 45800/221790 epoch=4 loss=60.210751
+UPDATE 45900/221790 epoch=4 loss=59.379250
+UPDATE 46000/221790 epoch=4 loss=60.646500
+UPDATE 46100/221790 epoch=4 loss=59.440792
+UPDATE 46200/221790 epoch=4 loss=61.445854
+UPDATE 46300/221790 epoch=4 loss=58.186886
+UPDATE 46400/221790 epoch=4 loss=59.833092
+UPDATE 46500/221790 epoch=4 loss=59.897671
+UPDATE 46600/221790 epoch=4 loss=55.927521
+UPDATE 46700/221790 epoch=4 loss=60.039009
+UPDATE 46800/221790 epoch=4 loss=58.157257
+UPDATE 46900/221790 epoch=4 loss=61.238281
+UPDATE 47000/221790 epoch=4 loss=57.292648
+UPDATE 47100/221790 epoch=4 loss=60.163956
+UPDATE 47200/221790 epoch=4 loss=53.527641
+UPDATE 47300/221790 epoch=4 loss=60.584515
+UPDATE 47400/221790 epoch=4 loss=57.480789
+UPDATE 47500/221790 epoch=4 loss=56.640877
+UPDATE 47600/221790 epoch=4 loss=61.482635
+UPDATE 47700/221790 epoch=4 loss=52.187569
+UPDATE 47800/221790 epoch=4 loss=57.301712
+UPDATE 47900/221790 epoch=4 loss=69.491081
+UPDATE 48000/221790 epoch=4 loss=61.329548
+UPDATE 48100/221790 epoch=4 loss=55.151463
+UPDATE 48200/221790 epoch=4 loss=57.722706
+UPDATE 48300/221790 epoch=4 loss=61.508171
+UPDATE 48400/221790 epoch=4 loss=60.648079
+UPDATE 48500/221790 epoch=4 loss=62.031822
+UPDATE 48600/221790 epoch=4 loss=54.894928
+UPDATE 48700/221790 epoch=4 loss=57.360954
+UPDATE 48800/221790 epoch=4 loss=54.753922
+UPDATE 48900/221790 epoch=4 loss=55.229927
+UPDATE 49000/221790 epoch=4 loss=55.230103
+UPDATE 49100/221790 epoch=4 loss=56.657425
+UPDATE 49200/221790 epoch=4 loss=56.918137
+UPDATE 49300/221790 epoch=4 loss=67.918571
+UPDATE 49400/221790 epoch=4 loss=57.288837
+UPDATE 49500/221790 epoch=4 loss=53.208488
+UPDATE 49600/221790 epoch=4 loss=58.177933
+UPDATE 49700/221790 epoch=4 loss=54.839478
+UPDATE 49800/221790 epoch=4 loss=56.899475
+UPDATE 49900/221790 epoch=4 loss=58.210720
+UPDATE 50000/221790 epoch=4 loss=56.289402
+UPDATE 50100/221790 epoch=4 loss=59.744469
+UPDATE 50200/221790 epoch=4 loss=57.830517
+UPDATE 50300/221790 epoch=4 loss=57.146347
+UPDATE 50400/221790 epoch=4 loss=62.097496
+UPDATE 50500/221790 epoch=4 loss=65.327194
+UPDATE 50600/221790 epoch=4 loss=57.352890
+UPDATE 50700/221790 epoch=4 loss=53.973793
+UPDATE 50800/221790 epoch=4 loss=66.819336
+UPDATE 50900/221790 epoch=4 loss=57.689697
+UPDATE 51000/221790 epoch=4 loss=57.259010
+UPDATE 51100/221790 epoch=4 loss=57.431076
+UPDATE 51200/221790 epoch=4 loss=58.221596
+UPDATE 51300/221790 epoch=4 loss=57.490307
+UPDATE 51400/221790 epoch=4 loss=56.794872
+UPDATE 51500/221790 epoch=4 loss=58.576763
+UPDATE 51600/221790 epoch=4 loss=59.408363
+UPDATE 51700/221790 epoch=4 loss=57.269310
+UPDATE 51800/221790 epoch=4 loss=58.509258
+UPDATE 51900/221790 epoch=4 loss=56.879425
+UPDATE 52000/221790 epoch=4 loss=55.695370
+UPDATE 52100/221790 epoch=4 loss=59.584084
+UPDATE 52200/221790 epoch=4 loss=53.425201
+UPDATE 52300/221790 epoch=4 loss=62.602631
+UPDATE 52400/221790 epoch=4 loss=54.822090
+UPDATE 52500/221790 epoch=4 loss=57.160618
+UPDATE 52600/221790 epoch=4 loss=59.819832
+UPDATE 52700/221790 epoch=4 loss=56.186729
+UPDATE 52800/221790 epoch=4 loss=58.695099
+UPDATE 52900/221790 epoch=4 loss=57.013985
+UPDATE 53000/221790 epoch=4 loss=56.084702
+UPDATE 53100/221790 epoch=4 loss=56.630234
+UPDATE 53200/221790 epoch=4 loss=57.550873
+UPDATE 53300/221790 epoch=4 loss=56.882130
+UPDATE 53400/221790 epoch=4 loss=55.292305
+UPDATE 53500/221790 epoch=4 loss=52.639641
+UPDATE 53600/221790 epoch=4 loss=54.480774
+UPDATE 53700/221790 epoch=4 loss=55.505569
+UPDATE 53800/221790 epoch=4 loss=58.861534
+UPDATE 53900/221790 epoch=4 loss=55.986992
+UPDATE 54000/221790 epoch=4 loss=60.300064
+UPDATE 54100/221790 epoch=4 loss=56.164307
+UPDATE 54200/221790 epoch=4 loss=56.618279
+UPDATE 54300/221790 epoch=4 loss=58.511475
+UPDATE 54400/221790 epoch=4 loss=56.666756
+UPDATE 54500/221790 epoch=4 loss=56.434242
+UPDATE 54600/221790 epoch=4 loss=55.485176
+UPDATE 54700/221790 epoch=4 loss=57.268929
+UPDATE 54800/221790 epoch=4 loss=63.851589
+UPDATE 54900/221790 epoch=4 loss=55.612152
+UPDATE 55000/221790 epoch=4 loss=61.225018
+UPDATE 55100/221790 epoch=4 loss=57.639191
+UPDATE 55200/221790 epoch=4 loss=60.551167
+UPDATE 55300/221790 epoch=4 loss=63.029274
+UPDATE 55400/221790 epoch=4 loss=56.701000
+UPDATE 55500/221790 epoch=4 loss=65.342743
+UPDATE 55600/221790 epoch=4 loss=53.427242
+UPDATE 55700/221790 epoch=4 loss=54.815563
+UPDATE 55800/221790 epoch=4 loss=56.369816
+UPDATE 55900/221790 epoch=4 loss=56.642033
+UPDATE 56000/221790 epoch=4 loss=58.116474
+UPDATE 56100/221790 epoch=4 loss=57.806221
+UPDATE 56200/221790 epoch=4 loss=55.603127
+UPDATE 56300/221790 epoch=4 loss=57.944618
+UPDATE 56400/221790 epoch=4 loss=53.456024
+UPDATE 56500/221790 epoch=4 loss=56.830910
+UPDATE 56600/221790 epoch=4 loss=58.451332
+UPDATE 56700/221790 epoch=4 loss=57.887825
+UPDATE 56800/221790 epoch=4 loss=54.805679
+UPDATE 56900/221790 epoch=4 loss=60.934052
+UPDATE 57000/221790 epoch=4 loss=57.739670
+UPDATE 57100/221790 epoch=4 loss=60.651215
+UPDATE 57200/221790 epoch=4 loss=55.557007
+UPDATE 57300/221790 epoch=4 loss=57.502216
+UPDATE 57400/221790 epoch=4 loss=61.593353
+UPDATE 57500/221790 epoch=4 loss=58.922791
+UPDATE 57600/221790 epoch=4 loss=54.454594
+UPDATE 57700/221790 epoch=4 loss=59.248505
+UPDATE 57800/221790 epoch=4 loss=58.757019
+UPDATE 57900/221790 epoch=4 loss=54.278938
+UPDATE 58000/221790 epoch=4 loss=56.668915
+UPDATE 58100/221790 epoch=4 loss=56.892578
+UPDATE 58200/221790 epoch=4 loss=59.766838
+UPDATE 58300/221790 epoch=4 loss=59.101238
+UPDATE 58400/221790 epoch=4 loss=56.047165
+UPDATE 58500/221790 epoch=4 loss=57.157616
+UPDATE 58600/221790 epoch=4 loss=55.066422
+UPDATE 58700/221790 epoch=4 loss=58.926567
+UPDATE 58800/221790 epoch=4 loss=59.180687
+UPDATE 58900/221790 epoch=4 loss=57.856094
+UPDATE 59000/221790 epoch=4 loss=57.347122
+UPDATE 59100/221790 epoch=4 loss=57.722412
+EPOCH 4/15 complete
+UPDATE 59200/221790 epoch=5 loss=56.878563
+UPDATE 59300/221790 epoch=5 loss=62.417091
+UPDATE 59400/221790 epoch=5 loss=51.086071
+UPDATE 59500/221790 epoch=5 loss=56.611885
+UPDATE 59600/221790 epoch=5 loss=59.158512
+UPDATE 59700/221790 epoch=5 loss=54.900848
+UPDATE 59800/221790 epoch=5 loss=58.792313
+UPDATE 59900/221790 epoch=5 loss=54.935299
+UPDATE 60000/221790 epoch=5 loss=53.009167
+UPDATE 60100/221790 epoch=5 loss=59.705402
+UPDATE 60200/221790 epoch=5 loss=55.150238
+UPDATE 60300/221790 epoch=5 loss=57.778343
+UPDATE 60400/221790 epoch=5 loss=55.735634
+UPDATE 60500/221790 epoch=5 loss=57.071663
+UPDATE 60600/221790 epoch=5 loss=58.379410
+UPDATE 60700/221790 epoch=5 loss=60.390167
+UPDATE 60800/221790 epoch=5 loss=53.668747
+UPDATE 60900/221790 epoch=5 loss=62.598419
+UPDATE 61000/221790 epoch=5 loss=56.251534
+UPDATE 61100/221790 epoch=5 loss=60.572258
+UPDATE 61200/221790 epoch=5 loss=57.504089
+UPDATE 61300/221790 epoch=5 loss=60.776161
+UPDATE 61400/221790 epoch=5 loss=59.837372
+UPDATE 61500/221790 epoch=5 loss=59.125679
+UPDATE 61600/221790 epoch=5 loss=54.501183
+UPDATE 61700/221790 epoch=5 loss=55.282158
+UPDATE 61800/221790 epoch=5 loss=60.410378
+UPDATE 61900/221790 epoch=5 loss=60.718266
+UPDATE 62000/221790 epoch=5 loss=55.257957
+UPDATE 62100/221790 epoch=5 loss=60.029816
+UPDATE 62200/221790 epoch=5 loss=57.156677
+UPDATE 62300/221790 epoch=5 loss=55.088326
+UPDATE 62400/221790 epoch=5 loss=58.731056
+UPDATE 62500/221790 epoch=5 loss=58.439842
+UPDATE 62600/221790 epoch=5 loss=61.756104
+UPDATE 62700/221790 epoch=5 loss=55.251015
+UPDATE 62800/221790 epoch=5 loss=58.225929
+UPDATE 62900/221790 epoch=5 loss=56.864513
+UPDATE 63000/221790 epoch=5 loss=64.866257
+UPDATE 63100/221790 epoch=5 loss=60.459831
+UPDATE 63200/221790 epoch=5 loss=61.912029
+UPDATE 63300/221790 epoch=5 loss=55.069496
+UPDATE 63400/221790 epoch=5 loss=51.953430
+UPDATE 63500/221790 epoch=5 loss=53.487133
+UPDATE 63600/221790 epoch=5 loss=48.804688
+UPDATE 63700/221790 epoch=5 loss=62.119743
+UPDATE 63800/221790 epoch=5 loss=58.492294
+UPDATE 63900/221790 epoch=5 loss=57.740913
+UPDATE 64000/221790 epoch=5 loss=58.507702
+UPDATE 64100/221790 epoch=5 loss=54.742737
+UPDATE 64200/221790 epoch=5 loss=58.260033
+UPDATE 64300/221790 epoch=5 loss=58.966568
+UPDATE 64400/221790 epoch=5 loss=57.745430
+UPDATE 64500/221790 epoch=5 loss=57.461426
+UPDATE 64600/221790 epoch=5 loss=53.045719
+UPDATE 64700/221790 epoch=5 loss=56.680077
+UPDATE 64800/221790 epoch=5 loss=52.497459
+UPDATE 64900/221790 epoch=5 loss=57.892124
+UPDATE 65000/221790 epoch=5 loss=59.528816
+UPDATE 65100/221790 epoch=5 loss=62.489342
+UPDATE 65200/221790 epoch=5 loss=55.591221
+UPDATE 65300/221790 epoch=5 loss=58.090546
+UPDATE 65400/221790 epoch=5 loss=54.325134
+UPDATE 65500/221790 epoch=5 loss=55.902252
+UPDATE 65600/221790 epoch=5 loss=57.665131
+UPDATE 65700/221790 epoch=5 loss=60.075172
+UPDATE 65800/221790 epoch=5 loss=54.912506
+UPDATE 65900/221790 epoch=5 loss=55.307091
+UPDATE 66000/221790 epoch=5 loss=58.875103
+UPDATE 66100/221790 epoch=5 loss=55.517223
+UPDATE 66200/221790 epoch=5 loss=60.004051
+UPDATE 66300/221790 epoch=5 loss=54.120201
+UPDATE 66400/221790 epoch=5 loss=55.172859
+UPDATE 66500/221790 epoch=5 loss=57.400604
+UPDATE 66600/221790 epoch=5 loss=51.608253
+UPDATE 66700/221790 epoch=5 loss=59.299992
+UPDATE 66800/221790 epoch=5 loss=59.813976
+UPDATE 66900/221790 epoch=5 loss=59.316948
+UPDATE 67000/221790 epoch=5 loss=55.959137
+UPDATE 67100/221790 epoch=5 loss=54.768005
+UPDATE 67200/221790 epoch=5 loss=56.783066
+UPDATE 67300/221790 epoch=5 loss=59.235329
+UPDATE 67400/221790 epoch=5 loss=56.095032
+UPDATE 67500/221790 epoch=5 loss=52.795403
+UPDATE 67600/221790 epoch=5 loss=54.480354
+UPDATE 67700/221790 epoch=5 loss=58.451328
+UPDATE 67800/221790 epoch=5 loss=56.282059
+UPDATE 67900/221790 epoch=5 loss=60.083923
+UPDATE 68000/221790 epoch=5 loss=56.673752
+UPDATE 68100/221790 epoch=5 loss=53.039158
+UPDATE 68200/221790 epoch=5 loss=55.105804
+UPDATE 68300/221790 epoch=5 loss=55.295425
+UPDATE 68400/221790 epoch=5 loss=52.140617
+UPDATE 68500/221790 epoch=5 loss=60.848732
+UPDATE 68600/221790 epoch=5 loss=58.958771
+UPDATE 68700/221790 epoch=5 loss=52.889820
+UPDATE 68800/221790 epoch=5 loss=54.832764
+UPDATE 68900/221790 epoch=5 loss=55.698277
+UPDATE 69000/221790 epoch=5 loss=64.570412
+UPDATE 69100/221790 epoch=5 loss=56.487015
+UPDATE 69200/221790 epoch=5 loss=56.077271
+UPDATE 69300/221790 epoch=5 loss=59.070435
+UPDATE 69400/221790 epoch=5 loss=57.608322
+UPDATE 69500/221790 epoch=5 loss=55.764534
+UPDATE 69600/221790 epoch=5 loss=56.320103
+UPDATE 69700/221790 epoch=5 loss=57.727608
+UPDATE 69800/221790 epoch=5 loss=62.891769
+UPDATE 69900/221790 epoch=5 loss=54.254162
+UPDATE 70000/221790 epoch=5 loss=59.290054
+UPDATE 70100/221790 epoch=5 loss=56.147327
+UPDATE 70200/221790 epoch=5 loss=57.188141
+UPDATE 70300/221790 epoch=5 loss=59.826920
+UPDATE 70400/221790 epoch=5 loss=59.196747
+UPDATE 70500/221790 epoch=5 loss=57.281822
+UPDATE 70600/221790 epoch=5 loss=64.270157
+UPDATE 70700/221790 epoch=5 loss=59.432384
+UPDATE 70800/221790 epoch=5 loss=57.189224
+UPDATE 70900/221790 epoch=5 loss=56.094570
+UPDATE 71000/221790 epoch=5 loss=60.613113
+UPDATE 71100/221790 epoch=5 loss=58.411350
+UPDATE 71200/221790 epoch=5 loss=53.682377
+UPDATE 71300/221790 epoch=5 loss=57.677994
+UPDATE 71400/221790 epoch=5 loss=56.470291
+UPDATE 71500/221790 epoch=5 loss=52.971443
+UPDATE 71600/221790 epoch=5 loss=58.430458
+UPDATE 71700/221790 epoch=5 loss=54.237408
+UPDATE 71800/221790 epoch=5 loss=59.745590
+UPDATE 71900/221790 epoch=5 loss=58.974159
+UPDATE 72000/221790 epoch=5 loss=59.998749
+UPDATE 72100/221790 epoch=5 loss=54.429737
+UPDATE 72200/221790 epoch=5 loss=58.194801
+UPDATE 72300/221790 epoch=5 loss=58.574276
+UPDATE 72400/221790 epoch=5 loss=61.036674
+UPDATE 72500/221790 epoch=5 loss=57.093891
+UPDATE 72600/221790 epoch=5 loss=57.235664
+UPDATE 72700/221790 epoch=5 loss=59.424690
+UPDATE 72800/221790 epoch=5 loss=59.036972
+UPDATE 72900/221790 epoch=5 loss=53.815201
+UPDATE 73000/221790 epoch=5 loss=51.058395
+UPDATE 73100/221790 epoch=5 loss=51.914223
+UPDATE 73200/221790 epoch=5 loss=57.279465
+UPDATE 73300/221790 epoch=5 loss=50.521118
+UPDATE 73400/221790 epoch=5 loss=54.314793
+UPDATE 73500/221790 epoch=5 loss=58.589134
+UPDATE 73600/221790 epoch=5 loss=56.453728
+UPDATE 73700/221790 epoch=5 loss=56.861660
+UPDATE 73800/221790 epoch=5 loss=58.890877
+UPDATE 73900/221790 epoch=5 loss=54.064041
+EPOCH 5/15 complete
+Closing dataloader mosaic
+UPDATE 74000/221790 epoch=6 loss=68.963966
+UPDATE 74100/221790 epoch=6 loss=61.822372
+UPDATE 74200/221790 epoch=6 loss=68.902740
+UPDATE 74300/221790 epoch=6 loss=72.018829
+UPDATE 74400/221790 epoch=6 loss=67.024277
+UPDATE 74500/221790 epoch=6 loss=71.586250
+UPDATE 74600/221790 epoch=6 loss=68.790329
+UPDATE 74700/221790 epoch=6 loss=61.450722
+UPDATE 74800/221790 epoch=6 loss=60.289848
+UPDATE 74900/221790 epoch=6 loss=61.026344
+UPDATE 75000/221790 epoch=6 loss=61.699516
+UPDATE 75100/221790 epoch=6 loss=58.421276
+UPDATE 75200/221790 epoch=6 loss=67.725662
+UPDATE 75300/221790 epoch=6 loss=64.664307
+UPDATE 75400/221790 epoch=6 loss=63.515160
+UPDATE 75500/221790 epoch=6 loss=62.308319
+UPDATE 75600/221790 epoch=6 loss=63.953018
+UPDATE 75700/221790 epoch=6 loss=66.539284
+UPDATE 75800/221790 epoch=6 loss=64.724945
+UPDATE 75900/221790 epoch=6 loss=61.817711
+UPDATE 76000/221790 epoch=6 loss=56.353638
+UPDATE 76100/221790 epoch=6 loss=67.185013
+UPDATE 76200/221790 epoch=6 loss=66.381233
+UPDATE 76300/221790 epoch=6 loss=66.139496
+UPDATE 76400/221790 epoch=6 loss=65.171318
+UPDATE 76500/221790 epoch=6 loss=61.095284
+UPDATE 76600/221790 epoch=6 loss=72.344696
+UPDATE 76700/221790 epoch=6 loss=64.335770
+UPDATE 76800/221790 epoch=6 loss=67.311966
+UPDATE 76900/221790 epoch=6 loss=60.912083
+UPDATE 77000/221790 epoch=6 loss=71.010262
+UPDATE 77100/221790 epoch=6 loss=64.135956
+UPDATE 77200/221790 epoch=6 loss=63.304878
+UPDATE 77300/221790 epoch=6 loss=60.381638
+UPDATE 77400/221790 epoch=6 loss=66.945961
+UPDATE 77500/221790 epoch=6 loss=63.211731
+UPDATE 77600/221790 epoch=6 loss=63.226727
+UPDATE 77700/221790 epoch=6 loss=58.148823
+UPDATE 77800/221790 epoch=6 loss=66.570656
+UPDATE 77900/221790 epoch=6 loss=66.873459
+UPDATE 78000/221790 epoch=6 loss=56.388260
+UPDATE 78100/221790 epoch=6 loss=63.798439
+UPDATE 78200/221790 epoch=6 loss=60.823322
+UPDATE 78300/221790 epoch=6 loss=57.703537
+UPDATE 78400/221790 epoch=6 loss=67.147476
+UPDATE 78500/221790 epoch=6 loss=59.434044
+UPDATE 78600/221790 epoch=6 loss=67.971268
+UPDATE 78700/221790 epoch=6 loss=60.154747
+UPDATE 78800/221790 epoch=6 loss=72.975754
+UPDATE 78900/221790 epoch=6 loss=58.345100
+UPDATE 79000/221790 epoch=6 loss=61.222656
+UPDATE 79100/221790 epoch=6 loss=60.031273
+UPDATE 79200/221790 epoch=6 loss=59.816257
+UPDATE 79300/221790 epoch=6 loss=60.359421
+UPDATE 79400/221790 epoch=6 loss=64.137154
+UPDATE 79500/221790 epoch=6 loss=63.927727
+UPDATE 79600/221790 epoch=6 loss=63.561676
+UPDATE 79700/221790 epoch=6 loss=63.161102
+UPDATE 79800/221790 epoch=6 loss=63.302971
+UPDATE 79900/221790 epoch=6 loss=63.806164
+UPDATE 80000/221790 epoch=6 loss=60.221420
+UPDATE 80100/221790 epoch=6 loss=65.185287
+UPDATE 80200/221790 epoch=6 loss=68.971237
+UPDATE 80300/221790 epoch=6 loss=69.584152
+UPDATE 80400/221790 epoch=6 loss=60.260883
+UPDATE 80500/221790 epoch=6 loss=64.917679
+UPDATE 80600/221790 epoch=6 loss=62.169140
+UPDATE 80700/221790 epoch=6 loss=62.270760
+UPDATE 80800/221790 epoch=6 loss=68.996933
+UPDATE 80900/221790 epoch=6 loss=57.077877
+UPDATE 81000/221790 epoch=6 loss=65.079704
+UPDATE 81100/221790 epoch=6 loss=58.070423
+UPDATE 81200/221790 epoch=6 loss=65.289238
+UPDATE 81300/221790 epoch=6 loss=62.897804
+UPDATE 81400/221790 epoch=6 loss=65.187172
+UPDATE 81500/221790 epoch=6 loss=61.483040
+UPDATE 81600/221790 epoch=6 loss=67.171738
+UPDATE 81700/221790 epoch=6 loss=57.855125
+UPDATE 81800/221790 epoch=6 loss=62.668633
+UPDATE 81900/221790 epoch=6 loss=56.680885
+UPDATE 82000/221790 epoch=6 loss=63.194809
+UPDATE 82100/221790 epoch=6 loss=66.265228
+UPDATE 82200/221790 epoch=6 loss=69.891281
+UPDATE 82300/221790 epoch=6 loss=59.615047
+UPDATE 82400/221790 epoch=6 loss=60.415298
+UPDATE 82500/221790 epoch=6 loss=64.584465
+UPDATE 82600/221790 epoch=6 loss=69.279129
+UPDATE 82700/221790 epoch=6 loss=61.848370
+UPDATE 82800/221790 epoch=6 loss=64.680191
+UPDATE 82900/221790 epoch=6 loss=61.156273
+UPDATE 83000/221790 epoch=6 loss=61.061066
+UPDATE 83100/221790 epoch=6 loss=64.062180
+UPDATE 83200/221790 epoch=6 loss=66.521515
+UPDATE 83300/221790 epoch=6 loss=62.373848
+UPDATE 83400/221790 epoch=6 loss=62.862461
+UPDATE 83500/221790 epoch=6 loss=66.215637
+UPDATE 83600/221790 epoch=6 loss=67.126205
+UPDATE 83700/221790 epoch=6 loss=59.455738
+UPDATE 83800/221790 epoch=6 loss=64.868027
+UPDATE 83900/221790 epoch=6 loss=64.828812
+UPDATE 84000/221790 epoch=6 loss=62.270920
+UPDATE 84100/221790 epoch=6 loss=68.126633
+UPDATE 84200/221790 epoch=6 loss=56.952194
+UPDATE 84300/221790 epoch=6 loss=60.397934
+UPDATE 84400/221790 epoch=6 loss=63.377514
+UPDATE 84500/221790 epoch=6 loss=64.275261
+UPDATE 84600/221790 epoch=6 loss=65.878479
+UPDATE 84700/221790 epoch=6 loss=63.992805
+UPDATE 84800/221790 epoch=6 loss=66.693947
+UPDATE 84900/221790 epoch=6 loss=62.326599
+UPDATE 85000/221790 epoch=6 loss=61.615837
+UPDATE 85100/221790 epoch=6 loss=66.552673
+UPDATE 85200/221790 epoch=6 loss=68.198364
+UPDATE 85300/221790 epoch=6 loss=63.601807
+UPDATE 85400/221790 epoch=6 loss=62.848042
+UPDATE 85500/221790 epoch=6 loss=64.392548
+UPDATE 85600/221790 epoch=6 loss=67.700821
+UPDATE 85700/221790 epoch=6 loss=63.959106
+UPDATE 85800/221790 epoch=6 loss=59.420929
+UPDATE 85900/221790 epoch=6 loss=62.174072
+UPDATE 86000/221790 epoch=6 loss=72.213364
+UPDATE 86100/221790 epoch=6 loss=63.341915
+UPDATE 86200/221790 epoch=6 loss=61.299522
+UPDATE 86300/221790 epoch=6 loss=69.905708
+UPDATE 86400/221790 epoch=6 loss=69.388466
+UPDATE 86500/221790 epoch=6 loss=63.216202
+UPDATE 86600/221790 epoch=6 loss=65.819977
+UPDATE 86700/221790 epoch=6 loss=57.283058
+UPDATE 86800/221790 epoch=6 loss=67.381989
+UPDATE 86900/221790 epoch=6 loss=63.305740
+UPDATE 87000/221790 epoch=6 loss=56.683403
+UPDATE 87100/221790 epoch=6 loss=61.829300
+UPDATE 87200/221790 epoch=6 loss=60.977600
+UPDATE 87300/221790 epoch=6 loss=64.069366
+UPDATE 87400/221790 epoch=6 loss=57.812332
+UPDATE 87500/221790 epoch=6 loss=63.173439
+UPDATE 87600/221790 epoch=6 loss=65.678368
+UPDATE 87700/221790 epoch=6 loss=63.460236
+UPDATE 87800/221790 epoch=6 loss=55.865128
+UPDATE 87900/221790 epoch=6 loss=69.101288
+UPDATE 88000/221790 epoch=6 loss=60.618469
+UPDATE 88100/221790 epoch=6 loss=53.402363
+UPDATE 88200/221790 epoch=6 loss=67.446732
+UPDATE 88300/221790 epoch=6 loss=63.971611
+UPDATE 88400/221790 epoch=6 loss=60.051193
+UPDATE 88500/221790 epoch=6 loss=56.171379
+UPDATE 88600/221790 epoch=6 loss=61.881447
+UPDATE 88700/221790 epoch=6 loss=61.713074
+EPOCH 6/15 complete
+UPDATE 88800/221790 epoch=7 loss=52.760841
+UPDATE 88900/221790 epoch=7 loss=62.903549
+UPDATE 89000/221790 epoch=7 loss=68.041458
+UPDATE 89100/221790 epoch=7 loss=61.525970
+UPDATE 89200/221790 epoch=7 loss=64.837624
+UPDATE 89300/221790 epoch=7 loss=66.558884
+UPDATE 89400/221790 epoch=7 loss=61.427662
+UPDATE 89500/221790 epoch=7 loss=71.535278
+UPDATE 89600/221790 epoch=7 loss=62.299549
+UPDATE 89700/221790 epoch=7 loss=62.350426
+UPDATE 89800/221790 epoch=7 loss=55.539261
+UPDATE 89900/221790 epoch=7 loss=67.397820
+UPDATE 90000/221790 epoch=7 loss=61.330513
+UPDATE 90100/221790 epoch=7 loss=64.504532
+UPDATE 90200/221790 epoch=7 loss=58.649845
+UPDATE 90300/221790 epoch=7 loss=65.617508
+UPDATE 90400/221790 epoch=7 loss=59.552879
+UPDATE 90500/221790 epoch=7 loss=65.146652
+UPDATE 90600/221790 epoch=7 loss=58.398369
+UPDATE 90700/221790 epoch=7 loss=59.447418
+UPDATE 90800/221790 epoch=7 loss=60.854557
+UPDATE 90900/221790 epoch=7 loss=57.464096
+UPDATE 91000/221790 epoch=7 loss=50.237289
+UPDATE 91100/221790 epoch=7 loss=67.230347
+UPDATE 91200/221790 epoch=7 loss=57.012703
+UPDATE 91300/221790 epoch=7 loss=69.153976
+UPDATE 91400/221790 epoch=7 loss=62.996159
+UPDATE 91500/221790 epoch=7 loss=67.424522
+UPDATE 91600/221790 epoch=7 loss=63.109909
+UPDATE 91700/221790 epoch=7 loss=56.993668
+UPDATE 91800/221790 epoch=7 loss=64.958817
+UPDATE 91900/221790 epoch=7 loss=62.878063
+UPDATE 92000/221790 epoch=7 loss=61.225788
+UPDATE 92100/221790 epoch=7 loss=59.613319
+UPDATE 92200/221790 epoch=7 loss=58.066956
+UPDATE 92300/221790 epoch=7 loss=64.656548
+UPDATE 92400/221790 epoch=7 loss=62.865910
+UPDATE 92500/221790 epoch=7 loss=58.721500
+UPDATE 92600/221790 epoch=7 loss=63.035896
+UPDATE 92700/221790 epoch=7 loss=63.275185
+UPDATE 92800/221790 epoch=7 loss=59.186600
+UPDATE 92900/221790 epoch=7 loss=66.578514
+UPDATE 93000/221790 epoch=7 loss=61.141460
+UPDATE 93100/221790 epoch=7 loss=60.348438
+UPDATE 93200/221790 epoch=7 loss=59.986328
+UPDATE 93300/221790 epoch=7 loss=65.951202
+UPDATE 93400/221790 epoch=7 loss=73.819626
+UPDATE 93500/221790 epoch=7 loss=58.445427
+UPDATE 93600/221790 epoch=7 loss=64.835976
+UPDATE 93700/221790 epoch=7 loss=62.836147
+UPDATE 93800/221790 epoch=7 loss=62.414795
+UPDATE 93900/221790 epoch=7 loss=54.037323
+UPDATE 94000/221790 epoch=7 loss=63.123241
+UPDATE 94100/221790 epoch=7 loss=66.329910
+UPDATE 94200/221790 epoch=7 loss=64.402893
+UPDATE 94300/221790 epoch=7 loss=61.866241
+UPDATE 94400/221790 epoch=7 loss=63.226799
+UPDATE 94500/221790 epoch=7 loss=59.407562
+UPDATE 94600/221790 epoch=7 loss=62.284195
+UPDATE 94700/221790 epoch=7 loss=65.697037
+UPDATE 94800/221790 epoch=7 loss=60.909683
+UPDATE 94900/221790 epoch=7 loss=63.886543
+UPDATE 95000/221790 epoch=7 loss=69.624405
+UPDATE 95100/221790 epoch=7 loss=63.549732
+UPDATE 95200/221790 epoch=7 loss=60.572891
+UPDATE 95300/221790 epoch=7 loss=65.738495
+UPDATE 95400/221790 epoch=7 loss=59.707611
+UPDATE 95500/221790 epoch=7 loss=61.238029
+UPDATE 95600/221790 epoch=7 loss=63.357857
+UPDATE 95700/221790 epoch=7 loss=62.187092
+UPDATE 95800/221790 epoch=7 loss=69.311050
+UPDATE 95900/221790 epoch=7 loss=66.739670
+UPDATE 96000/221790 epoch=7 loss=64.203552
+UPDATE 96100/221790 epoch=7 loss=62.992855
+UPDATE 96200/221790 epoch=7 loss=64.195892
+UPDATE 96300/221790 epoch=7 loss=60.036049
+UPDATE 96400/221790 epoch=7 loss=53.280899
+UPDATE 96500/221790 epoch=7 loss=59.492897
+UPDATE 96600/221790 epoch=7 loss=68.125000
+UPDATE 96700/221790 epoch=7 loss=59.292557
+UPDATE 96800/221790 epoch=7 loss=59.900551
+UPDATE 96900/221790 epoch=7 loss=61.848633
+UPDATE 97000/221790 epoch=7 loss=62.549026
+UPDATE 97100/221790 epoch=7 loss=57.482052
+UPDATE 97200/221790 epoch=7 loss=60.503586
+UPDATE 97300/221790 epoch=7 loss=63.066658
+UPDATE 97400/221790 epoch=7 loss=71.269836
+UPDATE 97500/221790 epoch=7 loss=47.299438
+UPDATE 97600/221790 epoch=7 loss=59.987381
+UPDATE 97700/221790 epoch=7 loss=67.965012
+UPDATE 97800/221790 epoch=7 loss=64.532166
+UPDATE 97900/221790 epoch=7 loss=63.698952
+UPDATE 98000/221790 epoch=7 loss=58.806499
+UPDATE 98100/221790 epoch=7 loss=64.122681
+UPDATE 98200/221790 epoch=7 loss=66.078125
+UPDATE 98300/221790 epoch=7 loss=70.433472
+UPDATE 98400/221790 epoch=7 loss=53.807762
+UPDATE 98500/221790 epoch=7 loss=63.074039
+UPDATE 98600/221790 epoch=7 loss=64.790855
+UPDATE 98700/221790 epoch=7 loss=58.230820
+UPDATE 98800/221790 epoch=7 loss=63.279312
+UPDATE 98900/221790 epoch=7 loss=62.608246
+UPDATE 99000/221790 epoch=7 loss=63.558784
+UPDATE 99100/221790 epoch=7 loss=64.138214
+UPDATE 99200/221790 epoch=7 loss=55.860779
+UPDATE 99300/221790 epoch=7 loss=58.612804
+UPDATE 99400/221790 epoch=7 loss=54.984116
+UPDATE 99500/221790 epoch=7 loss=62.984829
+UPDATE 99600/221790 epoch=7 loss=60.591579
+UPDATE 99700/221790 epoch=7 loss=60.341381
+UPDATE 99800/221790 epoch=7 loss=64.925522
+UPDATE 99900/221790 epoch=7 loss=58.230911
+UPDATE 100000/221790 epoch=7 loss=60.002525
+UPDATE 100100/221790 epoch=7 loss=59.241573
+UPDATE 100200/221790 epoch=7 loss=54.773750
+UPDATE 100300/221790 epoch=7 loss=62.187660
+UPDATE 100400/221790 epoch=7 loss=61.666901
+UPDATE 100500/221790 epoch=7 loss=66.134132
+UPDATE 100600/221790 epoch=7 loss=58.545448
+UPDATE 100700/221790 epoch=7 loss=69.087799
+UPDATE 100800/221790 epoch=7 loss=65.379539
+UPDATE 100900/221790 epoch=7 loss=63.312481
+UPDATE 101000/221790 epoch=7 loss=62.241375
+UPDATE 101100/221790 epoch=7 loss=57.843109
+UPDATE 101200/221790 epoch=7 loss=58.012665
+UPDATE 101300/221790 epoch=7 loss=56.340637
+UPDATE 101400/221790 epoch=7 loss=64.477875
+UPDATE 101500/221790 epoch=7 loss=62.882347
+UPDATE 101600/221790 epoch=7 loss=56.975105
+UPDATE 101700/221790 epoch=7 loss=59.184685
+UPDATE 101800/221790 epoch=7 loss=60.605576
+UPDATE 101900/221790 epoch=7 loss=61.761642
+UPDATE 102000/221790 epoch=7 loss=61.545929
+UPDATE 102100/221790 epoch=7 loss=64.703384
+UPDATE 102200/221790 epoch=7 loss=62.590237
+UPDATE 102300/221790 epoch=7 loss=57.171623
+UPDATE 102400/221790 epoch=7 loss=58.675591
+UPDATE 102500/221790 epoch=7 loss=56.465450
+UPDATE 102600/221790 epoch=7 loss=63.276939
+UPDATE 102700/221790 epoch=7 loss=68.047623
+UPDATE 102800/221790 epoch=7 loss=66.343727
+UPDATE 102900/221790 epoch=7 loss=63.503162
+UPDATE 103000/221790 epoch=7 loss=61.788246
+UPDATE 103100/221790 epoch=7 loss=60.719849
+UPDATE 103200/221790 epoch=7 loss=64.602135
+UPDATE 103300/221790 epoch=7 loss=63.199501
+UPDATE 103400/221790 epoch=7 loss=59.453789
+UPDATE 103500/221790 epoch=7 loss=59.796951
+EPOCH 7/15 complete
+UPDATE 103600/221790 epoch=8 loss=56.233871
+UPDATE 103700/221790 epoch=8 loss=56.144810
+UPDATE 103800/221790 epoch=8 loss=61.590462
+UPDATE 103900/221790 epoch=8 loss=55.859085
+UPDATE 104000/221790 epoch=8 loss=64.658340
+UPDATE 104100/221790 epoch=8 loss=62.345482
+UPDATE 104200/221790 epoch=8 loss=72.040680
+UPDATE 104300/221790 epoch=8 loss=59.458328
+UPDATE 104400/221790 epoch=8 loss=63.726158
+UPDATE 104500/221790 epoch=8 loss=59.831821
+UPDATE 104600/221790 epoch=8 loss=58.483162
+UPDATE 104700/221790 epoch=8 loss=59.439930
+UPDATE 104800/221790 epoch=8 loss=58.394463
+UPDATE 104900/221790 epoch=8 loss=61.678268
+UPDATE 105000/221790 epoch=8 loss=59.946289
+UPDATE 105100/221790 epoch=8 loss=58.648518
+UPDATE 105200/221790 epoch=8 loss=59.996391
+UPDATE 105300/221790 epoch=8 loss=68.118034
+UPDATE 105400/221790 epoch=8 loss=64.142174
+UPDATE 105500/221790 epoch=8 loss=56.695381
+UPDATE 105600/221790 epoch=8 loss=62.593079
+UPDATE 105700/221790 epoch=8 loss=59.207150
+UPDATE 105800/221790 epoch=8 loss=59.686966
+UPDATE 105900/221790 epoch=8 loss=59.951797
+UPDATE 106000/221790 epoch=8 loss=67.049408
+UPDATE 106100/221790 epoch=8 loss=64.008835
+UPDATE 106200/221790 epoch=8 loss=54.654564
+UPDATE 106300/221790 epoch=8 loss=57.930603
+UPDATE 106400/221790 epoch=8 loss=51.957703
+UPDATE 106500/221790 epoch=8 loss=57.995697
+UPDATE 106600/221790 epoch=8 loss=60.676102
+UPDATE 106700/221790 epoch=8 loss=62.137764
+UPDATE 106800/221790 epoch=8 loss=62.844276
+UPDATE 106900/221790 epoch=8 loss=60.728645
+UPDATE 107000/221790 epoch=8 loss=55.100517
+UPDATE 107100/221790 epoch=8 loss=65.414505
+UPDATE 107200/221790 epoch=8 loss=65.705948
+UPDATE 107300/221790 epoch=8 loss=59.092171
+UPDATE 107400/221790 epoch=8 loss=62.789703
+UPDATE 107500/221790 epoch=8 loss=63.318901
+UPDATE 107600/221790 epoch=8 loss=60.624321
+UPDATE 107700/221790 epoch=8 loss=65.228531
+UPDATE 107800/221790 epoch=8 loss=56.856255
+UPDATE 107900/221790 epoch=8 loss=57.415459
+UPDATE 108000/221790 epoch=8 loss=55.594276
+UPDATE 108100/221790 epoch=8 loss=59.418129
+UPDATE 108200/221790 epoch=8 loss=54.861427
+UPDATE 108300/221790 epoch=8 loss=50.347527
+UPDATE 108400/221790 epoch=8 loss=58.785355
+UPDATE 108500/221790 epoch=8 loss=61.252800
+UPDATE 108600/221790 epoch=8 loss=57.644684
+UPDATE 108700/221790 epoch=8 loss=61.013206
+UPDATE 108800/221790 epoch=8 loss=53.386147
+UPDATE 108900/221790 epoch=8 loss=59.715897
+UPDATE 109000/221790 epoch=8 loss=66.284538
+UPDATE 109100/221790 epoch=8 loss=62.676476
+UPDATE 109200/221790 epoch=8 loss=62.252510
+UPDATE 109300/221790 epoch=8 loss=64.408981
+UPDATE 109400/221790 epoch=8 loss=50.444035
+UPDATE 109500/221790 epoch=8 loss=58.021286
+UPDATE 109600/221790 epoch=8 loss=70.467590
+UPDATE 109700/221790 epoch=8 loss=62.131500
+UPDATE 109800/221790 epoch=8 loss=60.874359
+UPDATE 109900/221790 epoch=8 loss=59.879612
+UPDATE 110000/221790 epoch=8 loss=60.475601
+UPDATE 110100/221790 epoch=8 loss=53.919426
+UPDATE 110200/221790 epoch=8 loss=56.870079
+UPDATE 110300/221790 epoch=8 loss=60.359436
+UPDATE 110400/221790 epoch=8 loss=53.341011
+UPDATE 110500/221790 epoch=8 loss=59.262047
+UPDATE 110600/221790 epoch=8 loss=61.892170
+UPDATE 110700/221790 epoch=8 loss=65.356392
+UPDATE 110800/221790 epoch=8 loss=53.048691
+UPDATE 110900/221790 epoch=8 loss=61.545330
+UPDATE 111000/221790 epoch=8 loss=56.796165
+UPDATE 111100/221790 epoch=8 loss=60.884163
+UPDATE 111200/221790 epoch=8 loss=56.035065
+UPDATE 111300/221790 epoch=8 loss=56.511204
+UPDATE 111400/221790 epoch=8 loss=62.356361
+UPDATE 111500/221790 epoch=8 loss=60.226303
+UPDATE 111600/221790 epoch=8 loss=59.781021
+UPDATE 111700/221790 epoch=8 loss=62.054588
+UPDATE 111800/221790 epoch=8 loss=58.838737
+UPDATE 111900/221790 epoch=8 loss=60.015518
+UPDATE 112000/221790 epoch=8 loss=61.706768
+UPDATE 112100/221790 epoch=8 loss=60.109291
+UPDATE 112200/221790 epoch=8 loss=59.695312
+UPDATE 112300/221790 epoch=8 loss=66.124313
+UPDATE 112400/221790 epoch=8 loss=53.800827
+UPDATE 112500/221790 epoch=8 loss=60.759407
+UPDATE 112600/221790 epoch=8 loss=60.985550
+UPDATE 112700/221790 epoch=8 loss=60.832386
+UPDATE 112800/221790 epoch=8 loss=61.642952
+UPDATE 112900/221790 epoch=8 loss=60.636314
+UPDATE 113000/221790 epoch=8 loss=55.132397
+UPDATE 113100/221790 epoch=8 loss=65.965820
+UPDATE 113200/221790 epoch=8 loss=59.758427
+UPDATE 113300/221790 epoch=8 loss=55.857002
+UPDATE 113400/221790 epoch=8 loss=60.687286
+UPDATE 113500/221790 epoch=8 loss=55.601685
+UPDATE 113600/221790 epoch=8 loss=54.129478
+UPDATE 113700/221790 epoch=8 loss=62.608749
+UPDATE 113800/221790 epoch=8 loss=58.537663
+UPDATE 113900/221790 epoch=8 loss=64.115700
+UPDATE 114000/221790 epoch=8 loss=60.502899
+UPDATE 114100/221790 epoch=8 loss=59.595425
+UPDATE 114200/221790 epoch=8 loss=62.626831
+UPDATE 114300/221790 epoch=8 loss=62.940742
+UPDATE 114400/221790 epoch=8 loss=64.115837
+UPDATE 114500/221790 epoch=8 loss=65.406357
+UPDATE 114600/221790 epoch=8 loss=64.489845
+UPDATE 114700/221790 epoch=8 loss=60.100204
+UPDATE 114800/221790 epoch=8 loss=58.911453
+UPDATE 114900/221790 epoch=8 loss=56.655083
+UPDATE 115000/221790 epoch=8 loss=63.634529
+UPDATE 115100/221790 epoch=8 loss=58.423820
+UPDATE 115200/221790 epoch=8 loss=59.491520
+UPDATE 115300/221790 epoch=8 loss=55.835365
+UPDATE 115400/221790 epoch=8 loss=64.743507
+UPDATE 115500/221790 epoch=8 loss=56.823509
+UPDATE 115600/221790 epoch=8 loss=57.821800
+UPDATE 115700/221790 epoch=8 loss=65.068985
+UPDATE 115800/221790 epoch=8 loss=60.668098
+UPDATE 115900/221790 epoch=8 loss=58.149822
+UPDATE 116000/221790 epoch=8 loss=63.364067
+UPDATE 116100/221790 epoch=8 loss=66.391716
+UPDATE 116200/221790 epoch=8 loss=61.289337
+UPDATE 116300/221790 epoch=8 loss=57.424358
+UPDATE 116400/221790 epoch=8 loss=60.928699
+UPDATE 116500/221790 epoch=8 loss=59.693535
+UPDATE 116600/221790 epoch=8 loss=64.983215
+UPDATE 116700/221790 epoch=8 loss=63.407219
+UPDATE 116800/221790 epoch=8 loss=55.855888
+UPDATE 116900/221790 epoch=8 loss=55.905689
+UPDATE 117000/221790 epoch=8 loss=63.474262
+UPDATE 117100/221790 epoch=8 loss=61.959167
+UPDATE 117200/221790 epoch=8 loss=57.674637
+UPDATE 117300/221790 epoch=8 loss=63.157661
+UPDATE 117400/221790 epoch=8 loss=54.554459
+UPDATE 117500/221790 epoch=8 loss=61.211525
+UPDATE 117600/221790 epoch=8 loss=60.859444
+UPDATE 117700/221790 epoch=8 loss=63.630287
+UPDATE 117800/221790 epoch=8 loss=56.779449
+UPDATE 117900/221790 epoch=8 loss=53.226227
+UPDATE 118000/221790 epoch=8 loss=58.611565
+UPDATE 118100/221790 epoch=8 loss=61.143101
+UPDATE 118200/221790 epoch=8 loss=69.422745
+EPOCH 8/15 complete
+UPDATE 118300/221790 epoch=9 loss=54.914608
+UPDATE 118400/221790 epoch=9 loss=55.860298
+UPDATE 118500/221790 epoch=9 loss=59.420223
+UPDATE 118600/221790 epoch=9 loss=59.340721
+UPDATE 118700/221790 epoch=9 loss=56.854523
+UPDATE 118800/221790 epoch=9 loss=55.616623
+UPDATE 118900/221790 epoch=9 loss=55.009586
+UPDATE 119000/221790 epoch=9 loss=52.523933
+UPDATE 119100/221790 epoch=9 loss=56.245445
+UPDATE 119200/221790 epoch=9 loss=58.481178
+UPDATE 119300/221790 epoch=9 loss=62.259224
+UPDATE 119400/221790 epoch=9 loss=56.473099
+UPDATE 119500/221790 epoch=9 loss=64.996269
+UPDATE 119600/221790 epoch=9 loss=66.259735
+UPDATE 119700/221790 epoch=9 loss=61.000923
+UPDATE 119800/221790 epoch=9 loss=56.881611
+UPDATE 119900/221790 epoch=9 loss=57.147263
+UPDATE 120000/221790 epoch=9 loss=62.293015
+UPDATE 120100/221790 epoch=9 loss=61.337852
+UPDATE 120200/221790 epoch=9 loss=54.387932
+UPDATE 120300/221790 epoch=9 loss=47.449821
+UPDATE 120400/221790 epoch=9 loss=55.769085
+UPDATE 120500/221790 epoch=9 loss=57.442215
+UPDATE 120600/221790 epoch=9 loss=58.067276
+UPDATE 120700/221790 epoch=9 loss=61.154465
+UPDATE 120800/221790 epoch=9 loss=59.389114
+UPDATE 120900/221790 epoch=9 loss=54.581635
+UPDATE 121000/221790 epoch=9 loss=58.535210
+UPDATE 121100/221790 epoch=9 loss=59.142853
+UPDATE 121200/221790 epoch=9 loss=52.431160
+UPDATE 121300/221790 epoch=9 loss=58.881569
+UPDATE 121400/221790 epoch=9 loss=60.062866
+UPDATE 121500/221790 epoch=9 loss=55.271950
+UPDATE 121600/221790 epoch=9 loss=53.913460
+UPDATE 121700/221790 epoch=9 loss=59.559860
+UPDATE 121800/221790 epoch=9 loss=60.095505
+UPDATE 121900/221790 epoch=9 loss=57.276562
+UPDATE 122000/221790 epoch=9 loss=59.509468
+UPDATE 122100/221790 epoch=9 loss=62.640121
+UPDATE 122200/221790 epoch=9 loss=50.770027
+UPDATE 122300/221790 epoch=9 loss=65.850471
+UPDATE 122400/221790 epoch=9 loss=57.443199
+UPDATE 122500/221790 epoch=9 loss=59.709587
+UPDATE 122600/221790 epoch=9 loss=69.711670
+UPDATE 122700/221790 epoch=9 loss=55.041862
+UPDATE 122800/221790 epoch=9 loss=57.364395
+UPDATE 122900/221790 epoch=9 loss=60.024162
+UPDATE 123000/221790 epoch=9 loss=55.833248
+UPDATE 123100/221790 epoch=9 loss=55.563755
+UPDATE 123200/221790 epoch=9 loss=62.746277
+UPDATE 123300/221790 epoch=9 loss=48.842430
+UPDATE 123400/221790 epoch=9 loss=54.993935
+UPDATE 123500/221790 epoch=9 loss=58.699944
+UPDATE 123600/221790 epoch=9 loss=50.498810
+UPDATE 123700/221790 epoch=9 loss=57.017921
+UPDATE 123800/221790 epoch=9 loss=53.524563
+UPDATE 123900/221790 epoch=9 loss=55.290283
+UPDATE 124000/221790 epoch=9 loss=59.826218
+UPDATE 124100/221790 epoch=9 loss=55.923191
+UPDATE 124200/221790 epoch=9 loss=58.534569
+UPDATE 124300/221790 epoch=9 loss=58.483025
+UPDATE 124400/221790 epoch=9 loss=56.119911
+UPDATE 124500/221790 epoch=9 loss=59.621651
+UPDATE 124600/221790 epoch=9 loss=56.240028
+UPDATE 124700/221790 epoch=9 loss=52.588135
+UPDATE 124800/221790 epoch=9 loss=54.467888
+UPDATE 124900/221790 epoch=9 loss=60.300049
+UPDATE 125000/221790 epoch=9 loss=51.924763
+UPDATE 125100/221790 epoch=9 loss=61.193306
+UPDATE 125200/221790 epoch=9 loss=60.872696
+UPDATE 125300/221790 epoch=9 loss=60.325859
+UPDATE 125400/221790 epoch=9 loss=64.250732
+UPDATE 125500/221790 epoch=9 loss=58.919155
+UPDATE 125600/221790 epoch=9 loss=67.385704
+UPDATE 125700/221790 epoch=9 loss=60.603138
+UPDATE 125800/221790 epoch=9 loss=55.376244
+UPDATE 125900/221790 epoch=9 loss=54.046104
+UPDATE 126000/221790 epoch=9 loss=60.859303
+UPDATE 126100/221790 epoch=9 loss=66.477196
+UPDATE 126200/221790 epoch=9 loss=55.953674
+UPDATE 126300/221790 epoch=9 loss=56.408489
+UPDATE 126400/221790 epoch=9 loss=55.051647
+UPDATE 126500/221790 epoch=9 loss=54.439301
+UPDATE 126600/221790 epoch=9 loss=59.815487
+UPDATE 126700/221790 epoch=9 loss=57.470947
+UPDATE 126800/221790 epoch=9 loss=64.572075
+UPDATE 126900/221790 epoch=9 loss=60.326553
+UPDATE 127000/221790 epoch=9 loss=52.859314
+UPDATE 127100/221790 epoch=9 loss=61.418388
+UPDATE 127200/221790 epoch=9 loss=63.102310
+UPDATE 127300/221790 epoch=9 loss=63.538704
+UPDATE 127400/221790 epoch=9 loss=62.757103
+UPDATE 127500/221790 epoch=9 loss=63.939018
+UPDATE 127600/221790 epoch=9 loss=52.864742
+UPDATE 127700/221790 epoch=9 loss=50.311150
+UPDATE 127800/221790 epoch=9 loss=59.364197
+UPDATE 127900/221790 epoch=9 loss=59.873283
+UPDATE 128000/221790 epoch=9 loss=57.251747
+UPDATE 128100/221790 epoch=9 loss=54.110664
+UPDATE 128200/221790 epoch=9 loss=54.952354
+UPDATE 128300/221790 epoch=9 loss=45.320065
+UPDATE 128400/221790 epoch=9 loss=49.043633
+UPDATE 128500/221790 epoch=9 loss=56.793682
+UPDATE 128600/221790 epoch=9 loss=60.941086
+UPDATE 128700/221790 epoch=9 loss=64.312057
+UPDATE 128800/221790 epoch=9 loss=62.780151
+UPDATE 128900/221790 epoch=9 loss=62.424309
+UPDATE 129000/221790 epoch=9 loss=54.933929
+UPDATE 129100/221790 epoch=9 loss=54.177994
+UPDATE 129200/221790 epoch=9 loss=56.722412
+UPDATE 129300/221790 epoch=9 loss=53.393764
+UPDATE 129400/221790 epoch=9 loss=60.816063
+UPDATE 129500/221790 epoch=9 loss=56.568253
+UPDATE 129600/221790 epoch=9 loss=66.563629
+UPDATE 129700/221790 epoch=9 loss=54.827309
+UPDATE 129800/221790 epoch=9 loss=57.817272
+UPDATE 129900/221790 epoch=9 loss=61.918194
+UPDATE 130000/221790 epoch=9 loss=62.088043
+UPDATE 130100/221790 epoch=9 loss=59.969597
+UPDATE 130200/221790 epoch=9 loss=55.220287
+UPDATE 130300/221790 epoch=9 loss=59.263901
+UPDATE 130400/221790 epoch=9 loss=59.674385
+UPDATE 130500/221790 epoch=9 loss=58.596680
+UPDATE 130600/221790 epoch=9 loss=69.137238
+UPDATE 130700/221790 epoch=9 loss=59.663063
+UPDATE 130800/221790 epoch=9 loss=58.370483
+UPDATE 130900/221790 epoch=9 loss=52.022255
+UPDATE 131000/221790 epoch=9 loss=58.900230
+UPDATE 131100/221790 epoch=9 loss=62.956894
+UPDATE 131200/221790 epoch=9 loss=57.350868
+UPDATE 131300/221790 epoch=9 loss=58.935272
+UPDATE 131400/221790 epoch=9 loss=55.135818
+UPDATE 131500/221790 epoch=9 loss=54.808849
+UPDATE 131600/221790 epoch=9 loss=64.754478
+UPDATE 131700/221790 epoch=9 loss=53.018578
+UPDATE 131800/221790 epoch=9 loss=57.182777
+UPDATE 131900/221790 epoch=9 loss=56.609985
+UPDATE 132000/221790 epoch=9 loss=58.313774
+UPDATE 132100/221790 epoch=9 loss=65.523193
+UPDATE 132200/221790 epoch=9 loss=55.943741
+UPDATE 132300/221790 epoch=9 loss=67.896606
+UPDATE 132400/221790 epoch=9 loss=55.733810
+UPDATE 132500/221790 epoch=9 loss=54.874489
+UPDATE 132600/221790 epoch=9 loss=60.456841
+UPDATE 132700/221790 epoch=9 loss=57.583748
+UPDATE 132800/221790 epoch=9 loss=60.366367
+UPDATE 132900/221790 epoch=9 loss=55.262402
+UPDATE 133000/221790 epoch=9 loss=51.323746
+EPOCH 9/15 complete
+UPDATE 133100/221790 epoch=10 loss=55.774597
+UPDATE 133200/221790 epoch=10 loss=48.811562
+UPDATE 133300/221790 epoch=10 loss=57.557823
+UPDATE 133400/221790 epoch=10 loss=58.214478
+UPDATE 133500/221790 epoch=10 loss=52.105186
+UPDATE 133600/221790 epoch=10 loss=50.703407
+UPDATE 133700/221790 epoch=10 loss=53.183830
+UPDATE 133800/221790 epoch=10 loss=52.930939
+UPDATE 133900/221790 epoch=10 loss=60.321003
+UPDATE 134000/221790 epoch=10 loss=54.767479
+UPDATE 134100/221790 epoch=10 loss=60.091476
+UPDATE 134200/221790 epoch=10 loss=56.836212
+UPDATE 134300/221790 epoch=10 loss=53.048134
+UPDATE 134400/221790 epoch=10 loss=49.899872
+UPDATE 134500/221790 epoch=10 loss=55.590656
+UPDATE 134600/221790 epoch=10 loss=54.798691
+UPDATE 134700/221790 epoch=10 loss=59.003551
+UPDATE 134800/221790 epoch=10 loss=54.238461
+UPDATE 134900/221790 epoch=10 loss=57.053482
+UPDATE 135000/221790 epoch=10 loss=49.211964
+UPDATE 135100/221790 epoch=10 loss=56.270321
+UPDATE 135200/221790 epoch=10 loss=55.364685
+UPDATE 135300/221790 epoch=10 loss=55.387466
+UPDATE 135400/221790 epoch=10 loss=52.517673
+UPDATE 135500/221790 epoch=10 loss=57.582344
+UPDATE 135600/221790 epoch=10 loss=60.131638
+UPDATE 135700/221790 epoch=10 loss=57.458519
+UPDATE 135800/221790 epoch=10 loss=59.082001
+UPDATE 135900/221790 epoch=10 loss=57.330009
+UPDATE 136000/221790 epoch=10 loss=45.666901
+UPDATE 136100/221790 epoch=10 loss=59.899010
+UPDATE 136200/221790 epoch=10 loss=55.035202
+UPDATE 136300/221790 epoch=10 loss=57.203392
+UPDATE 136400/221790 epoch=10 loss=55.349182
+UPDATE 136500/221790 epoch=10 loss=58.087296
+UPDATE 136600/221790 epoch=10 loss=55.298943
+UPDATE 136700/221790 epoch=10 loss=56.530891
+UPDATE 136800/221790 epoch=10 loss=55.445442
+UPDATE 136900/221790 epoch=10 loss=54.422058
+UPDATE 137000/221790 epoch=10 loss=63.985577
+UPDATE 137100/221790 epoch=10 loss=49.652924
+UPDATE 137200/221790 epoch=10 loss=54.428112
+UPDATE 137300/221790 epoch=10 loss=53.940681
+UPDATE 137400/221790 epoch=10 loss=55.022747
+UPDATE 137500/221790 epoch=10 loss=58.464241
+UPDATE 137600/221790 epoch=10 loss=57.120350
+UPDATE 137700/221790 epoch=10 loss=49.763702
+UPDATE 137800/221790 epoch=10 loss=54.800995
+UPDATE 137900/221790 epoch=10 loss=53.915741
+UPDATE 138000/221790 epoch=10 loss=60.126938
+UPDATE 138100/221790 epoch=10 loss=54.938141
+UPDATE 138200/221790 epoch=10 loss=56.893906
+UPDATE 138300/221790 epoch=10 loss=52.320293
+UPDATE 138400/221790 epoch=10 loss=60.824463
+UPDATE 138500/221790 epoch=10 loss=52.469383
+UPDATE 138600/221790 epoch=10 loss=55.810837
+UPDATE 138700/221790 epoch=10 loss=54.811646
+UPDATE 138800/221790 epoch=10 loss=54.181755
+UPDATE 138900/221790 epoch=10 loss=53.280525
+UPDATE 139000/221790 epoch=10 loss=55.001785
+UPDATE 139100/221790 epoch=10 loss=52.968906
+UPDATE 139200/221790 epoch=10 loss=59.692036
+UPDATE 139300/221790 epoch=10 loss=55.144218
+UPDATE 139400/221790 epoch=10 loss=61.966309
+UPDATE 139500/221790 epoch=10 loss=54.166939
+UPDATE 139600/221790 epoch=10 loss=55.380245
+UPDATE 139700/221790 epoch=10 loss=53.723167
+UPDATE 139800/221790 epoch=10 loss=50.561058
+UPDATE 139900/221790 epoch=10 loss=64.792480
+UPDATE 140000/221790 epoch=10 loss=59.034534
+UPDATE 140100/221790 epoch=10 loss=61.422165
+UPDATE 140200/221790 epoch=10 loss=53.412201
+UPDATE 140300/221790 epoch=10 loss=61.144836
+UPDATE 140400/221790 epoch=10 loss=53.224106
+UPDATE 140500/221790 epoch=10 loss=63.166306
+UPDATE 140600/221790 epoch=10 loss=54.699150
+UPDATE 140700/221790 epoch=10 loss=50.733131
+UPDATE 140800/221790 epoch=10 loss=54.417580
+UPDATE 140900/221790 epoch=10 loss=56.740746
+UPDATE 141000/221790 epoch=10 loss=57.610851
+UPDATE 141100/221790 epoch=10 loss=54.779156
+UPDATE 141200/221790 epoch=10 loss=54.002029
+UPDATE 141300/221790 epoch=10 loss=58.692009
+UPDATE 141400/221790 epoch=10 loss=54.523918
+UPDATE 141500/221790 epoch=10 loss=57.190456
+UPDATE 141600/221790 epoch=10 loss=56.306129
+UPDATE 141700/221790 epoch=10 loss=59.727516
+UPDATE 141800/221790 epoch=10 loss=57.339699
+UPDATE 141900/221790 epoch=10 loss=47.791107
+UPDATE 142000/221790 epoch=10 loss=55.282578
+UPDATE 142100/221790 epoch=10 loss=60.567780
+UPDATE 142200/221790 epoch=10 loss=53.625252
+UPDATE 142300/221790 epoch=10 loss=59.258183
+UPDATE 142400/221790 epoch=10 loss=54.593697
+UPDATE 142500/221790 epoch=10 loss=56.623497
+UPDATE 142600/221790 epoch=10 loss=49.572395
+UPDATE 142700/221790 epoch=10 loss=61.464859
+UPDATE 142800/221790 epoch=10 loss=53.862793
+UPDATE 142900/221790 epoch=10 loss=55.189930
+UPDATE 143000/221790 epoch=10 loss=59.703003
+UPDATE 143100/221790 epoch=10 loss=57.980106
+UPDATE 143200/221790 epoch=10 loss=61.824711
+UPDATE 143300/221790 epoch=10 loss=51.306168
+UPDATE 143400/221790 epoch=10 loss=62.581764
+UPDATE 143500/221790 epoch=10 loss=59.658569
+UPDATE 143600/221790 epoch=10 loss=60.769440
+UPDATE 143700/221790 epoch=10 loss=54.268265
+UPDATE 143800/221790 epoch=10 loss=48.286503
+UPDATE 143900/221790 epoch=10 loss=56.041306
+UPDATE 144000/221790 epoch=10 loss=52.434479
+UPDATE 144100/221790 epoch=10 loss=60.830658
+UPDATE 144200/221790 epoch=10 loss=58.619675
+UPDATE 144300/221790 epoch=10 loss=48.392036
+UPDATE 144400/221790 epoch=10 loss=54.202381
+UPDATE 144500/221790 epoch=10 loss=57.988129
+UPDATE 144600/221790 epoch=10 loss=58.915596
+UPDATE 144700/221790 epoch=10 loss=52.210495
+UPDATE 144800/221790 epoch=10 loss=58.128521
+UPDATE 144900/221790 epoch=10 loss=63.876301
+UPDATE 145000/221790 epoch=10 loss=56.798115
+UPDATE 145100/221790 epoch=10 loss=53.884598
+UPDATE 145200/221790 epoch=10 loss=57.460281
+UPDATE 145300/221790 epoch=10 loss=57.630558
+UPDATE 145400/221790 epoch=10 loss=52.426662
+UPDATE 145500/221790 epoch=10 loss=52.490700
+UPDATE 145600/221790 epoch=10 loss=54.217003
+UPDATE 145700/221790 epoch=10 loss=55.568375
+UPDATE 145800/221790 epoch=10 loss=64.421249
+UPDATE 145900/221790 epoch=10 loss=61.744423
+UPDATE 146000/221790 epoch=10 loss=58.510891
+UPDATE 146100/221790 epoch=10 loss=55.735573
+UPDATE 146200/221790 epoch=10 loss=63.209034
+UPDATE 146300/221790 epoch=10 loss=56.635670
+UPDATE 146400/221790 epoch=10 loss=54.906120
+UPDATE 146500/221790 epoch=10 loss=49.357502
+UPDATE 146600/221790 epoch=10 loss=54.680695
+UPDATE 146700/221790 epoch=10 loss=51.951900
+UPDATE 146800/221790 epoch=10 loss=52.963585
+UPDATE 146900/221790 epoch=10 loss=47.964867
+UPDATE 147000/221790 epoch=10 loss=61.832226
+UPDATE 147100/221790 epoch=10 loss=51.746002
+UPDATE 147200/221790 epoch=10 loss=51.314106
+UPDATE 147300/221790 epoch=10 loss=57.812885
+UPDATE 147400/221790 epoch=10 loss=56.628418
+UPDATE 147500/221790 epoch=10 loss=54.570946
+UPDATE 147600/221790 epoch=10 loss=56.570011
+UPDATE 147700/221790 epoch=10 loss=48.349270
+UPDATE 147800/221790 epoch=10 loss=53.106617
+EPOCH 10/15 complete
+UPDATE 147900/221790 epoch=11 loss=55.345177
+UPDATE 148000/221790 epoch=11 loss=53.808483
+UPDATE 148100/221790 epoch=11 loss=52.220837
+UPDATE 148200/221790 epoch=11 loss=46.695057
+UPDATE 148300/221790 epoch=11 loss=58.384384
+UPDATE 148400/221790 epoch=11 loss=48.914440
+UPDATE 148500/221790 epoch=11 loss=50.993576
+UPDATE 148600/221790 epoch=11 loss=55.104851
+UPDATE 148700/221790 epoch=11 loss=53.469864
+UPDATE 148800/221790 epoch=11 loss=51.884392
+UPDATE 148900/221790 epoch=11 loss=56.101196
+UPDATE 149000/221790 epoch=11 loss=58.047974
+UPDATE 149100/221790 epoch=11 loss=53.704445
+UPDATE 149200/221790 epoch=11 loss=59.548664
+UPDATE 149300/221790 epoch=11 loss=53.842995
+UPDATE 149400/221790 epoch=11 loss=56.468750
+UPDATE 149500/221790 epoch=11 loss=51.975609
+UPDATE 149600/221790 epoch=11 loss=51.233589
+UPDATE 149700/221790 epoch=11 loss=48.164688
+UPDATE 149800/221790 epoch=11 loss=53.811928
+UPDATE 149900/221790 epoch=11 loss=50.811264
+UPDATE 150000/221790 epoch=11 loss=50.173992
+UPDATE 150100/221790 epoch=11 loss=55.934509
+UPDATE 150200/221790 epoch=11 loss=53.551243
+UPDATE 150300/221790 epoch=11 loss=50.126083
+UPDATE 150400/221790 epoch=11 loss=54.326012
+UPDATE 150500/221790 epoch=11 loss=48.359642
+UPDATE 150600/221790 epoch=11 loss=54.254303
+UPDATE 150700/221790 epoch=11 loss=52.485123
+UPDATE 150800/221790 epoch=11 loss=55.716133
+UPDATE 150900/221790 epoch=11 loss=51.958881
+UPDATE 151000/221790 epoch=11 loss=58.269756
+UPDATE 151100/221790 epoch=11 loss=59.718262
+UPDATE 151200/221790 epoch=11 loss=48.474609
+UPDATE 151300/221790 epoch=11 loss=53.519699
+UPDATE 151400/221790 epoch=11 loss=47.700359
+UPDATE 151500/221790 epoch=11 loss=53.401215
+UPDATE 151600/221790 epoch=11 loss=53.078117
+UPDATE 151700/221790 epoch=11 loss=52.084923
+UPDATE 151800/221790 epoch=11 loss=49.806892
+UPDATE 151900/221790 epoch=11 loss=59.567352
+UPDATE 152000/221790 epoch=11 loss=50.255795
+UPDATE 152100/221790 epoch=11 loss=46.737167
+UPDATE 152200/221790 epoch=11 loss=53.305431
+UPDATE 152300/221790 epoch=11 loss=52.251644
+UPDATE 152400/221790 epoch=11 loss=49.723686
+UPDATE 152500/221790 epoch=11 loss=49.939835
+UPDATE 152600/221790 epoch=11 loss=54.349838
+UPDATE 152700/221790 epoch=11 loss=60.760529
+UPDATE 152800/221790 epoch=11 loss=63.487015
+UPDATE 152900/221790 epoch=11 loss=56.958370
+UPDATE 153000/221790 epoch=11 loss=52.122070
+UPDATE 153100/221790 epoch=11 loss=52.393852
+UPDATE 153200/221790 epoch=11 loss=56.181732
+UPDATE 153300/221790 epoch=11 loss=56.154987
+UPDATE 153400/221790 epoch=11 loss=47.741600
+UPDATE 153500/221790 epoch=11 loss=51.187805
+UPDATE 153600/221790 epoch=11 loss=50.139996
+UPDATE 153700/221790 epoch=11 loss=54.345703
+UPDATE 153800/221790 epoch=11 loss=53.082729
+UPDATE 153900/221790 epoch=11 loss=51.934128
+UPDATE 154000/221790 epoch=11 loss=44.876198
+UPDATE 154100/221790 epoch=11 loss=55.570282
+UPDATE 154200/221790 epoch=11 loss=48.690353
+UPDATE 154300/221790 epoch=11 loss=59.045361
+UPDATE 154400/221790 epoch=11 loss=58.182709
+UPDATE 154500/221790 epoch=11 loss=65.374931
+UPDATE 154600/221790 epoch=11 loss=46.689407
+UPDATE 154700/221790 epoch=11 loss=51.984863
+UPDATE 154800/221790 epoch=11 loss=47.688126
+UPDATE 154900/221790 epoch=11 loss=57.890945
+UPDATE 155000/221790 epoch=11 loss=58.766518
+UPDATE 155100/221790 epoch=11 loss=50.565269
+UPDATE 155200/221790 epoch=11 loss=44.863415
+UPDATE 155300/221790 epoch=11 loss=52.490707
+UPDATE 155400/221790 epoch=11 loss=54.814102
+UPDATE 155500/221790 epoch=11 loss=55.050232
+UPDATE 155600/221790 epoch=11 loss=54.932301
+UPDATE 155700/221790 epoch=11 loss=60.448967
+UPDATE 155800/221790 epoch=11 loss=49.047798
+UPDATE 155900/221790 epoch=11 loss=52.746254
+UPDATE 156000/221790 epoch=11 loss=54.761372
+UPDATE 156100/221790 epoch=11 loss=55.109657
+UPDATE 156200/221790 epoch=11 loss=53.177433
+UPDATE 156300/221790 epoch=11 loss=47.062729
+UPDATE 156400/221790 epoch=11 loss=47.858200
+UPDATE 156500/221790 epoch=11 loss=60.060806
+UPDATE 156600/221790 epoch=11 loss=62.257290
+UPDATE 156700/221790 epoch=11 loss=56.844643
+UPDATE 156800/221790 epoch=11 loss=51.982162
+UPDATE 156900/221790 epoch=11 loss=54.057201
+UPDATE 157000/221790 epoch=11 loss=51.807484
+UPDATE 157100/221790 epoch=11 loss=53.536873
+UPDATE 157200/221790 epoch=11 loss=48.685127
+UPDATE 157300/221790 epoch=11 loss=52.879509
+UPDATE 157400/221790 epoch=11 loss=50.860352
+UPDATE 157500/221790 epoch=11 loss=46.485588
+UPDATE 157600/221790 epoch=11 loss=54.294971
+UPDATE 157700/221790 epoch=11 loss=53.494690
+UPDATE 157800/221790 epoch=11 loss=46.558014
+UPDATE 157900/221790 epoch=11 loss=49.974915
+UPDATE 158000/221790 epoch=11 loss=57.460907
+UPDATE 158100/221790 epoch=11 loss=57.783684
+UPDATE 158200/221790 epoch=11 loss=50.967316
+UPDATE 158300/221790 epoch=11 loss=52.960686
+UPDATE 158400/221790 epoch=11 loss=55.318909
+UPDATE 158500/221790 epoch=11 loss=61.772835
+UPDATE 158600/221790 epoch=11 loss=56.814293
+UPDATE 158700/221790 epoch=11 loss=51.920464
+UPDATE 158800/221790 epoch=11 loss=57.483749
+UPDATE 158900/221790 epoch=11 loss=55.715279
+UPDATE 159000/221790 epoch=11 loss=56.433975
+UPDATE 159100/221790 epoch=11 loss=47.066055
+UPDATE 159200/221790 epoch=11 loss=51.987709
+UPDATE 159300/221790 epoch=11 loss=50.202774
+UPDATE 159400/221790 epoch=11 loss=51.375465
+UPDATE 159500/221790 epoch=11 loss=50.264511
+UPDATE 159600/221790 epoch=11 loss=51.965569
+UPDATE 159700/221790 epoch=11 loss=51.349518
+UPDATE 159800/221790 epoch=11 loss=47.188828
+UPDATE 159900/221790 epoch=11 loss=49.217171
+UPDATE 160000/221790 epoch=11 loss=53.847092
+UPDATE 160100/221790 epoch=11 loss=49.854046
+UPDATE 160200/221790 epoch=11 loss=54.543148
+UPDATE 160300/221790 epoch=11 loss=56.128471
+UPDATE 160400/221790 epoch=11 loss=52.158691
+UPDATE 160500/221790 epoch=11 loss=60.502106
+UPDATE 160600/221790 epoch=11 loss=50.933777
+UPDATE 160700/221790 epoch=11 loss=55.865921
+UPDATE 160800/221790 epoch=11 loss=55.899990
+UPDATE 160900/221790 epoch=11 loss=59.686611
+UPDATE 161000/221790 epoch=11 loss=44.907654
+UPDATE 161100/221790 epoch=11 loss=58.126038
+UPDATE 161200/221790 epoch=11 loss=62.098225
+UPDATE 161300/221790 epoch=11 loss=42.997818
+UPDATE 161400/221790 epoch=11 loss=51.003502
+UPDATE 161500/221790 epoch=11 loss=57.763485
+UPDATE 161600/221790 epoch=11 loss=56.967548
+UPDATE 161700/221790 epoch=11 loss=57.799835
+UPDATE 161800/221790 epoch=11 loss=58.291985
+UPDATE 161900/221790 epoch=11 loss=54.028725
+UPDATE 162000/221790 epoch=11 loss=51.768654
+UPDATE 162100/221790 epoch=11 loss=54.082287
+UPDATE 162200/221790 epoch=11 loss=54.733223
+UPDATE 162300/221790 epoch=11 loss=48.694798
+UPDATE 162400/221790 epoch=11 loss=52.552940
+UPDATE 162500/221790 epoch=11 loss=59.117859
+UPDATE 162600/221790 epoch=11 loss=57.760124
+EPOCH 11/15 complete
+UPDATE 162700/221790 epoch=12 loss=61.132378
+UPDATE 162800/221790 epoch=12 loss=57.068199
+UPDATE 162900/221790 epoch=12 loss=52.026131
+UPDATE 163000/221790 epoch=12 loss=46.715755
+UPDATE 163100/221790 epoch=12 loss=53.975403
+UPDATE 163200/221790 epoch=12 loss=49.730118
+UPDATE 163300/221790 epoch=12 loss=51.632332
+UPDATE 163400/221790 epoch=12 loss=51.904709
+UPDATE 163500/221790 epoch=12 loss=59.324684
+UPDATE 163600/221790 epoch=12 loss=44.065193
+UPDATE 163700/221790 epoch=12 loss=55.841156
+UPDATE 163800/221790 epoch=12 loss=46.904205
+UPDATE 163900/221790 epoch=12 loss=46.753838
+UPDATE 164000/221790 epoch=12 loss=48.248032
+UPDATE 164100/221790 epoch=12 loss=52.520397
+UPDATE 164200/221790 epoch=12 loss=47.130486
+UPDATE 164300/221790 epoch=12 loss=54.425232
+UPDATE 164400/221790 epoch=12 loss=45.513580
+UPDATE 164500/221790 epoch=12 loss=51.704826
+UPDATE 164600/221790 epoch=12 loss=55.662704
+UPDATE 164700/221790 epoch=12 loss=51.834118
+UPDATE 164800/221790 epoch=12 loss=46.429790
+UPDATE 164900/221790 epoch=12 loss=47.383812
+UPDATE 165000/221790 epoch=12 loss=45.386780
+UPDATE 165100/221790 epoch=12 loss=47.506935
+UPDATE 165200/221790 epoch=12 loss=52.355507
+UPDATE 165300/221790 epoch=12 loss=50.574905
+UPDATE 165400/221790 epoch=12 loss=54.260086
+UPDATE 165500/221790 epoch=12 loss=45.840515
+UPDATE 165600/221790 epoch=12 loss=57.655994
+UPDATE 165700/221790 epoch=12 loss=48.766853
+UPDATE 165800/221790 epoch=12 loss=50.168236
+UPDATE 165900/221790 epoch=12 loss=52.252510
+UPDATE 166000/221790 epoch=12 loss=52.359692
+UPDATE 166100/221790 epoch=12 loss=54.865372
+UPDATE 166200/221790 epoch=12 loss=60.256996
+UPDATE 166300/221790 epoch=12 loss=51.809563
+UPDATE 166400/221790 epoch=12 loss=53.938858
+UPDATE 166500/221790 epoch=12 loss=48.528675
+UPDATE 166600/221790 epoch=12 loss=51.633179
+UPDATE 166700/221790 epoch=12 loss=55.590042
+UPDATE 166800/221790 epoch=12 loss=46.250008
+UPDATE 166900/221790 epoch=12 loss=45.504997
+UPDATE 167000/221790 epoch=12 loss=57.829575
+UPDATE 167100/221790 epoch=12 loss=44.759552
+UPDATE 167200/221790 epoch=12 loss=46.849670
+UPDATE 167300/221790 epoch=12 loss=48.337734
+UPDATE 167400/221790 epoch=12 loss=52.373924
+UPDATE 167500/221790 epoch=12 loss=45.971958
+UPDATE 167600/221790 epoch=12 loss=44.437542
+UPDATE 167700/221790 epoch=12 loss=59.880470
+UPDATE 167800/221790 epoch=12 loss=46.842857
+UPDATE 167900/221790 epoch=12 loss=40.193630
+UPDATE 168000/221790 epoch=12 loss=51.427879
+UPDATE 168100/221790 epoch=12 loss=44.777336
+UPDATE 168200/221790 epoch=12 loss=53.066700
+UPDATE 168300/221790 epoch=12 loss=49.173412
+UPDATE 168400/221790 epoch=12 loss=41.471054
+UPDATE 168500/221790 epoch=12 loss=45.375538
+UPDATE 168600/221790 epoch=12 loss=56.415359
+UPDATE 168700/221790 epoch=12 loss=44.313293
+UPDATE 168800/221790 epoch=12 loss=47.320015
+UPDATE 168900/221790 epoch=12 loss=44.672276
+UPDATE 169000/221790 epoch=12 loss=46.710793
+UPDATE 169100/221790 epoch=12 loss=51.884811
+UPDATE 169200/221790 epoch=12 loss=56.356743
+UPDATE 169300/221790 epoch=12 loss=48.337826
+UPDATE 169400/221790 epoch=12 loss=45.201500
+UPDATE 169500/221790 epoch=12 loss=48.059563
+UPDATE 169600/221790 epoch=12 loss=54.460815
+UPDATE 169700/221790 epoch=12 loss=45.636215
+UPDATE 169800/221790 epoch=12 loss=57.549294
+UPDATE 169900/221790 epoch=12 loss=49.992188
+UPDATE 170000/221790 epoch=12 loss=51.955505
+UPDATE 170100/221790 epoch=12 loss=49.111748
+UPDATE 170200/221790 epoch=12 loss=49.974754
+UPDATE 170300/221790 epoch=12 loss=48.789753
+UPDATE 170400/221790 epoch=12 loss=50.339355
+UPDATE 170500/221790 epoch=12 loss=46.830330
+UPDATE 170600/221790 epoch=12 loss=45.747986
+UPDATE 170700/221790 epoch=12 loss=50.784168
+UPDATE 170800/221790 epoch=12 loss=50.811905
+UPDATE 170900/221790 epoch=12 loss=53.075363
+UPDATE 171000/221790 epoch=12 loss=44.950638
+UPDATE 171100/221790 epoch=12 loss=54.241688
+UPDATE 171200/221790 epoch=12 loss=48.357262
+UPDATE 171300/221790 epoch=12 loss=47.525707
+UPDATE 171400/221790 epoch=12 loss=44.279182
+UPDATE 171500/221790 epoch=12 loss=51.711952
+UPDATE 171600/221790 epoch=12 loss=48.090599
+UPDATE 171700/221790 epoch=12 loss=49.504589
+UPDATE 171800/221790 epoch=12 loss=48.175156
+UPDATE 171900/221790 epoch=12 loss=46.702888
+UPDATE 172000/221790 epoch=12 loss=50.961884
+UPDATE 172100/221790 epoch=12 loss=48.623978
+UPDATE 172200/221790 epoch=12 loss=50.129105
+UPDATE 172300/221790 epoch=12 loss=61.582855
+UPDATE 172400/221790 epoch=12 loss=49.674088
+UPDATE 172500/221790 epoch=12 loss=48.797329
+UPDATE 172600/221790 epoch=12 loss=52.173904
+UPDATE 172700/221790 epoch=12 loss=48.753601
+UPDATE 172800/221790 epoch=12 loss=59.232964
+UPDATE 172900/221790 epoch=12 loss=49.095604
+UPDATE 173000/221790 epoch=12 loss=48.248863
+UPDATE 173100/221790 epoch=12 loss=51.943787
+UPDATE 173200/221790 epoch=12 loss=65.469681
+UPDATE 173300/221790 epoch=12 loss=47.737625
+UPDATE 173400/221790 epoch=12 loss=48.201332
+UPDATE 173500/221790 epoch=12 loss=54.135513
+UPDATE 173600/221790 epoch=12 loss=51.851551
+UPDATE 173700/221790 epoch=12 loss=46.682617
+UPDATE 173800/221790 epoch=12 loss=55.673935
+UPDATE 173900/221790 epoch=12 loss=47.748005
+UPDATE 174000/221790 epoch=12 loss=46.019070
+UPDATE 174100/221790 epoch=12 loss=53.104279
+UPDATE 174200/221790 epoch=12 loss=55.925449
+UPDATE 174300/221790 epoch=12 loss=44.447914
+UPDATE 174400/221790 epoch=12 loss=47.822769
+UPDATE 174500/221790 epoch=12 loss=47.473419
+UPDATE 174600/221790 epoch=12 loss=46.229401
+UPDATE 174700/221790 epoch=12 loss=52.292389
+UPDATE 174800/221790 epoch=12 loss=51.175972
+UPDATE 174900/221790 epoch=12 loss=54.952515
+UPDATE 175000/221790 epoch=12 loss=45.291008
+UPDATE 175100/221790 epoch=12 loss=53.867489
+UPDATE 175200/221790 epoch=12 loss=54.691235
+UPDATE 175300/221790 epoch=12 loss=48.634209
+UPDATE 175400/221790 epoch=12 loss=49.383850
+UPDATE 175500/221790 epoch=12 loss=42.679039
+UPDATE 175600/221790 epoch=12 loss=51.208675
+UPDATE 175700/221790 epoch=12 loss=50.314621
+UPDATE 175800/221790 epoch=12 loss=49.068062
+UPDATE 175900/221790 epoch=12 loss=51.328957
+UPDATE 176000/221790 epoch=12 loss=49.037315
+UPDATE 176100/221790 epoch=12 loss=48.585205
+UPDATE 176200/221790 epoch=12 loss=49.988068
+UPDATE 176300/221790 epoch=12 loss=47.713318
+UPDATE 176400/221790 epoch=12 loss=52.965401
+UPDATE 176500/221790 epoch=12 loss=57.722908
+UPDATE 176600/221790 epoch=12 loss=48.058792
+UPDATE 176700/221790 epoch=12 loss=52.847282
+UPDATE 176800/221790 epoch=12 loss=55.643059
+UPDATE 176900/221790 epoch=12 loss=52.757290
+UPDATE 177000/221790 epoch=12 loss=49.118977
+UPDATE 177100/221790 epoch=12 loss=50.525028
+UPDATE 177200/221790 epoch=12 loss=55.121002
+UPDATE 177300/221790 epoch=12 loss=46.393585
+UPDATE 177400/221790 epoch=12 loss=49.084915
+EPOCH 12/15 complete
+UPDATE 177500/221790 epoch=13 loss=47.374741
+UPDATE 177600/221790 epoch=13 loss=48.783241
+UPDATE 177700/221790 epoch=13 loss=47.705788
+UPDATE 177800/221790 epoch=13 loss=50.909760
+UPDATE 177900/221790 epoch=13 loss=52.018562
+UPDATE 178000/221790 epoch=13 loss=44.156494
+UPDATE 178100/221790 epoch=13 loss=43.570129
+UPDATE 178200/221790 epoch=13 loss=53.007339
+UPDATE 178300/221790 epoch=13 loss=51.446766
+UPDATE 178400/221790 epoch=13 loss=50.615330
+UPDATE 178500/221790 epoch=13 loss=50.205528
+UPDATE 178600/221790 epoch=13 loss=46.748409
+UPDATE 178700/221790 epoch=13 loss=40.888485
+UPDATE 178800/221790 epoch=13 loss=39.995651
+UPDATE 178900/221790 epoch=13 loss=42.654770
+UPDATE 179000/221790 epoch=13 loss=47.087578
+UPDATE 179100/221790 epoch=13 loss=47.889801
+UPDATE 179200/221790 epoch=13 loss=43.454773
+UPDATE 179300/221790 epoch=13 loss=39.178932
+UPDATE 179400/221790 epoch=13 loss=43.799374
+UPDATE 179500/221790 epoch=13 loss=44.697762
+UPDATE 179600/221790 epoch=13 loss=49.539600
+UPDATE 179700/221790 epoch=13 loss=40.411491
+UPDATE 179800/221790 epoch=13 loss=44.278259
+UPDATE 179900/221790 epoch=13 loss=47.761459
+UPDATE 180000/221790 epoch=13 loss=40.425632
+UPDATE 180100/221790 epoch=13 loss=45.620255
+UPDATE 180200/221790 epoch=13 loss=45.648239
+UPDATE 180300/221790 epoch=13 loss=56.523773
+UPDATE 180400/221790 epoch=13 loss=43.269604
+UPDATE 180500/221790 epoch=13 loss=44.988861
+UPDATE 180600/221790 epoch=13 loss=46.326591
+UPDATE 180700/221790 epoch=13 loss=40.992245
+UPDATE 180800/221790 epoch=13 loss=52.504623
+UPDATE 180900/221790 epoch=13 loss=47.000587
+UPDATE 181000/221790 epoch=13 loss=55.133385
+UPDATE 181100/221790 epoch=13 loss=52.497131
+UPDATE 181200/221790 epoch=13 loss=46.500839
+UPDATE 181300/221790 epoch=13 loss=48.907532
+UPDATE 181400/221790 epoch=13 loss=40.588936
+UPDATE 181500/221790 epoch=13 loss=50.716400
+UPDATE 181600/221790 epoch=13 loss=46.143101
+UPDATE 181700/221790 epoch=13 loss=35.827831
+UPDATE 181800/221790 epoch=13 loss=46.838570
+UPDATE 181900/221790 epoch=13 loss=43.253571
+UPDATE 182000/221790 epoch=13 loss=40.655495
+UPDATE 182100/221790 epoch=13 loss=39.768379
+UPDATE 182200/221790 epoch=13 loss=53.427540
+UPDATE 182300/221790 epoch=13 loss=47.221298
+UPDATE 182400/221790 epoch=13 loss=50.363625
+UPDATE 182500/221790 epoch=13 loss=43.818977
+UPDATE 182600/221790 epoch=13 loss=38.320919
+UPDATE 182700/221790 epoch=13 loss=37.679764
+UPDATE 182800/221790 epoch=13 loss=42.426735
+UPDATE 182900/221790 epoch=13 loss=45.033909
+UPDATE 183000/221790 epoch=13 loss=42.138466
+UPDATE 183100/221790 epoch=13 loss=44.965878
+UPDATE 183200/221790 epoch=13 loss=42.202499
+UPDATE 183300/221790 epoch=13 loss=42.261566
+UPDATE 183400/221790 epoch=13 loss=47.072643
+UPDATE 183500/221790 epoch=13 loss=43.753815
+UPDATE 183600/221790 epoch=13 loss=50.063736
+UPDATE 183700/221790 epoch=13 loss=39.641373
+UPDATE 183800/221790 epoch=13 loss=52.241699
+UPDATE 183900/221790 epoch=13 loss=45.270699
+UPDATE 184000/221790 epoch=13 loss=50.267998
+UPDATE 184100/221790 epoch=13 loss=48.027538
+UPDATE 184200/221790 epoch=13 loss=54.045013
+UPDATE 184300/221790 epoch=13 loss=48.197762
+UPDATE 184400/221790 epoch=13 loss=45.488258
+UPDATE 184500/221790 epoch=13 loss=40.353294
+UPDATE 184600/221790 epoch=13 loss=39.520878
+UPDATE 184700/221790 epoch=13 loss=48.780182
+UPDATE 184800/221790 epoch=13 loss=52.535004
+UPDATE 184900/221790 epoch=13 loss=51.041771
+UPDATE 185000/221790 epoch=13 loss=44.564926
+UPDATE 185100/221790 epoch=13 loss=50.510891
+UPDATE 185200/221790 epoch=13 loss=42.081024
+UPDATE 185300/221790 epoch=13 loss=47.866722
+UPDATE 185400/221790 epoch=13 loss=47.063919
+UPDATE 185500/221790 epoch=13 loss=45.854645
+UPDATE 185600/221790 epoch=13 loss=49.802162
+UPDATE 185700/221790 epoch=13 loss=47.812943
+UPDATE 185800/221790 epoch=13 loss=42.138306
+UPDATE 185900/221790 epoch=13 loss=47.869858
+UPDATE 186000/221790 epoch=13 loss=48.089668
+UPDATE 186100/221790 epoch=13 loss=44.012119
+UPDATE 186200/221790 epoch=13 loss=47.567570
+UPDATE 186300/221790 epoch=13 loss=44.431587
+UPDATE 186400/221790 epoch=13 loss=40.983494
+UPDATE 186500/221790 epoch=13 loss=48.124733
+UPDATE 186600/221790 epoch=13 loss=51.105614
+UPDATE 186700/221790 epoch=13 loss=49.116837
+UPDATE 186800/221790 epoch=13 loss=43.496300
+UPDATE 186900/221790 epoch=13 loss=46.433350
+UPDATE 187000/221790 epoch=13 loss=48.403992
+UPDATE 187100/221790 epoch=13 loss=38.792130
+UPDATE 187200/221790 epoch=13 loss=50.065666
+UPDATE 187300/221790 epoch=13 loss=47.496605
+UPDATE 187400/221790 epoch=13 loss=47.510067
+UPDATE 187500/221790 epoch=13 loss=49.168079
+UPDATE 187600/221790 epoch=13 loss=49.964531
+UPDATE 187700/221790 epoch=13 loss=45.544800
+UPDATE 187800/221790 epoch=13 loss=47.756294
+UPDATE 187900/221790 epoch=13 loss=46.056648
+UPDATE 188000/221790 epoch=13 loss=50.444778
+UPDATE 188100/221790 epoch=13 loss=48.782104
+UPDATE 188200/221790 epoch=13 loss=47.992386
+UPDATE 188300/221790 epoch=13 loss=42.968254
+UPDATE 188400/221790 epoch=13 loss=49.402977
+UPDATE 188500/221790 epoch=13 loss=38.367577
+UPDATE 188600/221790 epoch=13 loss=49.524990
+UPDATE 188700/221790 epoch=13 loss=54.295502
+UPDATE 188800/221790 epoch=13 loss=41.555946
+UPDATE 188900/221790 epoch=13 loss=49.449448
+UPDATE 189000/221790 epoch=13 loss=43.597923
+UPDATE 189100/221790 epoch=13 loss=46.049026
+UPDATE 189200/221790 epoch=13 loss=50.792877
+UPDATE 189300/221790 epoch=13 loss=45.150291
+UPDATE 189400/221790 epoch=13 loss=42.376518
+UPDATE 189500/221790 epoch=13 loss=43.839676
+UPDATE 189600/221790 epoch=13 loss=41.277679
+UPDATE 189700/221790 epoch=13 loss=47.813675
+UPDATE 189800/221790 epoch=13 loss=47.495232
+UPDATE 189900/221790 epoch=13 loss=43.891907
+UPDATE 190000/221790 epoch=13 loss=49.036568
+UPDATE 190100/221790 epoch=13 loss=45.101418
+UPDATE 190200/221790 epoch=13 loss=46.940483
+UPDATE 190300/221790 epoch=13 loss=36.311569
+UPDATE 190400/221790 epoch=13 loss=44.205086
+UPDATE 190500/221790 epoch=13 loss=44.568375
+UPDATE 190600/221790 epoch=13 loss=47.073555
+UPDATE 190700/221790 epoch=13 loss=50.813560
+UPDATE 190800/221790 epoch=13 loss=43.041649
+UPDATE 190900/221790 epoch=13 loss=38.372265
+UPDATE 191000/221790 epoch=13 loss=42.042496
+UPDATE 191100/221790 epoch=13 loss=52.662231
+UPDATE 191200/221790 epoch=13 loss=42.605560
+UPDATE 191300/221790 epoch=13 loss=46.035332
+UPDATE 191400/221790 epoch=13 loss=52.852600
+UPDATE 191500/221790 epoch=13 loss=48.553963
+UPDATE 191600/221790 epoch=13 loss=45.007843
+UPDATE 191700/221790 epoch=13 loss=47.980804
+UPDATE 191800/221790 epoch=13 loss=40.601173
+UPDATE 191900/221790 epoch=13 loss=47.563301
+UPDATE 192000/221790 epoch=13 loss=49.852425
+UPDATE 192100/221790 epoch=13 loss=49.911854
+UPDATE 192200/221790 epoch=13 loss=48.856445
+EPOCH 13/15 complete
+UPDATE 192300/221790 epoch=14 loss=47.195129
+UPDATE 192400/221790 epoch=14 loss=42.765991
+UPDATE 192500/221790 epoch=14 loss=39.633568
+UPDATE 192600/221790 epoch=14 loss=37.877090
+UPDATE 192700/221790 epoch=14 loss=37.435501
+UPDATE 192800/221790 epoch=14 loss=50.304436
+UPDATE 192900/221790 epoch=14 loss=48.218079
+UPDATE 193000/221790 epoch=14 loss=44.972572
+UPDATE 193100/221790 epoch=14 loss=42.354439
+UPDATE 193200/221790 epoch=14 loss=44.638992
+UPDATE 193300/221790 epoch=14 loss=37.869740
+UPDATE 193400/221790 epoch=14 loss=41.577133
+UPDATE 193500/221790 epoch=14 loss=46.064751
+UPDATE 193600/221790 epoch=14 loss=45.133728
+UPDATE 193700/221790 epoch=14 loss=41.234894
+UPDATE 193800/221790 epoch=14 loss=41.380684
+UPDATE 193900/221790 epoch=14 loss=45.374741
+UPDATE 194000/221790 epoch=14 loss=38.106873
+UPDATE 194100/221790 epoch=14 loss=41.267944
+UPDATE 194200/221790 epoch=14 loss=50.052658
+UPDATE 194300/221790 epoch=14 loss=41.945366
+UPDATE 194400/221790 epoch=14 loss=38.244537
+UPDATE 194500/221790 epoch=14 loss=39.102863
+UPDATE 194600/221790 epoch=14 loss=45.436440
+UPDATE 194700/221790 epoch=14 loss=35.899075
+UPDATE 194800/221790 epoch=14 loss=45.373581
+UPDATE 194900/221790 epoch=14 loss=38.969337
+UPDATE 195000/221790 epoch=14 loss=39.468975
+UPDATE 195100/221790 epoch=14 loss=46.059166
+UPDATE 195200/221790 epoch=14 loss=42.158775
+UPDATE 195300/221790 epoch=14 loss=47.173843
+UPDATE 195400/221790 epoch=14 loss=40.059975
+UPDATE 195500/221790 epoch=14 loss=35.790344
+UPDATE 195600/221790 epoch=14 loss=37.098431
+UPDATE 195700/221790 epoch=14 loss=45.128792
+UPDATE 195800/221790 epoch=14 loss=38.601601
+UPDATE 195900/221790 epoch=14 loss=44.050980
+UPDATE 196000/221790 epoch=14 loss=40.436798
+UPDATE 196100/221790 epoch=14 loss=44.014641
+UPDATE 196200/221790 epoch=14 loss=37.162285
+UPDATE 196300/221790 epoch=14 loss=50.112278
+UPDATE 196400/221790 epoch=14 loss=38.166153
+UPDATE 196500/221790 epoch=14 loss=55.189346
+UPDATE 196600/221790 epoch=14 loss=37.698486
+UPDATE 196700/221790 epoch=14 loss=38.055298
+UPDATE 196800/221790 epoch=14 loss=42.139126
+UPDATE 196900/221790 epoch=14 loss=45.687744
+UPDATE 197000/221790 epoch=14 loss=42.260788
+UPDATE 197100/221790 epoch=14 loss=39.754219
+UPDATE 197200/221790 epoch=14 loss=42.994904
+UPDATE 197300/221790 epoch=14 loss=46.554657
+UPDATE 197400/221790 epoch=14 loss=47.668701
+UPDATE 197500/221790 epoch=14 loss=42.248871
+UPDATE 197600/221790 epoch=14 loss=48.122215
+UPDATE 197700/221790 epoch=14 loss=39.554810
+UPDATE 197800/221790 epoch=14 loss=43.305187
+UPDATE 197900/221790 epoch=14 loss=41.768517
+UPDATE 198000/221790 epoch=14 loss=45.756607
+UPDATE 198100/221790 epoch=14 loss=40.358849
+UPDATE 198200/221790 epoch=14 loss=43.891090
+UPDATE 198300/221790 epoch=14 loss=43.481216
+UPDATE 198400/221790 epoch=14 loss=37.773705
+UPDATE 198500/221790 epoch=14 loss=36.102730
+UPDATE 198600/221790 epoch=14 loss=39.577240
+UPDATE 198700/221790 epoch=14 loss=46.489609
+UPDATE 198800/221790 epoch=14 loss=42.733192
+UPDATE 198900/221790 epoch=14 loss=37.051575
+UPDATE 199000/221790 epoch=14 loss=44.141808
+UPDATE 199100/221790 epoch=14 loss=40.372421
+UPDATE 199200/221790 epoch=14 loss=57.550140
+UPDATE 199300/221790 epoch=14 loss=42.888287
+UPDATE 199400/221790 epoch=14 loss=44.980827
+UPDATE 199500/221790 epoch=14 loss=44.446899
+UPDATE 199600/221790 epoch=14 loss=45.484936
+UPDATE 199700/221790 epoch=14 loss=45.459419
+UPDATE 199800/221790 epoch=14 loss=45.111824
+UPDATE 199900/221790 epoch=14 loss=46.810516
+UPDATE 200000/221790 epoch=14 loss=43.556221
+UPDATE 200100/221790 epoch=14 loss=45.745159
+UPDATE 200200/221790 epoch=14 loss=41.643318
+UPDATE 200300/221790 epoch=14 loss=48.384155
+UPDATE 200400/221790 epoch=14 loss=42.652023
+UPDATE 200500/221790 epoch=14 loss=38.672638
+UPDATE 200600/221790 epoch=14 loss=47.059380
+UPDATE 200700/221790 epoch=14 loss=38.055744
+UPDATE 200800/221790 epoch=14 loss=47.193966
+UPDATE 200900/221790 epoch=14 loss=43.115173
+UPDATE 201000/221790 epoch=14 loss=40.132187
+UPDATE 201100/221790 epoch=14 loss=50.217144
+UPDATE 201200/221790 epoch=14 loss=31.514727
+UPDATE 201300/221790 epoch=14 loss=57.929962
+UPDATE 201400/221790 epoch=14 loss=38.016758
+UPDATE 201500/221790 epoch=14 loss=40.799461
+UPDATE 201600/221790 epoch=14 loss=40.652596
+UPDATE 201700/221790 epoch=14 loss=36.676865
+UPDATE 201800/221790 epoch=14 loss=37.941849
+UPDATE 201900/221790 epoch=14 loss=41.681194
+UPDATE 202000/221790 epoch=14 loss=43.902863
+UPDATE 202100/221790 epoch=14 loss=44.023949
+UPDATE 202200/221790 epoch=14 loss=43.027321
+UPDATE 202300/221790 epoch=14 loss=37.612171
+UPDATE 202400/221790 epoch=14 loss=39.023579
+UPDATE 202500/221790 epoch=14 loss=45.987175
+UPDATE 202600/221790 epoch=14 loss=38.412445
+UPDATE 202700/221790 epoch=14 loss=42.923599
+UPDATE 202800/221790 epoch=14 loss=34.876167
+UPDATE 202900/221790 epoch=14 loss=42.868927
+UPDATE 203000/221790 epoch=14 loss=41.782227
+UPDATE 203100/221790 epoch=14 loss=44.177498
+UPDATE 203200/221790 epoch=14 loss=38.725212
+UPDATE 203300/221790 epoch=14 loss=36.701828
+UPDATE 203400/221790 epoch=14 loss=39.481613
+UPDATE 203500/221790 epoch=14 loss=40.318031
+UPDATE 203600/221790 epoch=14 loss=39.088432
+UPDATE 203700/221790 epoch=14 loss=38.724174
+UPDATE 203800/221790 epoch=14 loss=47.706898
+UPDATE 203900/221790 epoch=14 loss=37.787605
+UPDATE 204000/221790 epoch=14 loss=43.979668
+UPDATE 204100/221790 epoch=14 loss=44.656204
+UPDATE 204200/221790 epoch=14 loss=41.355850
+UPDATE 204300/221790 epoch=14 loss=35.795933
+UPDATE 204400/221790 epoch=14 loss=41.375237
+UPDATE 204500/221790 epoch=14 loss=39.995888
+UPDATE 204600/221790 epoch=14 loss=45.021088
+UPDATE 204700/221790 epoch=14 loss=31.708715
+UPDATE 204800/221790 epoch=14 loss=47.897629
+UPDATE 204900/221790 epoch=14 loss=39.424095
+UPDATE 205000/221790 epoch=14 loss=42.161049
+UPDATE 205100/221790 epoch=14 loss=47.183464
+UPDATE 205200/221790 epoch=14 loss=43.188881
+UPDATE 205300/221790 epoch=14 loss=40.344330
+UPDATE 205400/221790 epoch=14 loss=46.462883
+UPDATE 205500/221790 epoch=14 loss=41.655769
+UPDATE 205600/221790 epoch=14 loss=39.086712
+UPDATE 205700/221790 epoch=14 loss=43.105145
+UPDATE 205800/221790 epoch=14 loss=45.662727
+UPDATE 205900/221790 epoch=14 loss=44.653416
+UPDATE 206000/221790 epoch=14 loss=46.601204
+UPDATE 206100/221790 epoch=14 loss=46.340622
+UPDATE 206200/221790 epoch=14 loss=41.388260
+UPDATE 206300/221790 epoch=14 loss=43.858154
+UPDATE 206400/221790 epoch=14 loss=38.896980
+UPDATE 206500/221790 epoch=14 loss=36.253403
+UPDATE 206600/221790 epoch=14 loss=37.243496
+UPDATE 206700/221790 epoch=14 loss=45.907368
+UPDATE 206800/221790 epoch=14 loss=41.457188
+UPDATE 206900/221790 epoch=14 loss=42.349800
+UPDATE 207000/221790 epoch=14 loss=38.153065
+EPOCH 14/15 complete
+UPDATE 207100/221790 epoch=15 loss=46.146957
+UPDATE 207200/221790 epoch=15 loss=38.179012
+UPDATE 207300/221790 epoch=15 loss=40.230675
+UPDATE 207400/221790 epoch=15 loss=34.891457
+UPDATE 207500/221790 epoch=15 loss=31.113003
+UPDATE 207600/221790 epoch=15 loss=41.874596
+UPDATE 207700/221790 epoch=15 loss=36.655678
+UPDATE 207800/221790 epoch=15 loss=34.127041
+UPDATE 207900/221790 epoch=15 loss=42.952663
+UPDATE 208000/221790 epoch=15 loss=38.563049
+UPDATE 208100/221790 epoch=15 loss=46.919159
+UPDATE 208200/221790 epoch=15 loss=39.762012
+UPDATE 208300/221790 epoch=15 loss=43.434860
+UPDATE 208400/221790 epoch=15 loss=37.486076
+UPDATE 208500/221790 epoch=15 loss=41.467438
+UPDATE 208600/221790 epoch=15 loss=40.117218
+UPDATE 208700/221790 epoch=15 loss=38.952320
+UPDATE 208800/221790 epoch=15 loss=33.446342
+UPDATE 208900/221790 epoch=15 loss=38.785175
+UPDATE 209000/221790 epoch=15 loss=37.546383
+UPDATE 209100/221790 epoch=15 loss=40.560684
+UPDATE 209200/221790 epoch=15 loss=37.534164
+UPDATE 209300/221790 epoch=15 loss=39.004997
+UPDATE 209400/221790 epoch=15 loss=37.491623
+UPDATE 209500/221790 epoch=15 loss=30.313557
+UPDATE 209600/221790 epoch=15 loss=47.761314
+UPDATE 209700/221790 epoch=15 loss=39.195358
+UPDATE 209800/221790 epoch=15 loss=41.140388
+UPDATE 209900/221790 epoch=15 loss=38.019089
+UPDATE 210000/221790 epoch=15 loss=37.087692
+UPDATE 210100/221790 epoch=15 loss=43.811634
+UPDATE 210200/221790 epoch=15 loss=36.687744
+UPDATE 210300/221790 epoch=15 loss=37.107151
+UPDATE 210400/221790 epoch=15 loss=40.088356
+UPDATE 210500/221790 epoch=15 loss=39.629436
+UPDATE 210600/221790 epoch=15 loss=43.013466
+UPDATE 210700/221790 epoch=15 loss=42.244152
+UPDATE 210800/221790 epoch=15 loss=41.947598
+UPDATE 210900/221790 epoch=15 loss=39.659409
+UPDATE 211000/221790 epoch=15 loss=35.455551
+UPDATE 211100/221790 epoch=15 loss=42.305676
+UPDATE 211200/221790 epoch=15 loss=36.436043
+UPDATE 211300/221790 epoch=15 loss=43.151466
+UPDATE 211400/221790 epoch=15 loss=42.798550
+UPDATE 211500/221790 epoch=15 loss=34.589874
+UPDATE 211600/221790 epoch=15 loss=40.649338
+UPDATE 211700/221790 epoch=15 loss=36.649170
+UPDATE 211800/221790 epoch=15 loss=40.580612
+UPDATE 211900/221790 epoch=15 loss=41.192429
+UPDATE 212000/221790 epoch=15 loss=33.129173
+UPDATE 212100/221790 epoch=15 loss=41.595467
+UPDATE 212200/221790 epoch=15 loss=30.193754
+UPDATE 212300/221790 epoch=15 loss=34.115284
+UPDATE 212400/221790 epoch=15 loss=34.381760
+UPDATE 212500/221790 epoch=15 loss=41.621147
+UPDATE 212600/221790 epoch=15 loss=43.951706
+UPDATE 212700/221790 epoch=15 loss=43.366333
+UPDATE 212800/221790 epoch=15 loss=41.252586
+UPDATE 212900/221790 epoch=15 loss=43.955338
+UPDATE 213000/221790 epoch=15 loss=37.155445
+UPDATE 213100/221790 epoch=15 loss=36.593246
+UPDATE 213200/221790 epoch=15 loss=39.240032
+UPDATE 213300/221790 epoch=15 loss=47.403191
+UPDATE 213400/221790 epoch=15 loss=30.484325
+UPDATE 213500/221790 epoch=15 loss=35.735981
+UPDATE 213600/221790 epoch=15 loss=37.840969
+UPDATE 213700/221790 epoch=15 loss=34.172230
+UPDATE 213800/221790 epoch=15 loss=40.403954
+UPDATE 213900/221790 epoch=15 loss=34.846180
+UPDATE 214000/221790 epoch=15 loss=36.623371
+UPDATE 214100/221790 epoch=15 loss=42.825920
+UPDATE 214200/221790 epoch=15 loss=36.958412
+UPDATE 214300/221790 epoch=15 loss=36.423286
+UPDATE 214400/221790 epoch=15 loss=37.249641
+UPDATE 214500/221790 epoch=15 loss=35.243393
+UPDATE 214600/221790 epoch=15 loss=35.815235
+UPDATE 214700/221790 epoch=15 loss=45.521320
+UPDATE 214800/221790 epoch=15 loss=42.200371
+UPDATE 214900/221790 epoch=15 loss=38.775795
+UPDATE 215000/221790 epoch=15 loss=34.711922
+UPDATE 215100/221790 epoch=15 loss=33.342178
+UPDATE 215200/221790 epoch=15 loss=47.902748
+UPDATE 215300/221790 epoch=15 loss=37.415161
+UPDATE 215400/221790 epoch=15 loss=44.671165
+UPDATE 215500/221790 epoch=15 loss=33.863674
+UPDATE 215600/221790 epoch=15 loss=39.612663
+UPDATE 215700/221790 epoch=15 loss=42.526054
+UPDATE 215800/221790 epoch=15 loss=33.147072
+UPDATE 215900/221790 epoch=15 loss=40.377518
+UPDATE 216000/221790 epoch=15 loss=31.407719
+UPDATE 216100/221790 epoch=15 loss=34.756741
+UPDATE 216200/221790 epoch=15 loss=34.808861
+UPDATE 216300/221790 epoch=15 loss=42.878532
+UPDATE 216400/221790 epoch=15 loss=34.154221
+UPDATE 216500/221790 epoch=15 loss=33.070702
+UPDATE 216600/221790 epoch=15 loss=33.959305
+UPDATE 216700/221790 epoch=15 loss=35.257954
+UPDATE 216800/221790 epoch=15 loss=38.237518
+UPDATE 216900/221790 epoch=15 loss=33.741573
+UPDATE 217000/221790 epoch=15 loss=39.083923
+UPDATE 217100/221790 epoch=15 loss=39.872604
+UPDATE 217200/221790 epoch=15 loss=35.950756
+UPDATE 217300/221790 epoch=15 loss=36.322563
+UPDATE 217400/221790 epoch=15 loss=36.724888
+UPDATE 217500/221790 epoch=15 loss=36.829948
+UPDATE 217600/221790 epoch=15 loss=41.691574
+UPDATE 217700/221790 epoch=15 loss=38.215923
+UPDATE 217800/221790 epoch=15 loss=35.045334
+UPDATE 217900/221790 epoch=15 loss=35.329975
+UPDATE 218000/221790 epoch=15 loss=40.330971
+UPDATE 218100/221790 epoch=15 loss=38.616707
+UPDATE 218200/221790 epoch=15 loss=42.827229
+UPDATE 218300/221790 epoch=15 loss=37.809872
+UPDATE 218400/221790 epoch=15 loss=40.686974
+UPDATE 218500/221790 epoch=15 loss=39.128582
+UPDATE 218600/221790 epoch=15 loss=42.438828
+UPDATE 218700/221790 epoch=15 loss=47.144096
+UPDATE 218800/221790 epoch=15 loss=46.837082
+UPDATE 218900/221790 epoch=15 loss=34.831059
+UPDATE 219000/221790 epoch=15 loss=39.682953
+UPDATE 219100/221790 epoch=15 loss=41.294857
+UPDATE 219200/221790 epoch=15 loss=32.935627
+UPDATE 219300/221790 epoch=15 loss=34.512745
+UPDATE 219400/221790 epoch=15 loss=40.059875
+UPDATE 219500/221790 epoch=15 loss=33.190758
+UPDATE 219600/221790 epoch=15 loss=33.252251
+UPDATE 219700/221790 epoch=15 loss=37.638790
+UPDATE 219800/221790 epoch=15 loss=49.514404
+UPDATE 219900/221790 epoch=15 loss=37.904797
+UPDATE 220000/221790 epoch=15 loss=42.812855
+UPDATE 220100/221790 epoch=15 loss=38.577721
+UPDATE 220200/221790 epoch=15 loss=40.892685
+UPDATE 220300/221790 epoch=15 loss=42.582947
+UPDATE 220400/221790 epoch=15 loss=34.139404
+UPDATE 220500/221790 epoch=15 loss=31.531628
+UPDATE 220600/221790 epoch=15 loss=38.745872
+UPDATE 220700/221790 epoch=15 loss=33.969570
+UPDATE 220800/221790 epoch=15 loss=39.553017
+UPDATE 220900/221790 epoch=15 loss=36.031281
+UPDATE 221000/221790 epoch=15 loss=50.484924
+UPDATE 221100/221790 epoch=15 loss=34.755363
+UPDATE 221200/221790 epoch=15 loss=38.728775
+UPDATE 221300/221790 epoch=15 loss=35.816498
+UPDATE 221400/221790 epoch=15 loss=36.814327
+UPDATE 221500/221790 epoch=15 loss=39.749062
+UPDATE 221600/221790 epoch=15 loss=39.388039
+UPDATE 221700/221790 epoch=15 loss=37.515072
+UPDATE 221790/221790 epoch=15 loss=40.266945
+EPOCH 15/15 complete
+{"experiment_id": "EXP-017", "completed_updates": 221790, "completed_epochs": 15, "duration_s": 80972.63624690892}
+Formal end: 2026-11-19T15:48:17-05:00
+Stopping POWER after post-baseline.
+STATUS: SUCCESS
+Power samples: 16199
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp017_power
+---------------------------------------
+Begin Slurm Epilog: Nov-19-2026 15:48:45
+Job ID:        15804071
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G006_exp017_missing
+Resources:     cpu=8,gres/gpu:a100=1,mem=32G,node=1
+Rsrc Used:     cput=8-17:20:48,vmem=0,walltime=1-02:10:06,mem=12344K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-27-0
+---------------------------------------

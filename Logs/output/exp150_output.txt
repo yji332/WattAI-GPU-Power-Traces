@@ -1,0 +1,42 @@
+===== GPU CHECK =====
+index, name, memory.total [MiB], power.limit [W]
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 250.00 W
+NVIDIA A100-PCIE-40GB 40470.625
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+===== START WORKLOAD EXP-129 =====
+Experiment ID: EXP-129
+Model kind: bert_large
+GPU: NVIDIA A100-PCIE-40GB
+World size: 1
+Local batch: 8
+Global batch: 8
+Seq: 512 | BF16 | steps=500
+Weights: FROM SCRATCH
+STEP 001/500 | Loss 10.5773 | 0.389s
+STEP 025/500 | Loss 7.6442 | 0.169s
+STEP 050/500 | Loss 7.8814 | 0.169s
+STEP 075/500 | Loss 7.2006 | 0.170s
+STEP 100/500 | Loss 7.3662 | 0.170s
+STEP 125/500 | Loss 7.2393 | 0.170s
+STEP 150/500 | Loss 7.3915 | 0.170s
+STEP 175/500 | Loss 7.3390 | 0.171s
+STEP 200/500 | Loss 7.0643 | 0.171s
+STEP 225/500 | Loss 7.6455 | 0.170s
+STEP 250/500 | Loss 7.0376 | 0.172s
+STEP 275/500 | Loss 7.4236 | 0.172s
+STEP 300/500 | Loss 7.6256 | 0.172s
+STEP 325/500 | Loss 7.1184 | 0.172s
+STEP 350/500 | Loss 7.0895 | 0.172s
+STEP 375/500 | Loss 7.3624 | 0.172s
+STEP 400/500 | Loss 7.1232 | 0.171s
+STEP 425/500 | Loss 7.2734 | 0.173s
+STEP 450/500 | Loss 7.5009 | 0.172s
+STEP 475/500 | Loss 7.5683 | 0.174s
+STEP 500/500 | Loss 7.2354 | 0.172s
+Training Duration: 58.88 s
+Peak GPU Memory Allocated: 9.55 GiB
+STATUS: SUCCESS
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp129_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp129_output.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp129_status.txt

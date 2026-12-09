@@ -1,0 +1,208 @@
+Experiment=EXP-085 model=ViT_B16 dataset=ImageNet100 batch=32 lr=0.1 optimizer=Adam precision=FP32 epochs=15 training_steps=0
+Manifest=/storage/scratch1/7/yji332/GPU_PROFILE/manifests/G023.csv row=1 job=15137297 root=/storage/scratch1/7/yji332/GPU_PROFILE
+Data paths stay on shared scratch, matching the reference image runners.
+GPU: NVIDIA A100-PCIE-40GB MiB: 40470.625
+torch: 2.8.0+cu128 torchvision: 0.23.0+cu128
+Thu Nov  5 04:03:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   46C    P0             50W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+Training command start: 2026-11-05T04:04:02-05:00
+{
+  "experiment_id": "EXP-085",
+  "config": {
+    "experiment_id": "EXP-085",
+    "model": "ViT_B16",
+    "data_dir": "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100",
+    "batch_size": 32,
+    "learning_rate": 0.1,
+    "optimizer": "Adam",
+    "epochs": 15,
+    "precision": "FP32",
+    "dataset": "ImageNet100",
+    "training_steps": 0,
+    "metrics_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/metrics/exp085_metrics.json",
+    "events_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/events/exp085_events.jsonl"
+  },
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "seed": 42,
+  "train_samples": 50000,
+  "validation_samples": 10000,
+  "classes": 100,
+  "num_workers": 4,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8"
+}
+EPOCH 01/15 | {"epoch": 1, "train_loss": 34.40571048797607, "train_accuracy": 0.0095, "validation_loss": 5.6272434120178225, "validation_accuracy": 0.0156}
+EPOCH 02/15 | {"epoch": 2, "train_loss": 4.863049469604492, "train_accuracy": 0.01064, "validation_loss": 4.758690243530274, "validation_accuracy": 0.0098}
+EPOCH 03/15 | {"epoch": 3, "train_loss": 4.754961343078613, "train_accuracy": 0.01064, "validation_loss": 4.764796961975097, "validation_accuracy": 0.0111}
+EPOCH 04/15 | {"epoch": 4, "train_loss": 44.12560693389893, "train_accuracy": 0.01034, "validation_loss": 145.96376538562774, "validation_accuracy": 0.0096}
+EPOCH 05/15 | {"epoch": 5, "train_loss": 18.16636030303955, "train_accuracy": 0.01066, "validation_loss": 4.787379720306396, "validation_accuracy": 0.0166}
+EPOCH 06/15 | {"epoch": 6, "train_loss": 4.627768338928223, "train_accuracy": 0.01568, "validation_loss": 4.637383428955078, "validation_accuracy": 0.0152}
+EPOCH 07/15 | {"epoch": 7, "train_loss": 4.620952016906738, "train_accuracy": 0.01616, "validation_loss": 4.6351182151794434, "validation_accuracy": 0.0097}
+EPOCH 08/15 | {"epoch": 8, "train_loss": 4.647308122406006, "train_accuracy": 0.01634, "validation_loss": 4.545173769378662, "validation_accuracy": 0.0194}
+EPOCH 09/15 | {"epoch": 9, "train_loss": 4.674221724243164, "train_accuracy": 0.01612, "validation_loss": 4.786840631103516, "validation_accuracy": 0.0123}
+EPOCH 10/15 | {"epoch": 10, "train_loss": 4.63842562866211, "train_accuracy": 0.01652, "validation_loss": 4.609821098327637, "validation_accuracy": 0.0163}
+EPOCH 11/15 | {"epoch": 11, "train_loss": 4.588529189758301, "train_accuracy": 0.01896, "validation_loss": 4.589729553222656, "validation_accuracy": 0.0198}
+EPOCH 12/15 | {"epoch": 12, "train_loss": 4.564093916931152, "train_accuracy": 0.02034, "validation_loss": 4.516801000213623, "validation_accuracy": 0.0234}
+EPOCH 13/15 | {"epoch": 13, "train_loss": 4.483166598510742, "train_accuracy": 0.02938, "validation_loss": 4.493329071807861, "validation_accuracy": 0.0265}
+EPOCH 14/15 | {"epoch": 14, "train_loss": 4.4164352345275875, "train_accuracy": 0.03608, "validation_loss": 4.412692451477051, "validation_accuracy": 0.0389}
+EPOCH 15/15 | {"epoch": 15, "train_loss": 4.374948466491699, "train_accuracy": 0.03956, "validation_loss": 4.350788775634766, "validation_accuracy": 0.0403}
+{
+  "experiment_id": "EXP-085",
+  "config": {
+    "experiment_id": "EXP-085",
+    "model": "ViT_B16",
+    "data_dir": "/storage/scratch1/7/yji332/GPU_PROFILE/datasets/ImageNet100",
+    "batch_size": 32,
+    "learning_rate": 0.1,
+    "optimizer": "Adam",
+    "epochs": 15,
+    "precision": "FP32",
+    "dataset": "ImageNet100",
+    "training_steps": 0,
+    "metrics_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/metrics/exp085_metrics.json",
+    "events_file": "/storage/scratch1/7/yji332/GPU_PROFILE/results/events/exp085_events.jsonl"
+  },
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "training_batches": 23445,
+  "completed_optimizer_steps": null,
+  "training_duration_s": 6509.376390161982,
+  "training_duration_includes_epoch_validation": true,
+  "final_evaluation_split": "validation",
+  "final_loss": 4.350788775634766,
+  "final_accuracy": 0.0403,
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 34.40571048797607,
+      "train_accuracy": 0.0095,
+      "validation_loss": 5.6272434120178225,
+      "validation_accuracy": 0.0156
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.863049469604492,
+      "train_accuracy": 0.01064,
+      "validation_loss": 4.758690243530274,
+      "validation_accuracy": 0.0098
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.754961343078613,
+      "train_accuracy": 0.01064,
+      "validation_loss": 4.764796961975097,
+      "validation_accuracy": 0.0111
+    },
+    {
+      "epoch": 4,
+      "train_loss": 44.12560693389893,
+      "train_accuracy": 0.01034,
+      "validation_loss": 145.96376538562774,
+      "validation_accuracy": 0.0096
+    },
+    {
+      "epoch": 5,
+      "train_loss": 18.16636030303955,
+      "train_accuracy": 0.01066,
+      "validation_loss": 4.787379720306396,
+      "validation_accuracy": 0.0166
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.627768338928223,
+      "train_accuracy": 0.01568,
+      "validation_loss": 4.637383428955078,
+      "validation_accuracy": 0.0152
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.620952016906738,
+      "train_accuracy": 0.01616,
+      "validation_loss": 4.6351182151794434,
+      "validation_accuracy": 0.0097
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.647308122406006,
+      "train_accuracy": 0.01634,
+      "validation_loss": 4.545173769378662,
+      "validation_accuracy": 0.0194
+    },
+    {
+      "epoch": 9,
+      "train_loss": 4.674221724243164,
+      "train_accuracy": 0.01612,
+      "validation_loss": 4.786840631103516,
+      "validation_accuracy": 0.0123
+    },
+    {
+      "epoch": 10,
+      "train_loss": 4.63842562866211,
+      "train_accuracy": 0.01652,
+      "validation_loss": 4.609821098327637,
+      "validation_accuracy": 0.0163
+    },
+    {
+      "epoch": 11,
+      "train_loss": 4.588529189758301,
+      "train_accuracy": 0.01896,
+      "validation_loss": 4.589729553222656,
+      "validation_accuracy": 0.0198
+    },
+    {
+      "epoch": 12,
+      "train_loss": 4.564093916931152,
+      "train_accuracy": 0.02034,
+      "validation_loss": 4.516801000213623,
+      "validation_accuracy": 0.0234
+    },
+    {
+      "epoch": 13,
+      "train_loss": 4.483166598510742,
+      "train_accuracy": 0.02938,
+      "validation_loss": 4.493329071807861,
+      "validation_accuracy": 0.0265
+    },
+    {
+      "epoch": 14,
+      "train_loss": 4.4164352345275875,
+      "train_accuracy": 0.03608,
+      "validation_loss": 4.412692451477051,
+      "validation_accuracy": 0.0389
+    },
+    {
+      "epoch": 15,
+      "train_loss": 4.374948466491699,
+      "train_accuracy": 0.03956,
+      "validation_loss": 4.350788775634766,
+      "validation_accuracy": 0.0403
+    }
+  ],
+  "peak_gpu_allocated_bytes": 5530816000,
+  "total_script_duration_s": 6534.105210045993
+}
+STATUS: SUCCESS
+Training command end: 2026-11-05T05:53:03-05:00
+Validated power samples: 1312 training batches: 23445
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp085_power

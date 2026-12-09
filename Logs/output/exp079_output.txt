@@ -1,0 +1,92 @@
+========================================
+Experiment: EXP-046
+Model: ViT_B16
+Dataset: ImageNet100
+GPU Type Requested: A100 PCIe 40GB
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP64
+SLURM_JOB_ID: 13585491
+========================================
+===== GPU / PYTHON CHECK =====
+Sun Sep 27 23:43:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   49C    P0             51W /  250W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Detected GPU: NVIDIA A100-PCIE-40GB
+Detected GPU memory: 40960 MiB
+Detected GPU power limit: 250 W
+GPU: NVIDIA A100-PCIE-40GB
+Torch: 2.8.0+cu128
+Torchvision: 0.23.0+cu128
+BF16: True
+make: Nothing to be done for 'all'.
+Power logger running with PID=1300919
+===== START TRAINING =====
+Training command start: 2026-09-27T23:44:14-04:00
+========================================
+Experiment ID: EXP-046
+Model: ViT_B16
+Dataset: ImageNet100
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Resolution: 224
+Batch Size: 32
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP64
+CUDA matmul TF32: False
+cuDNN TF32: False
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/15 | Training Loss: 5.9233 | Training Acc: 2.03% | Validation Loss: 4.3589 | Validation Acc: 4.21% | Epoch Time: 532.86 s
+EPOCH 02/15 | Training Loss: 4.2029 | Training Acc: 6.34% | Validation Loss: 4.0098 | Validation Acc: 8.89% | Epoch Time: 533.64 s
+EPOCH 03/15 | Training Loss: 3.9752 | Training Acc: 9.85% | Validation Loss: 3.8466 | Validation Acc: 11.81% | Epoch Time: 533.64 s
+EPOCH 04/15 | Training Loss: 3.8047 | Training Acc: 12.36% | Validation Loss: 3.6711 | Validation Acc: 14.60% | Epoch Time: 540.84 s
+EPOCH 05/15 | Training Loss: 3.7101 | Training Acc: 13.97% | Validation Loss: 3.5971 | Validation Acc: 15.24% | Epoch Time: 532.42 s
+EPOCH 06/15 | Training Loss: 3.6505 | Training Acc: 14.97% | Validation Loss: 3.5707 | Validation Acc: 16.38% | Epoch Time: 535.53 s
+EPOCH 07/15 | Training Loss: 3.5896 | Training Acc: 16.26% | Validation Loss: 3.5455 | Validation Acc: 16.86% | Epoch Time: 532.15 s
+EPOCH 08/15 | Training Loss: 3.5227 | Training Acc: 17.36% | Validation Loss: 3.4219 | Validation Acc: 18.87% | Epoch Time: 532.21 s
+EPOCH 09/15 | Training Loss: 3.4606 | Training Acc: 18.45% | Validation Loss: 3.3949 | Validation Acc: 19.24% | Epoch Time: 532.41 s
+EPOCH 10/15 | Training Loss: 3.4036 | Training Acc: 19.42% | Validation Loss: 3.3466 | Validation Acc: 20.32% | Epoch Time: 532.52 s
+EPOCH 11/15 | Training Loss: 3.3139 | Training Acc: 21.07% | Validation Loss: 3.1845 | Validation Acc: 23.20% | Epoch Time: 543.94 s
+EPOCH 12/15 | Training Loss: 3.2394 | Training Acc: 22.63% | Validation Loss: 3.1496 | Validation Acc: 24.76% | Epoch Time: 538.73 s
+EPOCH 13/15 | Training Loss: 3.1560 | Training Acc: 24.20% | Validation Loss: 3.0447 | Validation Acc: 26.71% | Epoch Time: 543.17 s
+EPOCH 14/15 | Training Loss: 3.0702 | Training Acc: 26.46% | Validation Loss: 2.9472 | Validation Acc: 28.88% | Epoch Time: 541.34 s
+EPOCH 15/15 | Training Loss: 3.0029 | Training Acc: 27.56% | Validation Loss: 2.9120 | Validation Acc: 29.81% | Epoch Time: 539.79 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-046
+Validation Loss: 2.9120
+Validation Accuracy: 29.81%
+Training Duration: 8045.18 s
+Total Script Duration: 8078.38 s
+STATUS: SUCCESS
+Training exit code: 0
+Training command duration: 8086 s
+Training command end: 2026-09-28T01:59:00-04:00
+===== EXPERIMENT COMPLETE =====
+Power: /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp046_power
+Output: /storage/scratch1/7/yji332/GPU_PROFILE/results/output/exp046_output.txt
+Error: /storage/scratch1/7/yji332/GPU_PROFILE/results/error/exp046_error.txt
+Status: /storage/scratch1/7/yji332/GPU_PROFILE/results/status/exp046_status.txt

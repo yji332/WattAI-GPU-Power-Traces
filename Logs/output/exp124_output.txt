@@ -1,0 +1,275 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-01-2026 00:28:30
+Job ID:    16061802
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G113_exp345_H200
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+Verified 66 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-345", "gpu": {"name": "NVIDIA H200", "memory_mib": 143200.5, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-345", "source_experiment_id": "EXP-021", "source_group": "G007", "group": "G113", "tag": "exp345", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 8, "precision": "fp32", "dataset": "Cityscapes", "model_name": "UNet_ResNet34", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "{vendor}/train_cityscapes_epochs_1105.py", "--experiment-id", "EXP-345", "--model", "unet_resnet34", "--data-dir", "{data}", "--batch-size", "8", "--epochs", "15", "--lr", "0.1"], "changes": ["Use Uploaded1105 Cityscapes 15 epochs, drop_last=True; no 500-update stop."], "walltime": "24:00:00", "wait_done_seconds": 86400, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Segmentation_Training_Offline_UNet_ResNet34_1GPU_H200_Single_FP32_BS8_DSCityscapes_RES512_PyTorch_PCAP100", "Job_Type": "Image_Segmentation", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "UNet", "Model": "UNet_ResNet34", "Num_Parameters_M": 24.4, "Num_Layers": 34, "Dataset": "Cityscapes", "Input_Resolution": 512, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 8, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G113", "Comparison_Label": "UNet_ResNet34_Cityscapes_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "8", "Experiment_ID": "EXP-345", "Notes": "H100 EXP-309\nEXP-021 -> H200\n15 epochs", "Done?": "No"}, "h100_experiment_id": "EXP-309", "h100_group": "G085"}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-345", "source_experiment_id": "EXP-021", "source_group": "G007", "group": "G113", "tag": "exp345", "gpu": "H200", "gpu_sku": "H200 HGX 141GB", "batch": 8, "precision": "fp32", "dataset": "Cityscapes", "model_name": "UNet_ResNet34", "lr": 0.1, "epochs": 15, "steps": null, "seq_len": null, "optimizer": "SGD", "kind": "train", "python_kind": "train", "protocol": "plain", "stop_rule": "epochs", "model": null, "stage_model_weights": false, "command": ["{python}", "{vendor}/train_cityscapes_epochs_1105.py", "--experiment-id", "EXP-345", "--model", "unet_resnet34", "--data-dir", "{data}", "--batch-size", "8", "--epochs", "15", "--lr", "0.1"], "changes": ["Use Uploaded1105 Cityscapes 15 epochs, drop_last=True; no 500-update stop."], "walltime": "24:00:00", "wait_done_seconds": 86400, "default_submit": true, "matrix_row": {"Full_Name": "Image_Image_Segmentation_Training_Offline_UNet_ResNet34_1GPU_H200_Single_FP32_BS8_DSCityscapes_RES512_PyTorch_PCAP100", "Job_Type": "Image_Segmentation", "GPU_Count": 1, "GPU_Type": "H200", "Parallelism": "Single", "Domain": "Image", "Stage": "Training", "Serving_Mode": "Offline", "Model_Family": "UNet", "Model": "UNet_ResNet34", "Num_Parameters_M": 24.4, "Num_Layers": 34, "Dataset": "Cityscapes", "Input_Resolution": 512, "Sequence_Length": null, "Prompt_Length": null, "Output_Length": null, "Batch_Size": 8, "Learning_Rate": 0.1, "Optimizer": "SGD", "Epochs": 15, "Training_Steps": null, "LR_Scheduler": "Cosine", "Gradient_Accumulation": 1, "Gradient_Checkpointing": "Off", "Precision": "FP32", "Framework_or_Engine": "PyTorch", "Power_Cap_pct": 100, "Request_Rate_QPS": null, "Concurrent_Requests": null, "Dynamic_Batching": "Off", "KV_Cache": null, "Comparison_Group": "G113", "Comparison_Label": "UNet_ResNet34_Cityscapes_batch_H200", "Variable_Changed": "Batch_Size", "Level_Value": "8", "Experiment_ID": "EXP-345", "Notes": "H100 EXP-309\nEXP-021 -> H200\n15 epochs", "Done?": "No"}, "h100_experiment_id": "EXP-309", "h100_group": "G085"}, "command": ["/usr/bin/python3.9", "/storage/scratch1/7/yji332/GPU_PROFILE/GPU_PROFILE_h200_extension_20261123 2/workloads/h200_sources_20261123/train_cityscapes_epochs_1105.py", "--experiment-id", "EXP-345", "--model", "unet_resnet34", "--data-dir", "/tmp/yji332/h200_16061802_exp345_ghq_1x9n/data", "--batch-size", "8", "--epochs", "15", "--lr", "0.1"]}
+FORMAL_START 1796104676.5587687
+Cityscapes images: /tmp/yji332/h200_16061802_exp345_ghq_1x9n/data/leftImg8bit_trainvaltest/leftImg8bit/train
+Cityscapes masks:  /tmp/yji332/h200_16061802_exp345_ghq_1x9n/data/gtFine_trainvaltest/gtFine/train
+Cityscapes train images found: 2975
+EXP-345 unet_resnet34 FP32 epochs=15 batch=8 samples=2975 batches_per_epoch=371 drop_last=True
+EPOCH 1/15 BATCH 1/371 loss=3.150685 total_steps=1
+EPOCH 1/15 BATCH 25/371 loss=1.200457 total_steps=25
+EPOCH 1/15 BATCH 50/371 loss=1.325572 total_steps=50
+EPOCH 1/15 BATCH 75/371 loss=1.047114 total_steps=75
+EPOCH 1/15 BATCH 100/371 loss=0.967790 total_steps=100
+EPOCH 1/15 BATCH 125/371 loss=0.987039 total_steps=125
+EPOCH 1/15 BATCH 150/371 loss=0.691361 total_steps=150
+EPOCH 1/15 BATCH 175/371 loss=0.835048 total_steps=175
+EPOCH 1/15 BATCH 200/371 loss=0.683473 total_steps=200
+EPOCH 1/15 BATCH 225/371 loss=0.655159 total_steps=225
+EPOCH 1/15 BATCH 250/371 loss=0.555600 total_steps=250
+EPOCH 1/15 BATCH 275/371 loss=0.745729 total_steps=275
+EPOCH 1/15 BATCH 300/371 loss=0.665285 total_steps=300
+EPOCH 1/15 BATCH 325/371 loss=0.715983 total_steps=325
+EPOCH 1/15 BATCH 350/371 loss=0.530280 total_steps=350
+EPOCH 1/15 BATCH 371/371 loss=0.536896 total_steps=371
+EPOCH 2/15 BATCH 1/371 loss=0.490903 total_steps=372
+EPOCH 2/15 BATCH 25/371 loss=0.544192 total_steps=396
+EPOCH 2/15 BATCH 50/371 loss=0.515329 total_steps=421
+EPOCH 2/15 BATCH 75/371 loss=0.773917 total_steps=446
+EPOCH 2/15 BATCH 100/371 loss=0.699589 total_steps=471
+EPOCH 2/15 BATCH 125/371 loss=0.732886 total_steps=496
+EPOCH 2/15 BATCH 150/371 loss=0.757063 total_steps=521
+EPOCH 2/15 BATCH 175/371 loss=0.511884 total_steps=546
+EPOCH 2/15 BATCH 200/371 loss=0.800287 total_steps=571
+EPOCH 2/15 BATCH 225/371 loss=0.786695 total_steps=596
+EPOCH 2/15 BATCH 250/371 loss=0.534792 total_steps=621
+EPOCH 2/15 BATCH 275/371 loss=0.643488 total_steps=646
+EPOCH 2/15 BATCH 300/371 loss=0.647477 total_steps=671
+EPOCH 2/15 BATCH 325/371 loss=0.628904 total_steps=696
+EPOCH 2/15 BATCH 350/371 loss=0.513730 total_steps=721
+EPOCH 2/15 BATCH 371/371 loss=0.571799 total_steps=742
+EPOCH 3/15 BATCH 1/371 loss=0.520184 total_steps=743
+EPOCH 3/15 BATCH 25/371 loss=0.541014 total_steps=767
+EPOCH 3/15 BATCH 50/371 loss=0.519711 total_steps=792
+EPOCH 3/15 BATCH 75/371 loss=0.570574 total_steps=817
+EPOCH 3/15 BATCH 100/371 loss=0.640741 total_steps=842
+EPOCH 3/15 BATCH 125/371 loss=0.407897 total_steps=867
+EPOCH 3/15 BATCH 150/371 loss=0.643641 total_steps=892
+EPOCH 3/15 BATCH 175/371 loss=0.623492 total_steps=917
+EPOCH 3/15 BATCH 200/371 loss=0.720654 total_steps=942
+EPOCH 3/15 BATCH 225/371 loss=0.527862 total_steps=967
+EPOCH 3/15 BATCH 250/371 loss=0.612029 total_steps=992
+EPOCH 3/15 BATCH 275/371 loss=0.420931 total_steps=1017
+EPOCH 3/15 BATCH 300/371 loss=0.506796 total_steps=1042
+EPOCH 3/15 BATCH 325/371 loss=0.366275 total_steps=1067
+EPOCH 3/15 BATCH 350/371 loss=0.708215 total_steps=1092
+EPOCH 3/15 BATCH 371/371 loss=0.592801 total_steps=1113
+EPOCH 4/15 BATCH 1/371 loss=0.509893 total_steps=1114
+EPOCH 4/15 BATCH 25/371 loss=0.633052 total_steps=1138
+EPOCH 4/15 BATCH 50/371 loss=0.614275 total_steps=1163
+EPOCH 4/15 BATCH 75/371 loss=0.457847 total_steps=1188
+EPOCH 4/15 BATCH 100/371 loss=0.434982 total_steps=1213
+EPOCH 4/15 BATCH 125/371 loss=0.455471 total_steps=1238
+EPOCH 4/15 BATCH 150/371 loss=0.517984 total_steps=1263
+EPOCH 4/15 BATCH 175/371 loss=0.404193 total_steps=1288
+EPOCH 4/15 BATCH 200/371 loss=0.485850 total_steps=1313
+EPOCH 4/15 BATCH 225/371 loss=0.502505 total_steps=1338
+EPOCH 4/15 BATCH 250/371 loss=0.440998 total_steps=1363
+EPOCH 4/15 BATCH 275/371 loss=0.508021 total_steps=1388
+EPOCH 4/15 BATCH 300/371 loss=0.580282 total_steps=1413
+EPOCH 4/15 BATCH 325/371 loss=0.477447 total_steps=1438
+EPOCH 4/15 BATCH 350/371 loss=0.445884 total_steps=1463
+EPOCH 4/15 BATCH 371/371 loss=0.921159 total_steps=1484
+EPOCH 5/15 BATCH 1/371 loss=0.452517 total_steps=1485
+EPOCH 5/15 BATCH 25/371 loss=0.386215 total_steps=1509
+EPOCH 5/15 BATCH 50/371 loss=0.519963 total_steps=1534
+EPOCH 5/15 BATCH 75/371 loss=0.630943 total_steps=1559
+EPOCH 5/15 BATCH 100/371 loss=0.566532 total_steps=1584
+EPOCH 5/15 BATCH 125/371 loss=0.378100 total_steps=1609
+EPOCH 5/15 BATCH 150/371 loss=0.311791 total_steps=1634
+EPOCH 5/15 BATCH 175/371 loss=0.530795 total_steps=1659
+EPOCH 5/15 BATCH 200/371 loss=0.495445 total_steps=1684
+EPOCH 5/15 BATCH 225/371 loss=0.453106 total_steps=1709
+EPOCH 5/15 BATCH 250/371 loss=0.702294 total_steps=1734
+EPOCH 5/15 BATCH 275/371 loss=0.563822 total_steps=1759
+EPOCH 5/15 BATCH 300/371 loss=0.521629 total_steps=1784
+EPOCH 5/15 BATCH 325/371 loss=0.277751 total_steps=1809
+EPOCH 5/15 BATCH 350/371 loss=0.478785 total_steps=1834
+EPOCH 5/15 BATCH 371/371 loss=0.379661 total_steps=1855
+EPOCH 6/15 BATCH 1/371 loss=0.404099 total_steps=1856
+EPOCH 6/15 BATCH 25/371 loss=0.365158 total_steps=1880
+EPOCH 6/15 BATCH 50/371 loss=0.503573 total_steps=1905
+EPOCH 6/15 BATCH 75/371 loss=0.390976 total_steps=1930
+EPOCH 6/15 BATCH 100/371 loss=0.375511 total_steps=1955
+EPOCH 6/15 BATCH 125/371 loss=0.326433 total_steps=1980
+EPOCH 6/15 BATCH 150/371 loss=0.651532 total_steps=2005
+EPOCH 6/15 BATCH 175/371 loss=0.451898 total_steps=2030
+EPOCH 6/15 BATCH 200/371 loss=0.444314 total_steps=2055
+EPOCH 6/15 BATCH 225/371 loss=0.516376 total_steps=2080
+EPOCH 6/15 BATCH 250/371 loss=0.340688 total_steps=2105
+EPOCH 6/15 BATCH 275/371 loss=0.392019 total_steps=2130
+EPOCH 6/15 BATCH 300/371 loss=0.352153 total_steps=2155
+EPOCH 6/15 BATCH 325/371 loss=0.400380 total_steps=2180
+EPOCH 6/15 BATCH 350/371 loss=0.417946 total_steps=2205
+EPOCH 6/15 BATCH 371/371 loss=0.365380 total_steps=2226
+EPOCH 7/15 BATCH 1/371 loss=0.520206 total_steps=2227
+EPOCH 7/15 BATCH 25/371 loss=0.637448 total_steps=2251
+EPOCH 7/15 BATCH 50/371 loss=0.319095 total_steps=2276
+EPOCH 7/15 BATCH 75/371 loss=0.321952 total_steps=2301
+EPOCH 7/15 BATCH 100/371 loss=0.341828 total_steps=2326
+EPOCH 7/15 BATCH 125/371 loss=0.379068 total_steps=2351
+EPOCH 7/15 BATCH 150/371 loss=0.335824 total_steps=2376
+EPOCH 7/15 BATCH 175/371 loss=0.381426 total_steps=2401
+EPOCH 7/15 BATCH 200/371 loss=0.457065 total_steps=2426
+EPOCH 7/15 BATCH 225/371 loss=0.381301 total_steps=2451
+EPOCH 7/15 BATCH 250/371 loss=0.700306 total_steps=2476
+EPOCH 7/15 BATCH 275/371 loss=0.393054 total_steps=2501
+EPOCH 7/15 BATCH 300/371 loss=0.323867 total_steps=2526
+EPOCH 7/15 BATCH 325/371 loss=0.517341 total_steps=2551
+EPOCH 7/15 BATCH 350/371 loss=0.451761 total_steps=2576
+EPOCH 7/15 BATCH 371/371 loss=0.381225 total_steps=2597
+EPOCH 8/15 BATCH 1/371 loss=0.467463 total_steps=2598
+EPOCH 8/15 BATCH 25/371 loss=0.500482 total_steps=2622
+EPOCH 8/15 BATCH 50/371 loss=0.267471 total_steps=2647
+EPOCH 8/15 BATCH 75/371 loss=0.475394 total_steps=2672
+EPOCH 8/15 BATCH 100/371 loss=0.459700 total_steps=2697
+EPOCH 8/15 BATCH 125/371 loss=0.552608 total_steps=2722
+EPOCH 8/15 BATCH 150/371 loss=0.529826 total_steps=2747
+EPOCH 8/15 BATCH 175/371 loss=0.334062 total_steps=2772
+EPOCH 8/15 BATCH 200/371 loss=0.502281 total_steps=2797
+EPOCH 8/15 BATCH 225/371 loss=0.448853 total_steps=2822
+EPOCH 8/15 BATCH 250/371 loss=0.666270 total_steps=2847
+EPOCH 8/15 BATCH 275/371 loss=0.302331 total_steps=2872
+EPOCH 8/15 BATCH 300/371 loss=0.467991 total_steps=2897
+EPOCH 8/15 BATCH 325/371 loss=0.370214 total_steps=2922
+EPOCH 8/15 BATCH 350/371 loss=0.371122 total_steps=2947
+EPOCH 8/15 BATCH 371/371 loss=0.358669 total_steps=2968
+EPOCH 9/15 BATCH 1/371 loss=0.578959 total_steps=2969
+EPOCH 9/15 BATCH 25/371 loss=0.311541 total_steps=2993
+EPOCH 9/15 BATCH 50/371 loss=0.360088 total_steps=3018
+EPOCH 9/15 BATCH 75/371 loss=0.366809 total_steps=3043
+EPOCH 9/15 BATCH 100/371 loss=0.452572 total_steps=3068
+EPOCH 9/15 BATCH 125/371 loss=0.432248 total_steps=3093
+EPOCH 9/15 BATCH 150/371 loss=0.375732 total_steps=3118
+EPOCH 9/15 BATCH 175/371 loss=0.328456 total_steps=3143
+EPOCH 9/15 BATCH 200/371 loss=0.344553 total_steps=3168
+EPOCH 9/15 BATCH 225/371 loss=0.392116 total_steps=3193
+EPOCH 9/15 BATCH 250/371 loss=0.326224 total_steps=3218
+EPOCH 9/15 BATCH 275/371 loss=0.348800 total_steps=3243
+EPOCH 9/15 BATCH 300/371 loss=0.476413 total_steps=3268
+EPOCH 9/15 BATCH 325/371 loss=0.308521 total_steps=3293
+EPOCH 9/15 BATCH 350/371 loss=0.403767 total_steps=3318
+EPOCH 9/15 BATCH 371/371 loss=0.346390 total_steps=3339
+EPOCH 10/15 BATCH 1/371 loss=0.380323 total_steps=3340
+EPOCH 10/15 BATCH 25/371 loss=0.353477 total_steps=3364
+EPOCH 10/15 BATCH 50/371 loss=0.439165 total_steps=3389
+EPOCH 10/15 BATCH 75/371 loss=0.491921 total_steps=3414
+EPOCH 10/15 BATCH 100/371 loss=0.411074 total_steps=3439
+EPOCH 10/15 BATCH 125/371 loss=0.428712 total_steps=3464
+EPOCH 10/15 BATCH 150/371 loss=0.307051 total_steps=3489
+EPOCH 10/15 BATCH 175/371 loss=0.533203 total_steps=3514
+EPOCH 10/15 BATCH 200/371 loss=0.393759 total_steps=3539
+EPOCH 10/15 BATCH 225/371 loss=0.341557 total_steps=3564
+EPOCH 10/15 BATCH 250/371 loss=0.468737 total_steps=3589
+EPOCH 10/15 BATCH 275/371 loss=0.284713 total_steps=3614
+EPOCH 10/15 BATCH 300/371 loss=0.391186 total_steps=3639
+EPOCH 10/15 BATCH 325/371 loss=0.343185 total_steps=3664
+EPOCH 10/15 BATCH 350/371 loss=0.503929 total_steps=3689
+EPOCH 10/15 BATCH 371/371 loss=0.284639 total_steps=3710
+EPOCH 11/15 BATCH 1/371 loss=0.279932 total_steps=3711
+EPOCH 11/15 BATCH 25/371 loss=0.347598 total_steps=3735
+EPOCH 11/15 BATCH 50/371 loss=0.330279 total_steps=3760
+EPOCH 11/15 BATCH 75/371 loss=0.406522 total_steps=3785
+EPOCH 11/15 BATCH 100/371 loss=0.376399 total_steps=3810
+EPOCH 11/15 BATCH 125/371 loss=0.329384 total_steps=3835
+EPOCH 11/15 BATCH 150/371 loss=0.364159 total_steps=3860
+EPOCH 11/15 BATCH 175/371 loss=0.348744 total_steps=3885
+EPOCH 11/15 BATCH 200/371 loss=0.316895 total_steps=3910
+EPOCH 11/15 BATCH 225/371 loss=0.330930 total_steps=3935
+EPOCH 11/15 BATCH 250/371 loss=0.384033 total_steps=3960
+EPOCH 11/15 BATCH 275/371 loss=0.270118 total_steps=3985
+EPOCH 11/15 BATCH 300/371 loss=0.371069 total_steps=4010
+EPOCH 11/15 BATCH 325/371 loss=0.379820 total_steps=4035
+EPOCH 11/15 BATCH 350/371 loss=0.300346 total_steps=4060
+EPOCH 11/15 BATCH 371/371 loss=0.406963 total_steps=4081
+EPOCH 12/15 BATCH 1/371 loss=0.445157 total_steps=4082
+EPOCH 12/15 BATCH 25/371 loss=0.308673 total_steps=4106
+EPOCH 12/15 BATCH 50/371 loss=0.233193 total_steps=4131
+EPOCH 12/15 BATCH 75/371 loss=0.357642 total_steps=4156
+EPOCH 12/15 BATCH 100/371 loss=0.175070 total_steps=4181
+EPOCH 12/15 BATCH 125/371 loss=0.220731 total_steps=4206
+EPOCH 12/15 BATCH 150/371 loss=0.308183 total_steps=4231
+EPOCH 12/15 BATCH 175/371 loss=0.389739 total_steps=4256
+EPOCH 12/15 BATCH 200/371 loss=0.286016 total_steps=4281
+EPOCH 12/15 BATCH 225/371 loss=0.328615 total_steps=4306
+EPOCH 12/15 BATCH 250/371 loss=0.224732 total_steps=4331
+EPOCH 12/15 BATCH 275/371 loss=0.378632 total_steps=4356
+EPOCH 12/15 BATCH 300/371 loss=0.269343 total_steps=4381
+EPOCH 12/15 BATCH 325/371 loss=0.343607 total_steps=4406
+EPOCH 12/15 BATCH 350/371 loss=0.250477 total_steps=4431
+EPOCH 12/15 BATCH 371/371 loss=0.330279 total_steps=4452
+EPOCH 13/15 BATCH 1/371 loss=0.358268 total_steps=4453
+EPOCH 13/15 BATCH 25/371 loss=0.297714 total_steps=4477
+EPOCH 13/15 BATCH 50/371 loss=0.283857 total_steps=4502
+EPOCH 13/15 BATCH 75/371 loss=0.312820 total_steps=4527
+EPOCH 13/15 BATCH 100/371 loss=0.214485 total_steps=4552
+EPOCH 13/15 BATCH 125/371 loss=0.205087 total_steps=4577
+EPOCH 13/15 BATCH 150/371 loss=0.243388 total_steps=4602
+EPOCH 13/15 BATCH 175/371 loss=0.244028 total_steps=4627
+EPOCH 13/15 BATCH 200/371 loss=0.343139 total_steps=4652
+EPOCH 13/15 BATCH 225/371 loss=0.230713 total_steps=4677
+EPOCH 13/15 BATCH 250/371 loss=0.409936 total_steps=4702
+EPOCH 13/15 BATCH 275/371 loss=0.334927 total_steps=4727
+EPOCH 13/15 BATCH 300/371 loss=0.318408 total_steps=4752
+EPOCH 13/15 BATCH 325/371 loss=0.312309 total_steps=4777
+EPOCH 13/15 BATCH 350/371 loss=0.221554 total_steps=4802
+EPOCH 13/15 BATCH 371/371 loss=0.282952 total_steps=4823
+EPOCH 14/15 BATCH 1/371 loss=0.356021 total_steps=4824
+EPOCH 14/15 BATCH 25/371 loss=0.263647 total_steps=4848
+EPOCH 14/15 BATCH 50/371 loss=0.313362 total_steps=4873
+EPOCH 14/15 BATCH 75/371 loss=0.266236 total_steps=4898
+EPOCH 14/15 BATCH 100/371 loss=0.281962 total_steps=4923
+EPOCH 14/15 BATCH 125/371 loss=0.394958 total_steps=4948
+EPOCH 14/15 BATCH 150/371 loss=0.284648 total_steps=4973
+EPOCH 14/15 BATCH 175/371 loss=0.209547 total_steps=4998
+EPOCH 14/15 BATCH 200/371 loss=0.366844 total_steps=5023
+EPOCH 14/15 BATCH 225/371 loss=0.284703 total_steps=5048
+EPOCH 14/15 BATCH 250/371 loss=0.261776 total_steps=5073
+EPOCH 14/15 BATCH 275/371 loss=0.393594 total_steps=5098
+EPOCH 14/15 BATCH 300/371 loss=0.200787 total_steps=5123
+EPOCH 14/15 BATCH 325/371 loss=0.256357 total_steps=5148
+EPOCH 14/15 BATCH 350/371 loss=0.385149 total_steps=5173
+EPOCH 14/15 BATCH 371/371 loss=0.217553 total_steps=5194
+EPOCH 15/15 BATCH 1/371 loss=0.213902 total_steps=5195
+EPOCH 15/15 BATCH 25/371 loss=0.250728 total_steps=5219
+EPOCH 15/15 BATCH 50/371 loss=0.220785 total_steps=5244
+EPOCH 15/15 BATCH 75/371 loss=0.353260 total_steps=5269
+EPOCH 15/15 BATCH 100/371 loss=0.206784 total_steps=5294
+EPOCH 15/15 BATCH 125/371 loss=0.407859 total_steps=5319
+EPOCH 15/15 BATCH 150/371 loss=0.310707 total_steps=5344
+EPOCH 15/15 BATCH 175/371 loss=0.153454 total_steps=5369
+EPOCH 15/15 BATCH 200/371 loss=0.217850 total_steps=5394
+EPOCH 15/15 BATCH 225/371 loss=0.219556 total_steps=5419
+EPOCH 15/15 BATCH 250/371 loss=0.324953 total_steps=5444
+EPOCH 15/15 BATCH 275/371 loss=0.353424 total_steps=5469
+EPOCH 15/15 BATCH 300/371 loss=0.198963 total_steps=5494
+EPOCH 15/15 BATCH 325/371 loss=0.256298 total_steps=5519
+EPOCH 15/15 BATCH 350/371 loss=0.302623 total_steps=5544
+EPOCH 15/15 BATCH 371/371 loss=0.254289 total_steps=5565
+STATUS: SUCCESS
+FORMAL_END 1796105709.9233282
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp345_power
+---------------------------------------
+Begin Slurm Epilog: Dec-01-2026 01:15:22
+Job ID:        16061802
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G113_exp345_H200
+Resources:     cpu=8,gres/gpu:h200=1,mem=64G,node=1
+Rsrc Used:     cput=06:16:08,vmem=0,walltime=00:47:01,mem=10372K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-03-019-14-0
+---------------------------------------

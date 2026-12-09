@@ -1,0 +1,60 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-19-2026 19:42:05
+Job ID:    15804083
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G051_exp187_missing
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 53 release files; hashes and Bash/Python syntax passed.
+POWER compiler: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc
+POWER gcc lookup: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+POWER compiler backend: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/include -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -Wl,-rpath -Wl,/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -lmpi
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+GPU: NVIDIA A100-PCIE-40GB
+Experiment=EXP-187 group=G051 kind=pretrain precision=bf16 job=15804083
+Staging start: 2026-11-19T19:42:12-05:00
+Staging end: 2026-11-19T19:42:13-05:00
+{"config": {"experiment_id": "EXP-187", "tag": "exp187", "group": "G051", "gpu": "A100", "precision": "bf16", "batch": 16, "model": "bert-base-uncased", "dataset": "WikiText103", "source_seq_len": "1024", "seq_len": 1024, "epochs": 1, "steps": 500, "lr": 0.0003, "source_lr": "2.9999999999999997E-4", "optimizer": "AdamW", "default_submit": true, "replace_existing": false, "checkpointing": false, "changes": ["BERT 1024 positions: random max_position_embeddings=1024 for pretraining; repeat original pretrained position rows for fine-tuning."], "kind": "pretrain", "stop_rule": "updates", "family": "BERT_Base", "walltime": "08:00:00", "wait_done_seconds": 86400}, "initialization": "random initialization from local config", "weight_dtype": "float32", "mixed_precision": "bf16", "gradient_accumulation": 1, "gradient_checkpointing": false, "position_policy": "random position embeddings sized to requested length"}
+Formal start: 2026-11-19T19:42:41-05:00
+STEP 0001/500 | loss=10.513771
+STEP 0025/500 | loss=7.401697
+STEP 0050/500 | loss=7.308045
+STEP 0075/500 | loss=7.492270
+STEP 0100/500 | loss=7.282568
+STEP 0125/500 | loss=7.331206
+STEP 0150/500 | loss=7.344442
+STEP 0175/500 | loss=7.135551
+STEP 0200/500 | loss=7.096910
+STEP 0225/500 | loss=7.251309
+STEP 0250/500 | loss=7.215991
+STEP 0275/500 | loss=7.307537
+STEP 0300/500 | loss=7.340979
+STEP 0325/500 | loss=7.246902
+STEP 0350/500 | loss=7.340483
+STEP 0375/500 | loss=7.154853
+STEP 0400/500 | loss=7.232317
+STEP 0425/500 | loss=7.049931
+STEP 0450/500 | loss=7.198389
+STEP 0475/500 | loss=7.313129
+STEP 0500/500 | loss=7.180636
+{"experiment_id": "EXP-187", "completed_optimizer_steps": 500, "attempted_batches": 500, "fp16_skipped_updates": 0, "training_duration_s": 70.97906048200093, "last_logged_loss": 7.180636405944824}
+Formal end: 2026-11-19T19:43:52-05:00
+Stopping POWER after post-baseline.
+STATUS: SUCCESS
+Power samples: 19
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp187_power
+---------------------------------------
+Begin Slurm Epilog: Nov-19-2026 19:44:29
+Job ID:        15804083
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G051_exp187_missing
+Resources:     cpu=8,gres/gpu:a100=1,mem=32G,node=1
+Rsrc Used:     cput=00:20:24,vmem=0,walltime=00:02:33,mem=12056K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-31-0
+---------------------------------------

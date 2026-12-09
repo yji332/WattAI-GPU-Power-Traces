@@ -1,0 +1,68 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-20-2026 11:02:42
+Job ID:    15834996
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  rerun_G004_exp012
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 31 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-012", "gpu": {"name": "NVIDIA A100-PCIE-40GB", "memory_mib": 40470.625, "torch": "2.8.0+cu128"}, "config": {"experiment_id": "EXP-012", "tag": "exp012", "group": "G004", "kind": "train", "dataset": "ImageNet100", "model": "ViT_B16", "workload": "train_g004_rerun_20261118.py", "gpu": "A100", "batch": 16, "lr": 0.001, "optimizer": "SGD", "epochs": 15, "precision": "FP32", "default_submit": true, "original_lr": 0.1, "changes": ["User approved SGD lr 0.1 -> 0.001 for all G004 cases; explicit FP32; reject non-finite loss"]}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+FORMAL_START 1795190577.4247158
+========================================
+Experiment ID: EXP-012
+Model: ViT_B16
+Dataset: ImageNet100
+Dataset Format: ImageFolder
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+Resolution: 224
+Global Batch Size: 16
+Per-GPU Batch Size: 16
+Learning Rate: 0.001
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+GPU: NVIDIA A100-PCIE-40GB
+========================================
+EPOCH 01/15 | Training Loss: 3.8399 | Training Acc: 12.13% | Validation Loss: 3.4239 | Validation Acc: 18.71% | Epoch Time: 517.78 s
+EPOCH 02/15 | Training Loss: 3.4295 | Training Acc: 18.65% | Validation Loss: 3.2466 | Validation Acc: 21.84% | Epoch Time: 444.11 s
+EPOCH 03/15 | Training Loss: 3.2436 | Training Acc: 22.05% | Validation Loss: 3.1191 | Validation Acc: 24.27% | Epoch Time: 441.17 s
+EPOCH 04/15 | Training Loss: 3.1037 | Training Acc: 25.00% | Validation Loss: 2.9669 | Validation Acc: 26.83% | Epoch Time: 440.01 s
+EPOCH 05/15 | Training Loss: 2.9817 | Training Acc: 27.04% | Validation Loss: 2.9074 | Validation Acc: 28.50% | Epoch Time: 441.22 s
+EPOCH 06/15 | Training Loss: 2.8695 | Training Acc: 29.22% | Validation Loss: 2.7510 | Validation Acc: 31.95% | Epoch Time: 440.17 s
+EPOCH 07/15 | Training Loss: 2.7704 | Training Acc: 31.16% | Validation Loss: 2.7182 | Validation Acc: 32.70% | Epoch Time: 440.28 s
+EPOCH 08/15 | Training Loss: 2.6628 | Training Acc: 33.60% | Validation Loss: 2.6091 | Validation Acc: 35.00% | Epoch Time: 440.56 s
+EPOCH 09/15 | Training Loss: 2.5721 | Training Acc: 35.30% | Validation Loss: 2.5401 | Validation Acc: 36.84% | Epoch Time: 441.95 s
+EPOCH 10/15 | Training Loss: 2.4805 | Training Acc: 37.47% | Validation Loss: 2.5183 | Validation Acc: 37.11% | Epoch Time: 440.33 s
+EPOCH 11/15 | Training Loss: 2.3908 | Training Acc: 39.22% | Validation Loss: 2.4000 | Validation Acc: 39.66% | Epoch Time: 440.20 s
+EPOCH 12/15 | Training Loss: 2.3031 | Training Acc: 41.53% | Validation Loss: 2.3486 | Validation Acc: 41.35% | Epoch Time: 440.12 s
+EPOCH 13/15 | Training Loss: 2.2304 | Training Acc: 43.11% | Validation Loss: 2.3046 | Validation Acc: 42.12% | Epoch Time: 440.18 s
+EPOCH 14/15 | Training Loss: 2.1637 | Training Acc: 44.72% | Validation Loss: 2.2786 | Validation Acc: 42.75% | Epoch Time: 440.08 s
+EPOCH 15/15 | Training Loss: 2.1228 | Training Acc: 45.79% | Validation Loss: 2.2607 | Validation Acc: 43.36% | Epoch Time: 440.97 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-012
+Validation Loss: 2.2607
+Validation Accuracy: 43.36%
+Training Duration: 6689.13 s
+Total Script Duration: 6717.66 s
+STATUS: SUCCESS
+FORMAL_END 1795197301.2001147
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp012_power
+---------------------------------------
+Begin Slurm Epilog: Nov-20-2026 12:55:19
+Job ID:        15834996
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      rerun_G004_exp012
+Resources:     cpu=8,gres/gpu:a100=1,mem=40G,node=1
+Rsrc Used:     cput=15:02:08,vmem=0,walltime=01:52:46,mem=10984K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-35-0
+---------------------------------------

@@ -1,0 +1,56 @@
+{"rank": 0, "local_rank": 0, "visible": "0", "logical_device": 0, "bus_id": "0000:25:00.0", "hostname": "atl1-1-02-018-29-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+Unique physical GPUs verified: 1
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+NCCL version 2.27.3+cuda12.9
+========================================
+Experiment ID: EXP-064
+Model: ViT_B16
+Dataset: ImageNet100
+World Size / GPU Count: 1
+Local Batch Size: 16
+Global Batch Size: 16
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 5.8546 | Training Acc: 2.79% | Validation Loss: 4.1706 | Validation Acc: 6.02% | Epoch Time: 683.75 s
+EPOCH 02/15 | Training Loss: 4.1733 | Training Acc: 6.98% | Validation Loss: 4.0125 | Validation Acc: 9.37% | Epoch Time: 458.79 s
+
+[2026-11-06 17:49:37] atl1-1-02-018-29-0:2449981:2450029 [0] transport/net_ib.cc:199 NCCL WARN NET/IB : mlx5_0:1 Got async error event: client reregistration
+EPOCH 03/15 | Training Loss: 4.0407 | Training Acc: 9.15% | Validation Loss: 3.9320 | Validation Acc: 10.40% | Epoch Time: 444.27 s
+EPOCH 04/15 | Training Loss: 3.9498 | Training Acc: 10.32% | Validation Loss: 4.0407 | Validation Acc: 9.21% | Epoch Time: 458.58 s
+
+[2026-11-06 18:04:51] atl1-1-02-018-29-0:2449981:2450029 [0] transport/net_ib.cc:199 NCCL WARN NET/IB : mlx5_0:1 Got async error event: client reregistration
+EPOCH 05/15 | Training Loss: 3.8782 | Training Acc: 11.26% | Validation Loss: 3.7982 | Validation Acc: 11.48% | Epoch Time: 451.82 s
+EPOCH 06/15 | Training Loss: 3.8142 | Training Acc: 12.51% | Validation Loss: 3.7786 | Validation Acc: 11.80% | Epoch Time: 459.46 s
+EPOCH 07/15 | Training Loss: 3.7583 | Training Acc: 13.18% | Validation Loss: 3.6924 | Validation Acc: 14.68% | Epoch Time: 455.85 s
+EPOCH 08/15 | Training Loss: 3.6882 | Training Acc: 14.50% | Validation Loss: 3.5845 | Validation Acc: 15.12% | Epoch Time: 501.85 s
+EPOCH 09/15 | Training Loss: 3.6264 | Training Acc: 15.50% | Validation Loss: 3.5717 | Validation Acc: 15.86% | Epoch Time: 543.85 s
+EPOCH 10/15 | Training Loss: 3.5520 | Training Acc: 16.79% | Validation Loss: 3.4754 | Validation Acc: 17.33% | Epoch Time: 574.77 s
+EPOCH 11/15 | Training Loss: 3.4693 | Training Acc: 18.21% | Validation Loss: 3.3793 | Validation Acc: 19.98% | Epoch Time: 494.54 s
+EPOCH 12/15 | Training Loss: 3.3865 | Training Acc: 19.79% | Validation Loss: 3.2638 | Validation Acc: 22.10% | Epoch Time: 469.04 s
+EPOCH 13/15 | Training Loss: 3.2864 | Training Acc: 21.71% | Validation Loss: 3.1884 | Validation Acc: 23.57% | Epoch Time: 450.09 s
+EPOCH 14/15 | Training Loss: 3.1782 | Training Acc: 23.91% | Validation Loss: 3.0659 | Validation Acc: 26.25% | Epoch Time: 463.41 s
+EPOCH 15/15 | Training Loss: 3.0918 | Training Acc: 25.85% | Validation Loss: 2.9928 | Validation Acc: 27.90% | Epoch Time: 467.42 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-064
+GPU Count: 1
+Local Batch Size: 16
+Global Batch Size: 16
+Validation Loss: 2.9928
+Validation Accuracy: 27.90%
+Training Duration: 7377.49 s
+Total Script Duration: 7405.89 s
+STATUS: SUCCESS
+Power validated: {"ranks": 1, "samples": 1486, "rank_last_seconds": [7430.6384291648865]}
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-064/job_15165409/exp064_power
+RESULT_DIRECTORY=/storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-064/job_15165409

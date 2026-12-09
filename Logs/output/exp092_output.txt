@@ -1,0 +1,53 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-19-2026 16:08:01
+Job ID:    15804073
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G023_exp086_missing
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 53 release files; hashes and Bash/Python syntax passed.
+POWER compiler: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc
+POWER gcc lookup: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+POWER compiler backend: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/include -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -Wl,-rpath -Wl,/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -lmpi
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+GPU: NVIDIA A100-PCIE-40GB
+Experiment=EXP-086 group=G023 kind=image precision=fp32 job=15804073
+Staging start: 2026-11-19T16:08:11-05:00
+Staging end: 2026-11-19T17:52:55-05:00
+{"config": {"experiment_id": "EXP-086", "tag": "exp086", "group": "G023", "gpu": "A100", "precision": "fp32", "batch": 32, "model": "ViT_B16", "dataset": "ImageNet100", "source_seq_len": "", "seq_len": 0, "epochs": 15, "steps": 500, "lr": 0.0003, "source_lr": "0.1", "optimizer": "AdamW", "default_submit": true, "replace_existing": true, "checkpointing": false, "changes": ["User approved LR 0.1 -> 0.0003 after prior non-finite loss.", "Use existing ImageNet100 proxy, matching prior G023 workload rather than matrix ImageNet1K."], "kind": "image", "stop_rule": "epochs", "family": "ViT_B16", "walltime": "24:00:00", "wait_done_seconds": 86400}, "train_samples": 50000, "validation_samples": 10000, "classes": 100}
+Formal start: 2026-11-19T17:53:16-05:00
+EPOCH 1/15 updates=1563 validation_accuracy=0.024200
+EPOCH 2/15 updates=1563 validation_accuracy=0.072500
+EPOCH 3/15 updates=1563 validation_accuracy=0.104900
+EPOCH 4/15 updates=1563 validation_accuracy=0.122700
+EPOCH 5/15 updates=1563 validation_accuracy=0.140500
+EPOCH 6/15 updates=1563 validation_accuracy=0.174300
+EPOCH 7/15 updates=1563 validation_accuracy=0.195300
+EPOCH 8/15 updates=1563 validation_accuracy=0.206500
+EPOCH 9/15 updates=1563 validation_accuracy=0.217200
+EPOCH 10/15 updates=1563 validation_accuracy=0.238500
+EPOCH 11/15 updates=1563 validation_accuracy=0.253000
+EPOCH 12/15 updates=1563 validation_accuracy=0.258900
+EPOCH 13/15 updates=1563 validation_accuracy=0.258800
+EPOCH 14/15 updates=1563 validation_accuracy=0.266100
+EPOCH 15/15 updates=1563 validation_accuracy=0.269200
+Formal end: 2026-11-19T19:41:22-05:00
+Stopping POWER after post-baseline.
+STATUS: SUCCESS
+Power samples: 1302
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp086_power
+---------------------------------------
+Begin Slurm Epilog: Nov-19-2026 19:41:40
+Job ID:        15804073
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G023_exp086_missing
+Resources:     cpu=8,gres/gpu:a100=1,mem=32G,node=1
+Rsrc Used:     cput=1-04:30:16,vmem=0,walltime=03:33:47,mem=10520K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-31-0
+---------------------------------------

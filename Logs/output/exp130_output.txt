@@ -1,0 +1,33 @@
+===== STAGING DATASET + MODEL TO /tmp =====
+===== PREPARING PWR ON SHARED SCRATCH =====
+make: Nothing to be done for 'all'.
+===== START PWR AFTER STAGING =====
+Experiment ID: EXP-163
+GPU: NVIDIA H100 80GB HBM3
+BS=16 seq=512 precision=fp32 optimizer=AdamW
+Weights: FROM SCRATCH
+STEP 001/500 | Loss 10.4424 | 1.48s
+STEP 025/500 | Loss 7.5093 | 0.28s
+STEP 050/500 | Loss 7.5159 | 0.28s
+STEP 075/500 | Loss 7.6532 | 0.28s
+STEP 100/500 | Loss 7.1907 | 0.28s
+STEP 125/500 | Loss 7.3080 | 0.28s
+STEP 150/500 | Loss 7.1661 | 0.28s
+STEP 175/500 | Loss 7.2704 | 0.28s
+STEP 200/500 | Loss 7.3016 | 0.28s
+STEP 225/500 | Loss 7.3195 | 0.28s
+STEP 250/500 | Loss 7.2309 | 0.28s
+STEP 275/500 | Loss 7.2571 | 0.28s
+STEP 300/500 | Loss 7.2660 | 0.28s
+STEP 325/500 | Loss 7.2636 | 0.28s
+STEP 350/500 | Loss 7.1505 | 0.28s
+STEP 375/500 | Loss 7.4115 | 0.28s
+STEP 400/500 | Loss 7.0721 | 0.28s
+STEP 425/500 | Loss 7.1591 | 0.28s
+STEP 450/500 | Loss 7.2028 | 0.28s
+STEP 475/500 | Loss 7.2133 | 0.28s
+STEP 500/500 | Loss 7.3351 | 0.28s
+Training Duration: 75.37 s
+Peak GPU Memory Allocated: 8.85 GiB
+STATUS: SUCCESS
+===== COMPLETE =====

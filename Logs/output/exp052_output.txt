@@ -1,0 +1,55 @@
+{"rank": 2, "local_rank": 0, "visible": "0,1", "logical_device": 0, "bus_id": "0000:25:00.0", "hostname": "atl1-1-02-018-29-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+{"rank": 3, "local_rank": 1, "visible": "0,1", "logical_device": 1, "bus_id": "0000:C1:00.0", "hostname": "atl1-1-02-018-29-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+{"rank": 1, "local_rank": 1, "visible": "0,1", "logical_device": 1, "bus_id": "0000:C1:00.0", "hostname": "atl1-1-02-018-25-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+{"rank": 0, "local_rank": 0, "visible": "0,1", "logical_device": 0, "bus_id": "0000:25:00.0", "hostname": "atl1-1-02-018-25-0.pace.gatech.edu", "name": "NVIDIA A100-PCIE-40GB", "memory_bytes": 42436526080, "torch": "2.8.0+cu128", "cuda": "12.8"}
+Unique physical GPUs verified: 4
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+NCCL version 2.27.3+cuda12.9
+========================================
+Experiment ID: EXP-062
+Model: ResNet101
+Dataset: ImageNet100
+World Size / GPU Count: 4
+Local Batch Size: 16
+Global Batch Size: 64
+Resolution: 224
+Learning Rate: 0.1
+Optimizer: SGD
+Epochs: 15
+Precision: FP32
+Train Samples: 50000
+Validation Samples: 10000
+Classes: 100
+CUDA matmul TF32: False
+cuDNN TF32: False
+========================================
+EPOCH 01/15 | Training Loss: 4.7118 | Training Acc: 1.61% | Validation Loss: 4.3790 | Validation Acc: 3.61% | Epoch Time: 85.81 s
+EPOCH 02/15 | Training Loss: 4.3588 | Training Acc: 3.71% | Validation Loss: 4.2710 | Validation Acc: 4.78% | Epoch Time: 72.78 s
+EPOCH 03/15 | Training Loss: 4.1993 | Training Acc: 5.94% | Validation Loss: 3.9764 | Validation Acc: 9.11% | Epoch Time: 72.48 s
+EPOCH 04/15 | Training Loss: 3.9516 | Training Acc: 9.58% | Validation Loss: 3.6975 | Validation Acc: 13.25% | Epoch Time: 72.36 s
+EPOCH 05/15 | Training Loss: 3.6813 | Training Acc: 13.61% | Validation Loss: 9.9855 | Validation Acc: 15.52% | Epoch Time: 72.33 s
+EPOCH 06/15 | Training Loss: 3.4534 | Training Acc: 17.47% | Validation Loss: 3.8730 | Validation Acc: 21.77% | Epoch Time: 72.46 s
+EPOCH 07/15 | Training Loss: 3.2399 | Training Acc: 21.52% | Validation Loss: 2.9976 | Validation Acc: 26.76% | Epoch Time: 72.26 s
+EPOCH 08/15 | Training Loss: 3.0633 | Training Acc: 25.29% | Validation Loss: 3.2115 | Validation Acc: 30.61% | Epoch Time: 72.21 s
+EPOCH 09/15 | Training Loss: 2.8915 | Training Acc: 28.89% | Validation Loss: 2.7496 | Validation Acc: 32.22% | Epoch Time: 72.32 s
+EPOCH 10/15 | Training Loss: 2.7229 | Training Acc: 32.13% | Validation Loss: 2.5165 | Validation Acc: 36.10% | Epoch Time: 72.14 s
+EPOCH 11/15 | Training Loss: 2.5584 | Training Acc: 35.81% | Validation Loss: 2.4435 | Validation Acc: 38.57% | Epoch Time: 72.24 s
+EPOCH 12/15 | Training Loss: 2.3969 | Training Acc: 39.49% | Validation Loss: 2.1309 | Validation Acc: 44.88% | Epoch Time: 72.26 s
+EPOCH 13/15 | Training Loss: 2.2272 | Training Acc: 43.35% | Validation Loss: 1.9531 | Validation Acc: 49.74% | Epoch Time: 72.15 s
+EPOCH 14/15 | Training Loss: 2.0757 | Training Acc: 46.96% | Validation Loss: 1.7631 | Validation Acc: 53.76% | Epoch Time: 72.31 s
+EPOCH 15/15 | Training Loss: 1.9567 | Training Acc: 49.59% | Validation Loss: 1.6625 | Validation Acc: 56.76% | Epoch Time: 72.25 s
+
+===== FINAL RESULT =====
+Experiment ID: EXP-062
+GPU Count: 4
+Local Batch Size: 16
+Global Batch Size: 64
+Validation Loss: 1.6625
+Validation Accuracy: 56.76%
+Training Duration: 1098.38 s
+Total Script Duration: 1103.74 s
+STATUS: SUCCESS
+Power validated: {"ranks": 4, "samples": 226, "rank_last_seconds": [1126.0331909656525, 1126.0331070423126, 1126.0339140892029, 1126.0337870121002]}
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-062/job_15165407/exp062_power
+RESULT_DIRECTORY=/storage/scratch1/7/yji332/GPU_PROFILE/results/uploaded1105/EXP-062/job_15165407
