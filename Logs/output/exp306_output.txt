@@ -1,0 +1,10 @@
+Validated Llama3 8B shards; parameters: 8030261248
+{"rank": 0, "hostname": "atl1-1-02-018-35-0.pace.gatech.edu", "bus_id": "0000:C1:00.0", "logical_device": 0, "visible": null, "name": "NVIDIA A100-PCIE-40GB", "total_memory": 42436526080, "compute_capability": [8, 0], "torch": "2.13.0+cu132", "cuda": "13.2"}
+GPU mappings and weight lower bound checked; actual allocation remains a runtime check.
+torch 2.13.0+cu132 vllm 0.31.0 transformers 5.17.0
+mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+STATUS: SUCCESS replica=0
+Validated power samples: 30 ranks: 1
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/llama3_8b/EXP-273/job_15166627/exp273_power
+RESULT_DIRECTORY=/storage/scratch1/7/yji332/GPU_PROFILE/results/llama3_8b/EXP-273/job_15166627

@@ -1,0 +1,30 @@
+===== EXP-286 / G076 =====
+GPU=A100 model=llama-3.2-1b dtype=fp16 batch=8
+qps=4 concurrency=16 prompt=256 output=128 requests=1000
+ninja=/storage/scratch1/7/yji332/GPU_PROFILE/.venv-vllm/bin/ninja
+1.13.2.git.kitware.jobserver-pipe-1
+===== STAGE MODEL =====
+===== BUILD POWER LOGGER =====
+make: Nothing to be done for 'all'.
+===== START VLLM SERVER / WARMUP EXCLUDED FROM POWER =====
+===== SERVER READY =====
+===== START PWR =====
+===== 10 S LOADED-ENGINE PRE BASELINE =====
+===== FORMAL ONLINE WORKLOAD =====
+{
+  "requests_target": 1000,
+  "success": 1000,
+  "errors": 0,
+  "target_qps": 4.0,
+  "concurrency": 16,
+  "wall_s": 250.12383442814462,
+  "achieved_success_qps": 3.998019630101582,
+  "latency_mean_s": 0.37603920985176226,
+  "latency_p50_s": 0.37557226815260947,
+  "latency_p95_s": 0.3782055820338428,
+  "latency_max_s": 0.7886654499452561,
+  "sample_errors": []
+}
+STATUS: SUCCESS
+===== 10 S POST BASELINE =====
+===== COMPLETE =====

@@ -1,0 +1,31 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-19-2026 21:34:36
+Job ID:    15827703
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G078_exp296_engines
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 41 release files; hashes and Bash/Python syntax passed.
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -DPOWER_STANDALONE -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -DPOWER_STANDALONE main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+{"config": {"experiment_id": "EXP-296", "tag": "exp296", "group": "G078", "gpus": 1, "gpu": "A100", "precision": "fp16", "batch": 8, "parallelism": "Single", "engine": "DeepSpeed_Inference", "mode": "offline", "model": "llama-3.2-1b", "seq_len": 512, "steps": 1000, "lr": 0.0, "walltime": "08:00:00", "nodes": 1, "gpus_per_node": 1, "global_batch": 8, "default_submit": true, "prompt": 256, "output": 128, "requests": 1000, "qps": 0.0, "concurrency": 16, "memory_utilization": 0.85, "tp": 1, "pp": 1, "replicas": 1, "worker_count": 1, "python_kind": "ds"}, "framework_versions": {"torch": "2.8.0+cu128", "transformers": "4.57.3", "deepspeed": "0.19.0"}, "weight_dtype": "float16", "prefix_reuse": false}
+{"phase": "FORMAL_START", "experiment_id": "EXP-296", "unix_s": 1795142437.8164992}
+{"experiment_id": "EXP-296", "success": 1000, "requests_target": 1000, "generated_tokens": 128000, "prompt_tokens": 256, "output_tokens": 128, "duration_s": 186.77835726807825, "engine": "DeepSpeed_Inference"}
+{"phase": "FORMAL_END", "experiment_id": "EXP-296", "unix_s": 1795142624.732903}
+STATUS: SUCCESS
+POWER frames: 42
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp296_power
+---------------------------------------
+Begin Slurm Epilog: Nov-19-2026 21:43:59
+Job ID:        15827703
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G078_exp296_engines
+Resources:     cpu=16,gres/gpu:a100=1,mem=64G,node=1
+Rsrc Used:     cput=02:32:48,vmem=0,walltime=00:09:33,mem=11764K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-35-0
+---------------------------------------

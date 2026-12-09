@@ -1,0 +1,40 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-17-2026 04:09:11
+Job ID:    15744728
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G075_exp283_next
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 46 release files; hashes and Bash/Python syntax passed.
+POWER compiler: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc
+POWER gcc lookup: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+POWER compiler backend: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/include -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -Wl,-rpath -Wl,/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/lib -lmpi
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+1.13.2.git.kitware.jobserver-pipe-1
+GPU: NVIDIA A100-PCIE-40GB
+Experiment=EXP-283 group=G075 kind=online precision=fp16 job=15744728
+Staging start: 2026-11-17T04:09:16-05:00
+Staging end: 2026-11-17T04:09:36-05:00
+{"config": {"experiment_id": "EXP-283", "tag": "exp283", "group": "G075", "gpu": "A100", "precision": "fp16", "batch": 8, "default_submit": true, "kind": "online", "model": "Meta-Llama-3-8B", "prompt": 256, "output": 512, "requests": 1000, "qps": 8.0, "concurrency": 16, "max_len": 768, "memory_utilization": 0.85}, "prefix_caching": false}
+Formal start: 2026-11-17T04:17:26-05:00
+{"experiment_id": "EXP-283", "requests_target": 1000, "success": 1000, "errors": 0, "prompt_tokens": 256, "output_tokens": 512, "generated_tokens": 512000, "target_qps": 8.0, "concurrency": 16, "wall_s": 496.0111554830801, "achieved_qps": 2.016083688734924, "latency_mean_s": 7.865968158185017, "latency_p95_s": 7.734111496945843, "queue_wait_mean_s": 178.28474876973033, "end_to_end_mean_s": 186.1513878670123, "sample_errors": []}
+Formal end: 2026-11-17T04:25:43-05:00
+Stopping POWER after post-baseline.
+STATUS: SUCCESS
+Power samples: 104
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp283_power
+---------------------------------------
+Begin Slurm Epilog: Nov-17-2026 04:26:36
+Job ID:        15744728
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G075_exp283_next
+Resources:     cpu=8,gres/gpu:a100=1,mem=32G,node=1
+Rsrc Used:     cput=02:20:48,vmem=0,walltime=00:17:36,mem=10376K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-27-0
+---------------------------------------

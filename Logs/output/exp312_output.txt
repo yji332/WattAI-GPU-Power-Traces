@@ -1,0 +1,31 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-20-2026 12:24:38
+Job ID:    15835006
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  rerun_G075_exp282
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 31 files: SHA256 and Bash/Python syntax
+{"experiment": "EXP-282", "gpu": {"name": "NVIDIA A100-PCIE-40GB", "memory_mib": 40470.625, "torch": "2.13.0+cu132"}, "config": {"experiment_id": "EXP-282", "tag": "exp282", "group": "G075", "gpu": "A100", "precision": "fp16", "batch": 8, "default_submit": true, "kind": "online", "model": "Meta-Llama-3-8B", "prompt": 256, "output": 128, "requests": 1000, "qps": 8.0, "concurrency": 16, "max_len": 512, "memory_utilization": 0.85, "workload": "rerun_online_20261118.py", "changes": ["Preserve vLLM request setup", "Sampler ready/coverage validation and graceful shutdown"]}}
+POWER compiler candidate: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc; internal includes: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/lib/gcc/x86_64-pc-linux-gnu/12.3.0/include
+POWER compiler selected: /usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-11.3.1/gcc-12.3.0-ukkkutsxfl5kpnnaxflpkq2jtliwthfz/bin/gcc
+{"config": {"experiment_id": "EXP-282", "tag": "exp282", "group": "G075", "gpu": "A100", "precision": "fp16", "batch": 8, "default_submit": true, "kind": "online", "model": "Meta-Llama-3-8B", "prompt": 256, "output": 128, "requests": 1000, "qps": 8.0, "concurrency": 16, "max_len": 512, "memory_utilization": 0.85, "workload": "rerun_online_20261118.py", "changes": ["Preserve vLLM request setup", "Sampler ready/coverage validation and graceful shutdown"]}, "prefix_caching": false}
+FORMAL_START 1795197403.7622623
+{"experiment_id": "EXP-282", "requests_target": 1000, "success": 1000, "errors": 0, "prompt_tokens": 256, "output_tokens": 128, "generated_tokens": 128000, "target_qps": 8.0, "concurrency": 16, "wall_s": 136.52313149394467, "achieved_qps": 7.324766060206829, "latency_mean_s": 2.152398083768785, "latency_p95_s": 2.2027614710386842, "queue_wait_mean_s": 4.7223232494581024, "end_to_end_mean_s": 6.875422279668274, "sample_errors": []}
+FORMAL_END 1795197540.3302026
+STATUS: SUCCESS
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp282_power
+---------------------------------------
+Begin Slurm Epilog: Nov-20-2026 12:59:47
+Job ID:        15835006
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      rerun_G075_exp282
+Resources:     cpu=8,gres/gpu:a100=1,mem=40G,node=1
+Rsrc Used:     cput=04:42:16,vmem=0,walltime=00:35:17,mem=10652K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-29-0
+---------------------------------------

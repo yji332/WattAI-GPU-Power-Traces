@@ -1,0 +1,33 @@
+---------------------------------------
+Begin Slurm Prolog: Nov-19-2026 21:19:22
+Job ID:    15808087
+User ID:   yji332
+Account:   gts-ccrozier8
+Job name:  G078_exp294_engines
+Partition: gpu-a100
+QOS:       inferno
+---------------------------------------
+Verified 41 release files; hashes and Bash/Python syntax passed.
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -DPOWER_STANDALONE -I/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/include -c main.c -o main.o
+/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/mvapich2-2.3.7-1-qv3gjagtbx5e3rlbdy6iy2sfczryftyt/bin/mpicc -fopenmp -O3 -DPOWER_STANDALONE main.o   -o pwr -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64/stubs -L/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/none-none/cuda-12.9.1-leytg2766xv4h3xx3vg4rkxawtyj5qvl/lib64 -lnvidia-ml -lcudart -lcuda -lm -lstdc++
+{"config": {"experiment_id": "EXP-294", "tag": "exp294", "group": "G078", "gpus": 1, "gpu": "A100", "precision": "fp16", "batch": 8, "parallelism": "Single", "engine": "vLLM", "mode": "offline", "model": "llama-3.2-1b", "seq_len": 512, "steps": 1000, "lr": 0.0, "walltime": "08:00:00", "nodes": 1, "gpus_per_node": 1, "global_batch": 8, "default_submit": true, "prompt": 256, "output": 128, "requests": 1000, "qps": 0.0, "concurrency": 16, "memory_utilization": 0.85, "tp": 1, "pp": 1, "replicas": 1, "worker_count": 1, "python_kind": "vllm"}, "framework_versions": {"torch": "2.13.0+cu132", "transformers": "5.17.0", "vllm": "0.31.0"}, "weight_dtype": "float16", "prefix_reuse": false}
+(MainProcess pid=3051845) WARNING 11-19 21:28:06 [model.py:2442] Casting torch.bfloat16 to torch.float16.
+(EngineCore pid=3052710) WARNING 11-19 21:32:50 [jit_monitor.py:140] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+{"phase": "FORMAL_START", "experiment_id": "EXP-294", "unix_s": 1795141981.1686983}
+{"experiment_id": "EXP-294", "success": 1000, "requests_target": 1000, "generated_tokens": 128000, "prompt_tokens": 256, "output_tokens": 128, "duration_s": 51.75356903811917, "engine": "vLLM"}
+{"phase": "FORMAL_END", "experiment_id": "EXP-294", "unix_s": 1795142033.0864618}
+STATUS: SUCCESS
+POWER frames: 15
+Saved /storage/scratch1/7/yji332/GPU_PROFILE/results/power/exp294_power
+---------------------------------------
+Begin Slurm Epilog: Nov-19-2026 21:34:11
+Job ID:        15808087
+User ID:       yji332
+Account:       gts-ccrozier8
+Job name:      G078_exp294_engines
+Resources:     cpu=16,gres/gpu:a100=1,mem=64G,node=1
+Rsrc Used:     cput=03:58:24,vmem=0,walltime=00:14:54,mem=11256K,energy_used=0
+Partition:     gpu-a100
+QOS:           inferno
+Nodes:         atl1-1-02-018-35-0
+---------------------------------------
