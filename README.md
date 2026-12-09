@@ -1,6 +1,6 @@
 # WattAI GPU Power Traces
 
-GPU power traces from AI training and inference workloads, accompanied by an
+Time-resolved GPU power traces from image and language training, offline inference and online serving workloads, accompanied by the
 experiment matrix, execution logs, visualization notebook, and workload code.
 
 ## Repository structure
