@@ -12,7 +12,7 @@ under `Code/`, or under `GPU_PROFILE_ROOT` when that environment variable is set
 | WikiText-103 | [Salesforce/wikitext](https://huggingface.co/datasets/Salesforce/wikitext) | Export the training text to a supported text file; see below. |
 | COCO 2017 | [Official downloads](https://cocodataset.org/#download) | Download train/validation images and annotations; convert detection labels to YOLO format. |
 | Cityscapes | [Official downloads](https://www.cityscapes-dataset.com/downloads/) | Sign in, download `leftImg8bit_trainvaltest.zip` and `gtFine_trainvaltest.zip`, and extract under one root. |
-| ImageNet100 | Historical source not yet verified | Preserve the existing 100-class selection and split; a different ImageNet100 release is not necessarily equivalent. |
+| ImageNet100 | [Kaggle: ambityga/imagenet100](https://www.kaggle.com/datasets/ambityga/imagenet100/data) | Download and extract the dataset, then arrange the image folders as shown below. |
 
 ## Expected layout
 
