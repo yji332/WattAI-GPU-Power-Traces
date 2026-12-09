@@ -1,0 +1,13 @@
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-33-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:25:00.0
+/storage/scratch1/7/yji332/GPU_PROFILE/workloads/train_image_g015_g023_g025_g031.py:336: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=(args.precision == "FP16"))
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-05T05:25:43.476] error: *** STEP 15114229.0 ON atl1-1-02-018-33-0 CANCELLED AT 2026-11-05T05:25:43 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-33-0: task 0: Killed

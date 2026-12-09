@@ -1,0 +1,8 @@
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-02-018-27-0.pace.gatech.edu
+Numdevices: 1 
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-09-28T06:31:08.389] error: *** STEP 13585853.1 ON atl1-1-02-018-27-0 CANCELLED AT 2026-09-28T06:31:08 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-27-0: task 0: Killed

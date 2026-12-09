@@ -1,0 +1,7 @@
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-25-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:C1:00.0

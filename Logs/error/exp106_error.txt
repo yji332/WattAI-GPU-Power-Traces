@@ -1,0 +1,11 @@
+test1
+Number of MPI threads: 1
+Running on: atl1-1-03-002-33-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: 0
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:3B:00.0
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-04T02:49:46.577] error: *** STEP 15053389.0 ON atl1-1-03-002-33-0 CANCELLED AT 2026-11-04T02:49:46 DUE to SIGNAL Killed ***
+srun: error: atl1-1-03-002-33-0: task 0: Killed

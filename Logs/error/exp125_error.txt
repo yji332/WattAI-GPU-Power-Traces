@@ -1,0 +1,10 @@
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-02-018-35-0.pace.gatech.edu
+Numdevices: 1 
+Token indices sequence length is longer than the specified maximum sequence length for this model (647 > 512). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (591 > 512). Running this sequence through the model will result in indexing errors
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-10-13T23:38:44.380] error: *** STEP 14011989.0 ON atl1-1-02-018-35-0 CANCELLED AT 2026-10-13T23:38:44 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-35-0: task 0: Killed
