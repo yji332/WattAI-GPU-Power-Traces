@@ -1,0 +1,28 @@
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+{"config": {"experiment_id": "EXP-297", "tag": "exp297", "group": "G079", "gpus": 1, "gpu": "A100", "precision": "fp16", "batch": 8, "parallelism": "Single", "engine": "PyTorch", "mode": "online", "model": "llama-3.2-1b", "seq_len": 512, "steps": 1000, "lr": 0.0, "walltime": "08:00:00", "nodes": 1, "gpus_per_node": 1, "global_batch": 8, "default_submit": true, "prompt": 256, "output": 128, "requests": 1000, "qps": 8.0, "concurrency": 16, "memory_utilization": 0.85, "tp": 1, "pp": 1, "replicas": 1, "worker_count": 1, "python_kind": "train"}, "framework_versions": {"torch": "2.8.0", "transformers": "4.57.3"}, "weight_dtype": "float16", "prefix_reuse": false}
+`torch_dtype` is deprecated! Use `dtype` instead!
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+POWER node_rank=0 local_gpu=0 global_gpu=0 bus=0000:25:00.0
+POWER node_rank=0 start_unix_s=1795141276.676051

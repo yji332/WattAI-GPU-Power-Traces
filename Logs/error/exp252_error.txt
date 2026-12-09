@@ -1,0 +1,18 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.31s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.31s/it]
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  20%|██        | 1/5 [00:02<00:09,  2.33s/it]Capturing CUDA graphs (PIECEWISE):  40%|████      | 2/5 [00:02<00:03,  1.24s/it]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:03<00:00,  2.20it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:03<00:00,  1.54it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  50%|█████     | 1/2 [00:00<00:00,  3.32it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00,  6.37it/s]
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 64.31it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 80.52it/s]
+test1 
+Number of MPI threads: 1 
+Running on: atl1-1-02-018-27-0.pace.gatech.edu
+Numdevices: 1 
+/storage/home/hcoda1/7/yji332/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-10-19T00:34:36.339] error: *** STEP 14147367.0 ON atl1-1-02-018-27-0 CANCELLED AT 2026-10-19T00:34:36 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-27-0: task 0: Killed

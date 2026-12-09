@@ -1,0 +1,28 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:03<00:09,  3.30s/it]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:05<00:05,  2.94s/it]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:08<00:02,  2.71s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:09<00:00,  1.92s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:09<00:00,  2.28s/it]
+
+/storage/scratch1/7/yji332/GPU_PROFILE/.venv-vllm/lib/python3.12/site-packages/torch/_inductor/compile_fx.py:321: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  20%|██        | 1/5 [00:00<00:03,  1.20it/s]Capturing CUDA graphs (PIECEWISE):  40%|████      | 2/5 [00:02<00:03,  1.05s/it]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:03<00:00,  1.63it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:03<00:00,  1.49it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 35.23it/s]
+2026-11-06 15:47:29,349 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-11-06 15:47:30,403 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-11-06 15:47:49,842 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 0 configs to /storage/home/hcoda1/7/yji332/.cache/vllm/flashinfer_autotune_cache/0.7.0.post1/90a/a750ce3ae5d0be8f5e9076e6c57f8ff2ac1d4db765ae362f154aee6276f4cc4d/autotune_configs.json (0 new, 0 from previous config)
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  60%|██████    | 3/5 [00:00<00:00, 24.28it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 26.28it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 35.80it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 35.75it/s]
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-012-2-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: not set
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:5D:00.0
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-06T15:56:22.194] error: *** STEP 15166616.5 ON atl1-1-02-012-2-0 CANCELLED AT 2026-11-06T15:56:22 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-012-2-0: task 0: Killed
+srun: Terminating StepId=15166616.5

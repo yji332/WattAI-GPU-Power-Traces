@@ -1,0 +1,23 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:19<00:57, 19.02s/it]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:33<00:33, 16.60s/it]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:36<00:10, 10.29s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:39<00:00,  7.21s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:39<00:00,  9.80s/it]
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  20%|██        | 1/5 [00:01<00:04,  1.23s/it]Capturing CUDA graphs (PIECEWISE):  40%|████      | 2/5 [00:01<00:02,  1.25it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:01<00:00,  3.98it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:01<00:00,  2.73it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 27.14it/s]
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 4/5 [00:00<00:00, 30.37it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 30.52it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 35.95it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 35.92it/s]
+test1
+Number of MPI threads: 1
+Running on: atl1-1-02-018-35-0.pace.gatech.edu
+Numdevices: 1
+CUDA_VISIBLE_DEVICES: not set
+CUDA logical device: 0
+Mapped PCI Bus ID: 0000:C1:00.0
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-11T19:59:06.317] error: *** STEP 15166613.5 ON atl1-1-02-018-35-0 CANCELLED AT 2026-11-11T19:59:06 DUE to SIGNAL Killed ***
+srun: error: atl1-1-02-018-35-0: task 0: Killed
+srun: Terminating StepId=15166613.5
